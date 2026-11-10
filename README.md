@@ -29,6 +29,8 @@ Every **Shop** link on this site (nav, footer, product cards, CTAs) points out t
 - `scripts/build-wines.py <odoo-export.json>` — rebuilds `data/wines.json` from an Odoo product export (`name, price, category, desc, stock`). Re-run whenever the catalogue changes, then bump the `?v=` asset version and `CACHE_VERSION` in `sw.js`.
 - `scripts/gen-wines-pages.py` — regenerates the four `wines.html` pages from each locale's `vineyards.html` shell.
 - `js/catalogue.js` — rendering, filters, detail dialog, and the catalogue UI strings for the four locales (the Khmer text should be reviewed by a native speaker).
+- **Style profiles** — `build-wines.py` derives body / tannin / acidity / sweetness, typical flavours and food pairings from each wine's grapes (`GRAPE_TRAITS`). They are grape-typical styles, labelled as such in the UI, never producer tasting notes. Wines whose grapes aren't known (and all spirits) have no profile. Tune the table in the script to change results.
+- **Taste quiz / "Match for you"** — `js/quiz.js` asks 6 questions (colour, body, sweetness, flavours, food, budget) and recommends in-stock wines; `score()` in `js/catalogue.js` turns the answers into a 0-99 match shown on cards and in the detail dialog, with a "Best match for me" sort. Answers live only in the visitor's browser (`localStorage` key `wt-taste`); "Forget my taste" clears them. Vocabulary translations are in `js/wine-terms.js`.
 - Wines without a photo show a coloured bottle placeholder; add `images/<name>.png` and map it in `IMAGES` in `build-wines.py`.
 - Grape/appellation/producer come from free-text Odoo descriptions and are cleaned with a small alias list; fixing the typos at the source in Odoo (or adding structured fields) will improve the catalogue.
 

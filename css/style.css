@@ -712,3 +712,49 @@ dialog.wine-dialog::backdrop { background: rgba(14,14,18,0.6); }
   .wine-dialog__body { grid-template-columns: 1fr; padding: 20px; } .wine-detail__art { aspect-ratio: 4 / 3; }
   .wine-variant { grid-template-columns: 1fr auto; } .wine-variant .btn { grid-column: 1 / -1; justify-content: center; }
 }
+
+/* -------------------------------------------------------------------------- */
+/* Taste quiz & style profile                                                */
+/* -------------------------------------------------------------------------- */
+.quiz-cta {
+  display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: center; justify-content: space-between;
+  padding: 24px 28px; margin-bottom: 28px; border-radius: var(--radius-lg);
+  background: linear-gradient(120deg, var(--pink-tint), var(--paper-soft)); border: 1px solid var(--stone);
+}
+.quiz-cta h2 { font-size: 1.4rem; margin: 0 0 4px; }
+.quiz-cta p { margin: 0; color: var(--text-muted); max-width: 52ch; }
+.quiz-cta__actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.quiz-cta__actions [hidden] { display: none; }
+dialog.quiz-dialog { width: min(980px, calc(100vw - 32px)); }
+.quiz-body { padding: 36px 32px 32px; min-height: 360px; }
+.quiz-body h2 { font-size: 1.7rem; margin-bottom: 20px; }
+.quiz-step { margin: 0 0 8px; font-size: 0.85rem; color: var(--text-muted); font-weight: 600; letter-spacing: 0.04em; }
+.quiz-progress { height: 4px; background: var(--stone); border-radius: 4px; margin-bottom: 22px; overflow: hidden; }
+.quiz-progress span { display: block; height: 100%; background: var(--pink); transition: width 0.3s var(--ease); }
+.quiz-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-bottom: 14px; }
+.quiz-opt {
+  padding: 16px 18px; border: 1.5px solid var(--stone); border-radius: var(--radius-md); background: var(--paper);
+  text-align: left; font-weight: 600; color: var(--text); transition: all 0.2s var(--ease);
+}
+.quiz-opt:hover { border-color: var(--pink); background: var(--pink-tint); transform: translateY(-2px); }
+.quiz-opt.is-active { border-color: var(--pink); background: var(--pink-tint); }
+.quiz-text { color: var(--text-muted); margin-bottom: 20px; }
+.quiz-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.quiz-results { margin-top: 8px; }
+.wine-card__match {
+  position: absolute; top: 10px; right: 10px; padding: 4px 10px; border-radius: var(--radius-pill);
+  background: var(--pink); color: #fff; font-size: 0.78rem; font-weight: 700; box-shadow: var(--shadow-sm);
+}
+.wine-detail__match { margin: 0 0 12px; color: var(--pink-dark); font-weight: 700; }
+.wine-meters { display: grid; gap: 6px; max-width: 320px; }
+.wine-meter { display: flex; justify-content: space-between; align-items: center; font-size: 0.9rem; }
+.wine-meter__dots { display: inline-flex; gap: 5px; }
+.wine-meter__dots i { width: 12px; height: 12px; border-radius: 50%; background: var(--stone); }
+.wine-meter__dots i.on { background: var(--pink); }
+.wine-tags { margin: 12px 0 0; font-size: 0.9rem; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.wine-tags strong { margin-right: 4px; }
+.wine-tag { padding: 3px 10px; border-radius: var(--radius-pill); background: var(--paper-soft); border: 1px solid var(--stone); font-size: 0.82rem; }
+@media (max-width: 720px) {
+  .quiz-body { padding: 56px 18px 22px; } .quiz-body h2 { font-size: 1.35rem; }
+  .quiz-opts { grid-template-columns: 1fr; } .quiz-cta { padding: 20px; }
+}

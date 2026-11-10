@@ -37,7 +37,52 @@
           priceNote: "តម្លៃជាដុល្លារអាមេរិក។ តម្លៃចុងក្រោយ និងស្ថានភាពស្តុក អាស្រ័យនឹងការបញ្ជាក់នៅហាង។" }
   };
   var L = T[locale] || T.en;
-  var state = { wines: [], q: "", colour: "all", producer: "", stockOnly: false, sort: "featured" };
+  var TERMS = (window.WT_TERMS && (window.WT_TERMS[locale] || window.WT_TERMS.en)) || { flavours: {}, pairings: {}, ui: {} };
+  Object.keys(TERMS.ui).forEach(function (k) { L[k] = TERMS.ui[k]; });
+  var TASTE_KEY = "wt-taste";
+  function loadTaste() { try { return JSON.parse(localStorage.getItem(TASTE_KEY)) || null; } catch (e) { return null; } }
+  function saveTaste(t) { try { if (t) localStorage.setItem(TASTE_KEY, JSON.stringify(t)); else localStorage.removeItem(TASTE_KEY); } catch (e) { /* storage unavailable */ } }
+  var state = { wines: [], q: "", colour: "all", producer: "", stockOnly: false, sort: "featured", taste: loadTaste() };
+
+  /* Taste matching: shared by the card badges, the detail dialog and the quiz. */
+  var FLAVOUR_GROUPS = {
+    fruity: ["red-fruit", "black-fruit", "plum", "citrus", "stone-fruit", "tropical"],
+    spicy: ["spice", "pepper", "earthy", "herbal", "soft-spice"],
+    floral: ["floral", "citrus", "stone-fruit"],
+    rich: ["butter", "honey", "dried-fruit", "cedar", "plum"]
+  };
+  var FOOD_KEYS = {
+    meat: ["red-meat", "grilled"], fish: ["fish", "seafood"], cheese: ["cheese", "charcuterie"],
+    pasta: ["pasta", "poultry"], aperitif: ["aperitif", "salad"], asian: ["spicy-asian"]
+  };
+  var BODY_TARGET = { light: 2, medium: 3, full: 4.5 };
+  var BUDGET = { u20: [0, 20], m20: [20, 40], m40: [40, 80] };
+
+  // 0-99, or null when the wine has no style profile (spirits, unknown grapes).
+  function score(w, t) {
+    if (!t || !w.profile) return null;
+    var parts = [];
+    if (t.colour && t.colour !== "any") parts.push([20, w.colour === t.colour ? 1 : 0]);
+    if (t.food && t.food !== "any") parts.push([25, (w.pairings || []).some(function (p) { return FOOD_KEYS[t.food].indexOf(p) > -1; }) ? 1 : 0]);
+    if (t.body && t.body !== "any") parts.push([15, Math.max(0, 1 - Math.abs(w.profile.body - BODY_TARGET[t.body]) / 3)]);
+    if (t.sweet && t.sweet !== "any") {
+      var sw = w.profile.sweetness;
+      parts.push([10, t.sweet === "dry" ? 1 - Math.min(sw, 2) / 2 : (sw >= 2 ? 1 : sw === 1 ? 0.5 : 0.2)]);
+    }
+    if (t.flavour && t.flavour !== "any") {
+      var g = FLAVOUR_GROUPS[t.flavour];
+      parts.push([15, Math.min(1, (w.flavours || []).filter(function (f) { return g.indexOf(f) > -1; }).length / 2)]);
+    }
+    if (t.budget && t.budget !== "any" && w.priceFrom) {
+      var r = BUDGET[t.budget];
+      var dist = w.priceFrom < r[0] ? r[0] - w.priceFrom : w.priceFrom > r[1] ? w.priceFrom - r[1] : 0;
+      parts.push([15, Math.max(0, 1 - dist / 20)]);
+    }
+    if (!parts.length) return null;
+    var tot = 0, wt = 0;
+    parts.forEach(function (p) { tot += p[0] * p[1]; wt += p[0]; });
+    return Math.min(99, Math.round(tot / wt * 100));
+  }
   var root = document.getElementById("catalogue");
   var $ = function (sel, el) { return (el || root).querySelector(sel); };
 
@@ -73,6 +118,7 @@
     if (by === "priceAsc") list.sort(function (a, b) { return (a.priceFrom || 1e9) - (b.priceFrom || 1e9); });
     else if (by === "priceDesc") list.sort(function (a, b) { return (b.priceFrom || 0) - (a.priceFrom || 0); });
     else if (by === "name") list.sort(function (a, b) { return a.name.localeCompare(b.name); });
+    else if (by === "match") list.sort(function (a, b) { return (b._m == null ? -1 : b._m) - (a._m == null ? -1 : a._m); });
     return list;
   }
 
@@ -81,7 +127,8 @@
                       : '<div class="wine-card__ph wine-card__ph--' + esc(w.colour) + '" aria-hidden="true"></div>';
     var meta = [w.producer, w.appellation].filter(Boolean).join(" · ");
     return '<button type="button" class="wine-card' + (w.inStock ? "" : " is-out") + '" data-i="' + i + '" aria-label="' + esc(w.name + ", " + L.details) + '">' +
-      '<span class="wine-card__art">' + img + (w.inStock ? "" : '<span class="wine-card__badge">' + L.out + "</span>") + "</span>" +
+      '<span class="wine-card__art">' + img + (w.inStock ? "" : '<span class="wine-card__badge">' + L.out + "</span>") +
+        (w._m != null ? '<span class="wine-card__match">' + fmt(L.matchPill, w._m) + "</span>" : "") + "</span>" +
       '<span class="wine-card__body">' +
         '<span class="wine-card__colour wine-card__colour--' + esc(w.colour) + '">' + esc(L[w.colour] || w.colour) + (w.sweet ? " · " + L.semiSweet : "") + "</span>" +
         '<span class="wine-card__name">' + esc(w.name) + "</span>" +
@@ -114,10 +161,24 @@
     if (w.producer) facts.push("<dt>" + L.producer + "</dt><dd>" + esc(w.producer) + "</dd>");
     if (w.appellation) facts.push("<dt>" + L.appellation + "</dt><dd>" + esc(w.appellation) + "</dd>");
     if (w.grapes && w.grapes.length) facts.push("<dt>" + L.grapes + "</dt><dd>" + esc(w.grapes.join(", ")) + "</dd>");
+    var prof = "";
+    if (w.profile) {
+      var meter = function (label, v, max) {
+        var dots = ""; for (var d = 1; d <= max; d++) dots += '<i class="' + (d <= v ? "on" : "") + '"></i>';
+        return '<div class="wine-meter"><span>' + label + '</span><span class="wine-meter__dots" role="img" aria-label="' + v + "/" + max + '">' + dots + "</span></div>";
+      };
+      var tags = function (arr, dict) { return (arr || []).map(function (k) { return '<span class="wine-tag">' + esc(dict[k] || k) + "</span>"; }).join(""); };
+      prof = '<h3>' + L.styleTitle + '</h3><div class="wine-meters">' + meter(L.body, w.profile.body, 5) +
+        (w.profile.tannin ? meter(L.tannin, w.profile.tannin, 5) : "") + meter(L.acidity, w.profile.acidity, 5) + meter(L.sweetness, w.profile.sweetness + 1, 5) + "</div>" +
+        (w.flavours && w.flavours.length ? '<p class="wine-tags"><strong>' + L.flavoursTitle + ":</strong> " + tags(w.flavours, TERMS.flavours) + "</p>" : "") +
+        (w.pairings && w.pairings.length ? '<p class="wine-tags"><strong>' + L.pairsWith + ":</strong> " + tags(w.pairings, TERMS.pairings) + "</p>" : "") +
+        '<p class="wine-detail__note">' + L.styleNote + "</p>";
+    }
+    var matchLine = w._m != null ? '<p class="wine-detail__match">' + fmt(L.matchFor, w._m) + "</p>" : "";
     $("[data-dialog-body]").innerHTML =
       '<div class="wine-detail__art">' + (w.image ? '<img src="' + depth + esc(w.image) + '" alt="' + esc(w.name) + '">' : '<div class="wine-card__ph wine-card__ph--' + esc(w.colour) + '"></div>') + "</div>" +
       '<div class="wine-detail__info"><span class="wine-card__colour wine-card__colour--' + esc(w.colour) + '">' + esc(L[w.colour] || w.colour) + (w.sweet ? " · " + L.semiSweet : "") + "</span>" +
-      "<h2>" + esc(w.name) + "</h2><dl class=\"wine-facts\">" + facts.join("") + "</dl>" +
+      "<h2>" + esc(w.name) + "</h2>" + matchLine + "<dl class=\"wine-facts\">" + facts.join("") + "</dl>" + prof +
       "<h3>" + L.vintages + '</h3><ul class="wine-variants">' + variants + "</ul>" +
       '<p class="wine-detail__note">' + L.priceNote + "</p></div>";
     if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");
@@ -134,8 +195,9 @@
     }).join("");
     $("[data-producer]").innerHTML = '<option value="">' + L.allProducers + "</option>" +
       producers.map(function (p) { return '<option value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
-    $("[data-sort]").innerHTML = [["featured", L.sortFeatured], ["priceAsc", L.sortPriceAsc], ["priceDesc", L.sortPriceDesc], ["name", L.sortName]]
+    $("[data-sort]").innerHTML = [["featured", L.sortFeatured]].concat(state.taste ? [["match", L.sortMatch]] : [], [["priceAsc", L.sortPriceAsc], ["priceDesc", L.sortPriceDesc], ["name", L.sortName]])
       .map(function (o) { return '<option value="' + o[0] + '">' + o[1] + "</option>"; }).join("");
+    $("[data-sort]").value = state.sort;
     $("[data-q]").placeholder = L.search;
     $("[data-stock-label]").textContent = L.inStock;
     $("[data-dialog-close]").setAttribute("aria-label", L.close);
@@ -168,13 +230,31 @@
     dlg.addEventListener("click", function (e) { if (e.target === dlg && dlg.close) dlg.close(); });
   }
 
+  function applyTaste(t) {
+    state.taste = t || null;
+    saveTaste(state.taste);
+    state.wines.forEach(function (w) { w._m = score(w, state.taste); });
+    if (!state.taste && state.sort === "match") state.sort = "featured";
+    else if (state.taste && state.sort === "featured") state.sort = "match";
+    buildControls(); render();
+  }
+
+  var resolveReady;
+  window.WTCatalogue = {
+    ready: new Promise(function (res) { resolveReady = res; }),
+    locale: locale, depth: depth, terms: TERMS, state: state, score: score, applyTaste: applyTaste,
+    cardHTML: cardHTML, openDialog: openDialog, esc: esc, fmt: fmt
+  };
+
   function init() {
     if (!root) return;
     fetch(depth + "data/wines.json", { cache: "no-cache" })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (d) {
-        state.wines = d.wines.map(function (w) { w._h = haystack(w); return w; });
+        state.wines = d.wines.map(function (w) { w._h = haystack(w); w._m = score(w, state.taste); return w; });
+        if (state.taste) state.sort = "match";
         buildControls(); bind(); render();
+        resolveReady(window.WTCatalogue);
         var q = new URLSearchParams(location.search).get("q");
         if (q) { state.q = q; $("[data-q]").value = q; render(); }
       })

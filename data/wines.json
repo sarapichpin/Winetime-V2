@@ -63,6 +63,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie"
+   ],
    "priceFrom": 65,
    "inStock": true
   },
@@ -88,6 +104,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice",
+    "black-fruit"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese",
+    "red-meat"
+   ],
    "priceFrom": 22,
    "inStock": true
   },
@@ -117,6 +151,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 2,
+    "tannin": 0,
+    "acidity": 2,
+    "sweetness": 2
+   },
+   "flavours": [
+    "floral",
+    "stone-fruit",
+    "tropical"
+   ],
+   "pairings": [
+    "aperitif",
+    "spicy-asian",
+    "dessert"
+   ],
    "priceFrom": 16.25,
    "inStock": true
   },
@@ -127,7 +177,7 @@
    "producer": "Domaine de l'Arjolle",
    "appellation": "IGP Cotes de Thongue",
    "grapes": [
-    "Muscat Petit Grain"
+    "Muscat"
    ],
    "sweet": "semi-sweet",
    "source": "Arjolle CAV",
@@ -146,6 +196,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 2,
+    "tannin": 0,
+    "acidity": 2,
+    "sweetness": 2
+   },
+   "flavours": [
+    "floral",
+    "stone-fruit",
+    "tropical"
+   ],
+   "pairings": [
+    "aperitif",
+    "spicy-asian",
+    "dessert"
+   ],
    "priceFrom": 16.25,
    "inStock": true
   },
@@ -170,6 +236,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 1,
+    "acidity": 2,
+    "sweetness": 2
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie",
+    "poultry"
+   ],
    "priceFrom": 16.25,
    "inStock": true
   },
@@ -219,6 +303,24 @@
     }
    ],
    "image": "images/amarone-2015.png",
+   "profile": {
+    "body": 5,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 1
+   },
+   "flavours": [
+    "dried-fruit",
+    "red-fruit",
+    "spice",
+    "floral"
+   ],
+   "pairings": [
+    "red-meat",
+    "cheese",
+    "pasta",
+    "aperitif"
+   ],
    "priceFrom": 51,
    "inStock": true
   },
@@ -244,6 +346,24 @@
     }
    ],
    "image": "images/amarone-riserva.png",
+   "profile": {
+    "body": 5,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 1
+   },
+   "flavours": [
+    "dried-fruit",
+    "red-fruit",
+    "spice",
+    "floral"
+   ],
+   "pairings": [
+    "red-meat",
+    "cheese",
+    "pasta",
+    "aperitif"
+   ],
    "priceFrom": 63.5,
    "inStock": true
   },
@@ -255,7 +375,6 @@
    "appellation": "della Valpolicella",
    "grapes": [
     "Corvina",
-    "Rondinella",
     "Molinara"
    ],
    "sweet": null,
@@ -281,6 +400,24 @@
     }
    ],
    "image": "images/amarone-2015.png",
+   "profile": {
+    "body": 5,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 1
+   },
+   "flavours": [
+    "dried-fruit",
+    "red-fruit",
+    "spice",
+    "floral"
+   ],
+   "pairings": [
+    "red-meat",
+    "cheese",
+    "pasta",
+    "aperitif"
+   ],
    "priceFrom": 36.5,
    "inStock": true
   },
@@ -304,6 +441,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
    "priceFrom": 33,
    "inStock": true
   },
@@ -313,7 +466,10 @@
    "colour": "red",
    "producer": "Domaine de l'Arjolle",
    "appellation": "IGP Cotes de Thongue",
-   "grapes": [],
+   "grapes": [
+    "Syrah",
+    "Cabernet Sauvignon"
+   ],
    "sweet": null,
    "source": "Arjolle CAV",
    "variants": [
@@ -337,6 +493,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "cedar"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie",
+    "cheese"
+   ],
    "priceFrom": 60.95,
    "inStock": true
   },
@@ -347,8 +521,8 @@
    "producer": "Baglio Gibellina",
    "appellation": "Terre Siciliane",
    "grapes": [
-    "Pinot Nero",
-    "Nero D'Avola"
+    "Pinot Noir",
+    "Nero d'Avola"
    ],
    "sweet": null,
    "source": "Biscardo CAV",
@@ -361,6 +535,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "floral",
+    "earthy",
+    "black-fruit"
+   ],
+   "pairings": [
+    "poultry",
+    "fish",
+    "cheese",
+    "red-meat"
+   ],
    "priceFrom": 20.84,
    "inStock": true
   },
@@ -384,6 +576,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
    "priceFrom": 18.5,
    "inStock": true
   },
@@ -394,7 +602,6 @@
    "producer": "Domaine de Blanville",
    "appellation": "IGP Pays d'Oc",
    "grapes": [
-    "Cabernet Sauvignon",
     "Merlot"
    ],
    "sweet": null,
@@ -408,6 +615,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
    "priceFrom": 18.5,
    "inStock": true
   },
@@ -418,8 +641,7 @@
    "producer": "Domaine de Blanville",
    "appellation": "IGP Pays d'Oc",
    "grapes": [
-    "Igp Pay D'Oc",
-    "White"
+    "Chardonnay"
    ],
    "sweet": null,
    "source": "Blanville WT",
@@ -432,6 +654,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 0,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "stone-fruit",
+    "butter"
+   ],
+   "pairings": [
+    "fish",
+    "poultry",
+    "seafood"
+   ],
    "priceFrom": 18.5,
    "inStock": true
   },
@@ -462,6 +700,23 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "earthy"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie"
+   ],
    "priceFrom": 29.91,
    "inStock": true
   },
@@ -485,6 +740,21 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 0,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "stone-fruit"
+   ],
+   "pairings": [
+    "seafood",
+    "fish",
+    "pasta"
+   ],
    "priceFrom": 13.75,
    "inStock": true
   },
@@ -508,6 +778,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
    "priceFrom": 13.75,
    "inStock": true
   },
@@ -518,7 +804,7 @@
    "producer": "Baronie Coraldo",
    "appellation": "DOC Sicilia",
    "grapes": [
-    "Nero D'Avola"
+    "Nero d'Avola"
    ],
    "sweet": null,
    "source": "Biscardo CAV",
@@ -531,6 +817,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "plum",
+    "spice"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "pasta"
+   ],
    "priceFrom": 13.75,
    "inStock": true
   },
@@ -555,6 +857,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 0,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "stone-fruit",
+    "butter",
+    "floral"
+   ],
+   "pairings": [
+    "fish",
+    "poultry",
+    "seafood",
+    "cheese"
+   ],
    "priceFrom": 35,
    "inStock": true
   },
@@ -580,6 +900,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 1,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie",
+    "poultry"
+   ],
    "priceFrom": 21,
    "inStock": true
   },
@@ -603,6 +941,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 0,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
    "priceFrom": 13.5,
    "inStock": true
   },
@@ -626,6 +980,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 5,
+    "tannin": 5,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese"
+   ],
    "priceFrom": 13.5,
    "inStock": true
   },
@@ -649,6 +1019,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
    "priceFrom": 13.5,
    "inStock": true
   },
@@ -690,6 +1076,22 @@
     }
    ],
    "image": "images/calypso.png",
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie"
+   ],
    "priceFrom": 40.5,
    "inStock": true
   },
@@ -713,6 +1115,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "herbal",
+    "earthy"
+   ],
+   "pairings": [
+    "pasta",
+    "red-meat",
+    "cheese"
+   ],
    "priceFrom": 17.77,
    "inStock": true
   },
@@ -737,6 +1155,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "herbal",
+    "pepper",
+    "plum"
+   ],
+   "pairings": [
+    "poultry",
+    "red-meat",
+    "cheese",
+    "pasta"
+   ],
    "priceFrom": 60,
    "inStock": true
   },
@@ -760,6 +1196,22 @@
     }
    ],
    "image": "images/faugeres.png",
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
    "priceFrom": 35.25,
    "inStock": true
   },
@@ -784,6 +1236,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese",
+    "poultry"
+   ],
    "priceFrom": 130,
    "inStock": true
   },
@@ -821,8 +1291,8 @@
    "producer": "Chateau Des Charmettes",
    "appellation": "AOP Bordeaux",
    "grapes": [
-    "Aop Bordeaux",
-    "Merlot- Cabernet Franc"
+    "Merlot",
+    "Cabernet Franc"
    ],
    "sweet": null,
    "source": "Bordeaux Wine",
@@ -835,6 +1305,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice",
+    "herbal"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese",
+    "red-meat"
+   ],
    "priceFrom": 18,
    "inStock": true
   },
@@ -876,6 +1364,22 @@
     }
    ],
    "image": "images/faugeres.png",
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
    "priceFrom": 95.75,
    "inStock": true
   },
@@ -912,6 +1416,24 @@
     }
    ],
    "image": "images/graveyres.png",
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice",
+    "herbal"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese",
+    "red-meat"
+   ],
    "priceFrom": 18,
    "inStock": true
   },
@@ -936,6 +1458,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "herbal",
+    "pepper",
+    "black-fruit"
+   ],
+   "pairings": [
+    "poultry",
+    "red-meat",
+    "cheese",
+    "grilled"
+   ],
    "priceFrom": 33.25,
    "inStock": true
   },
@@ -960,6 +1500,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice",
+    "pepper"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese",
+    "red-meat"
+   ],
    "priceFrom": 17.5,
    "inStock": true
   },
@@ -983,6 +1541,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 0,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "stone-fruit",
+    "honey",
+    "citrus"
+   ],
+   "pairings": [
+    "fish",
+    "poultry",
+    "cheese"
+   ],
    "priceFrom": 104,
    "inStock": true
   },
@@ -1007,6 +1581,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese",
+    "poultry"
+   ],
    "priceFrom": 30.5,
    "inStock": true
   },
@@ -1019,7 +1611,6 @@
    "grapes": [
     "Grenache",
     "Mourvedre",
-    "Shiraz",
     "Syrah"
    ],
    "sweet": null,
@@ -1045,6 +1636,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "spice",
+    "herbal",
+    "black-fruit"
+   ],
+   "pairings": [
+    "grilled",
+    "poultry",
+    "charcuterie",
+    "red-meat"
+   ],
    "priceFrom": 37.45,
    "inStock": true
   },
@@ -1057,7 +1666,6 @@
    "grapes": [
     "Grenache",
     "Mourvedre",
-    "Shiraz",
     "Syrah"
    ],
    "sweet": null,
@@ -1071,6 +1679,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "spice",
+    "herbal",
+    "black-fruit"
+   ],
+   "pairings": [
+    "grilled",
+    "poultry",
+    "charcuterie",
+    "red-meat"
+   ],
    "priceFrom": 218,
    "inStock": true
   },
@@ -1082,7 +1708,7 @@
    "appellation": "AOP Pomerol",
    "grapes": [
     "Cabernet Sauvignon",
-    "Cab Franc",
+    "Cabernet Franc",
     "Merlot"
    ],
    "sweet": null,
@@ -1102,6 +1728,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese",
+    "poultry"
+   ],
    "priceFrom": 75.5,
    "inStock": true
   },
@@ -1133,6 +1777,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal",
+    "plum"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese",
+    "poultry"
+   ],
    "priceFrom": 17,
    "inStock": true
   },
@@ -1144,7 +1806,7 @@
    "appellation": "Aop Castillon Cote de Bordeaux",
    "grapes": [
     "Cabernet Franc",
-    "Sauvignon",
+    "Sauvignon Blanc",
     "Malbec"
    ],
    "sweet": null,
@@ -1158,6 +1820,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 2,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "herbal",
+    "pepper",
+    "citrus"
+   ],
+   "pairings": [
+    "poultry",
+    "red-meat",
+    "cheese",
+    "seafood"
+   ],
    "priceFrom": 19,
    "inStock": true
   },
@@ -1169,7 +1849,7 @@
    "appellation": "Aop Fronsac",
    "grapes": [
     "Cabernet Franc",
-    "Sauvignon",
+    "Sauvignon Blanc",
     "Malbec"
    ],
    "sweet": null,
@@ -1183,6 +1863,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 2,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "herbal",
+    "pepper",
+    "citrus"
+   ],
+   "pairings": [
+    "poultry",
+    "red-meat",
+    "cheese",
+    "seafood"
+   ],
    "priceFrom": 51,
    "inStock": true
   },
@@ -1212,6 +1910,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 5,
+    "tannin": 5,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese"
+   ],
    "priceFrom": 110.75,
    "inStock": true
   },
@@ -1236,6 +1950,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "herbal",
+    "pepper",
+    "plum"
+   ],
+   "pairings": [
+    "poultry",
+    "red-meat",
+    "cheese",
+    "pasta"
+   ],
    "priceFrom": 28,
    "inStock": true
   },
@@ -1261,6 +1993,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese",
+    "poultry"
+   ],
    "priceFrom": 22.75,
    "inStock": true
   },
@@ -1291,6 +2041,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese",
+    "poultry"
+   ],
    "priceFrom": 18,
    "inStock": true
   },
@@ -1322,6 +2090,24 @@
     }
    ],
    "image": "images/st-nicolas.png",
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice",
+    "herbal"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese",
+    "red-meat"
+   ],
    "priceFrom": 25,
    "inStock": true
   },
@@ -1347,6 +2133,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice",
+    "herbal"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese",
+    "red-meat"
+   ],
    "priceFrom": 20.75,
    "inStock": true
   },
@@ -1370,6 +2174,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 5,
+    "tannin": 5,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese"
+   ],
    "priceFrom": 13.5,
    "inStock": true
   },
@@ -1395,6 +2215,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie",
+    "poultry"
+   ],
    "priceFrom": 17.5,
    "inStock": true
   },
@@ -1420,6 +2258,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 0,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie",
+    "poultry"
+   ],
    "priceFrom": 13.5,
    "inStock": true
   },
@@ -1450,6 +2306,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 3,
+    "acidity": 2,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie",
+    "poultry"
+   ],
    "priceFrom": 22,
    "inStock": true
   },
@@ -1494,6 +2368,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie",
+    "poultry"
+   ],
    "priceFrom": 26,
    "inStock": true
   },
@@ -1504,7 +2396,7 @@
    "producer": "Domaine de Blanville",
    "appellation": "IGP Pays d'Oc",
    "grapes": [
-    "Cabernet",
+    "Cabernet Sauvignon",
     "Merlot"
    ],
    "sweet": null,
@@ -1518,6 +2410,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese",
+    "poultry"
+   ],
    "priceFrom": 22.8,
    "inStock": true
   },
@@ -1529,7 +2439,7 @@
    "appellation": "IGP Pays d'Oc",
    "grapes": [
     "Grenache Blanc",
-    "Roussane"
+    "Roussanne"
    ],
    "sweet": null,
    "source": "Blanville CAV",
@@ -1542,6 +2452,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 0,
+    "acidity": 2,
+    "sweetness": 0
+   },
+   "flavours": [
+    "stone-fruit",
+    "herbal",
+    "floral",
+    "honey"
+   ],
+   "pairings": [
+    "seafood",
+    "fish",
+    "salad",
+    "poultry"
+   ],
    "priceFrom": 19.2,
    "inStock": true
   },
@@ -1589,6 +2517,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "herbal",
+    "earthy"
+   ],
+   "pairings": [
+    "pasta",
+    "red-meat",
+    "cheese"
+   ],
    "priceFrom": 36.5,
    "inStock": true
   },
@@ -1612,6 +2556,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 0,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "stone-fruit",
+    "butter"
+   ],
+   "pairings": [
+    "fish",
+    "poultry",
+    "seafood"
+   ],
    "priceFrom": 18.2,
    "inStock": true
   },
@@ -1636,6 +2596,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice",
+    "black-fruit"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese",
+    "red-meat"
+   ],
    "priceFrom": 18.2,
    "inStock": true
   },
@@ -1659,6 +2637,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie"
+   ],
    "priceFrom": 18.2,
    "inStock": true
   },
@@ -1701,6 +2695,24 @@
     }
    ],
    "image": "images/equinox-cabsyrah.png",
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal",
+    "pepper"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese",
+    "charcuterie"
+   ],
    "priceFrom": 23.75,
    "inStock": true
   },
@@ -1724,6 +2736,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 0,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "stone-fruit",
+    "butter"
+   ],
+   "pairings": [
+    "fish",
+    "poultry",
+    "seafood"
+   ],
    "priceFrom": 24.5,
    "inStock": true
   },
@@ -1765,6 +2793,22 @@
     }
    ],
    "image": "images/equinox-merlot.png",
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
    "priceFrom": 23.75,
    "inStock": true
   },
@@ -1788,6 +2832,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 0,
+    "acidity": 2,
+    "sweetness": 0
+   },
+   "flavours": [
+    "stone-fruit",
+    "floral",
+    "tropical"
+   ],
+   "pairings": [
+    "spicy-asian",
+    "poultry",
+    "seafood"
+   ],
    "priceFrom": 24.5,
    "inStock": true
   },
@@ -1811,6 +2871,21 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "herbal",
+    "pepper"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled"
+   ],
    "priceFrom": 23.75,
    "inStock": true
   },
@@ -1835,6 +2910,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese",
+    "poultry"
+   ],
    "priceFrom": 19,
    "inStock": true
   },
@@ -1858,6 +2951,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "herbal",
+    "pepper"
+   ],
+   "pairings": [
+    "poultry",
+    "red-meat",
+    "cheese"
+   ],
    "priceFrom": 18.5,
    "inStock": true
   },
@@ -1881,6 +2990,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 2,
+    "tannin": 0,
+    "acidity": 5,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "herbal",
+    "tropical"
+   ],
+   "pairings": [
+    "seafood",
+    "salad",
+    "fish"
+   ],
    "priceFrom": 18.5,
    "inStock": true
   },
@@ -1904,6 +3029,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 5,
+    "tannin": 5,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese"
+   ],
    "priceFrom": 13.5,
    "inStock": true
   },
@@ -1927,6 +3068,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
    "priceFrom": 13.5,
    "inStock": true
   },
@@ -2001,6 +3158,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie",
+    "poultry"
+   ],
    "priceFrom": 36.5,
    "inStock": true
   },
@@ -2011,7 +3186,8 @@
    "producer": "Domaine de Blanville",
    "appellation": "IGP Pays d'Oc",
    "grapes": [
-    "Chardonney Roussane"
+    "Chardonnay",
+    "Roussanne"
    ],
    "sweet": null,
    "source": "Blanville CAV",
@@ -2024,6 +3200,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 0,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "stone-fruit",
+    "butter",
+    "floral"
+   ],
+   "pairings": [
+    "fish",
+    "poultry",
+    "seafood",
+    "cheese"
+   ],
    "priceFrom": 19.2,
    "inStock": true
   },
@@ -2034,7 +3228,8 @@
    "producer": "Domaine de Blanville",
    "appellation": "IGP Pays d'Oc",
    "grapes": [
-    "Chardonney Roussane"
+    "Chardonnay",
+    "Roussanne"
    ],
    "sweet": null,
    "source": "Blanville CAV",
@@ -2047,6 +3242,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 0,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "stone-fruit",
+    "butter",
+    "floral"
+   ],
+   "pairings": [
+    "fish",
+    "poultry",
+    "seafood",
+    "cheese"
+   ],
    "priceFrom": 19.2,
    "inStock": true
   },
@@ -2057,7 +3270,8 @@
    "producer": "Domaine de Blanville",
    "appellation": "AOP Languedoc",
    "grapes": [
-    "Chardonney Roussane"
+    "Chardonnay",
+    "Roussanne"
    ],
    "sweet": null,
    "source": "Blanville CAV",
@@ -2070,6 +3284,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 0,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "stone-fruit",
+    "butter",
+    "floral"
+   ],
+   "pairings": [
+    "fish",
+    "poultry",
+    "seafood",
+    "cheese"
+   ],
    "priceFrom": 19.2,
    "inStock": true
   },
@@ -2080,7 +3312,8 @@
    "producer": "Domaine de Blanville",
    "appellation": "AOP Languedoc",
    "grapes": [
-    "Chardonney Roussane"
+    "Chardonnay",
+    "Roussanne"
    ],
    "sweet": null,
    "source": "Blanville WT",
@@ -2093,6 +3326,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 0,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "stone-fruit",
+    "butter",
+    "floral"
+   ],
+   "pairings": [
+    "fish",
+    "poultry",
+    "seafood",
+    "cheese"
+   ],
    "priceFrom": 19.5,
    "inStock": true
   },
@@ -2117,6 +3368,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 3,
+    "acidity": 2,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie",
+    "poultry"
+   ],
    "priceFrom": 19.5,
    "inStock": true
   },
@@ -2127,8 +3396,8 @@
    "producer": null,
    "appellation": null,
    "grapes": [
-    "Gaillac Wine",
-    "Mauzac Sauvignon."
+    "Mauzac",
+    "Sauvignon Blanc"
    ],
    "sweet": null,
    "source": "Bordeaux Wine",
@@ -2141,6 +3410,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 2,
+    "tannin": 0,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "stone-fruit",
+    "herbal",
+    "tropical"
+   ],
+   "pairings": [
+    "aperitif",
+    "seafood",
+    "salad",
+    "fish"
+   ],
    "priceFrom": 12,
    "inStock": true
   },
@@ -2151,7 +3438,9 @@
    "producer": null,
    "appellation": null,
    "grapes": [
-    "Syrah Braucol Cabernet"
+    "Syrah",
+    "Braucol",
+    "Cabernet Sauvignon"
    ],
    "sweet": null,
    "source": "Gayrel Wine",
@@ -2164,6 +3453,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie",
+    "cheese"
+   ],
    "priceFrom": 12,
    "inStock": true
   },
@@ -2177,7 +3484,7 @@
     "Chardonnay",
     "Viognier",
     "Roussanne",
-    "Marssanne."
+    "Marsanne"
    ],
    "sweet": null,
    "source": "Blanville CAV",
@@ -2196,6 +3503,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 0,
+    "acidity": 2,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "stone-fruit",
+    "butter",
+    "floral"
+   ],
+   "pairings": [
+    "fish",
+    "poultry",
+    "seafood",
+    "spicy-asian"
+   ],
    "priceFrom": 30.5,
    "inStock": true
   },
@@ -2225,6 +3550,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 0,
+    "acidity": 2,
+    "sweetness": 0
+   },
+   "flavours": [
+    "stone-fruit",
+    "floral",
+    "tropical"
+   ],
+   "pairings": [
+    "spicy-asian",
+    "poultry",
+    "seafood"
+   ],
    "priceFrom": 30.5,
    "inStock": true
   },
@@ -2276,6 +3617,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 2,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "earthy",
+    "spice",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "poultry",
+    "charcuterie"
+   ],
    "priceFrom": 18,
    "inStock": true
   },
@@ -2287,7 +3646,6 @@
    "appellation": "Cote de Roussillon Village",
    "grapes": [
     "Carignan",
-    "Shiraz",
     "Syrah",
     "Grenache",
     "Mourvedre"
@@ -2309,6 +3667,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "earthy",
+    "spice",
+    "pepper"
+   ],
+   "pairings": [
+    "charcuterie",
+    "grilled",
+    "red-meat",
+    "poultry"
+   ],
    "priceFrom": 37.45,
    "inStock": true
   },
@@ -2413,6 +3789,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie"
+   ],
    "priceFrom": 79,
    "inStock": true
   },
@@ -2437,6 +3829,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "dried-fruit",
+    "spice",
+    "black-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "cheese",
+    "pasta",
+    "grilled"
+   ],
    "priceFrom": 14.55,
    "inStock": true
   },
@@ -2490,6 +3900,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie"
+   ],
    "priceFrom": 80.2,
    "inStock": true
   },
@@ -2514,6 +3940,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese",
+    "poultry"
+   ],
    "priceFrom": 18.75,
    "inStock": true
   },
@@ -2524,9 +3968,8 @@
    "producer": "Biscardo",
    "appellation": "IGT Venito",
    "grapes": [
-    "Corvinone",
     "Corvina",
-    "Cabernet",
+    "Cabernet Sauvignon",
     "Merlot"
    ],
    "sweet": null,
@@ -2540,6 +3983,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "dried-fruit",
+    "spice",
+    "black-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "cheese",
+    "pasta",
+    "grilled"
+   ],
    "priceFrom": 20.6,
    "inStock": true
   },
@@ -2550,9 +4011,8 @@
    "producer": "Biscardo",
    "appellation": "IGT Venito",
    "grapes": [
-    "Corvinone",
     "Corvina",
-    "Cabernet",
+    "Cabernet Sauvignon",
     "Merlot"
    ],
    "sweet": null,
@@ -2566,6 +4026,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "dried-fruit",
+    "spice",
+    "black-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "cheese",
+    "pasta",
+    "grilled"
+   ],
    "priceFrom": 112.75,
    "inStock": true
   },
@@ -2576,7 +4054,7 @@
    "producer": "Baglio Gibellina",
    "appellation": "IGT Terre Siciliane",
    "grapes": [
-    "Zibibbo",
+    "Muscat",
     "Chardonnay"
    ],
    "sweet": null,
@@ -2590,6 +4068,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 2,
+    "tannin": 0,
+    "acidity": 2,
+    "sweetness": 2
+   },
+   "flavours": [
+    "floral",
+    "stone-fruit",
+    "tropical",
+    "citrus"
+   ],
+   "pairings": [
+    "aperitif",
+    "spicy-asian",
+    "dessert",
+    "fish"
+   ],
    "priceFrom": 14,
    "inStock": true
   },
@@ -2614,6 +4110,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 2,
+    "tannin": 0,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "floral",
+    "stone-fruit",
+    "butter"
+   ],
+   "pairings": [
+    "seafood",
+    "salad",
+    "aperitif",
+    "fish"
+   ],
    "priceFrom": 19.35,
    "inStock": true
   },
@@ -2625,7 +4139,7 @@
    "appellation": "Cotes de Thongue",
    "grapes": [
     "Syrah",
-    "Cabernet",
+    "Cabernet Sauvignon",
     "Merlot",
     "Grenache"
    ],
@@ -2646,6 +4160,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "cedar"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie",
+    "cheese"
+   ],
    "priceFrom": 36.25,
    "inStock": true
   },
@@ -2676,6 +4208,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 0,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "stone-fruit",
+    "floral",
+    "tropical",
+    "citrus"
+   ],
+   "pairings": [
+    "spicy-asian",
+    "poultry",
+    "seafood",
+    "salad"
+   ],
    "priceFrom": 36.25,
    "inStock": true
   },
@@ -2711,6 +4261,22 @@
     }
    ],
    "image": "images/perle-noire.png",
+   "profile": {
+    "body": 5,
+    "tannin": 5,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese"
+   ],
    "priceFrom": 40.5,
    "inStock": true
   },
@@ -2735,6 +4301,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice",
+    "black-fruit"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese",
+    "red-meat"
+   ],
    "priceFrom": 15.2,
    "inStock": true
   },
@@ -2745,7 +4329,7 @@
    "producer": "Domaine de l'Arjolle",
    "appellation": "Cotes de Thongue",
    "grapes": [
-    "Sauvignon",
+    "Sauvignon Blanc",
     "Viognier"
    ],
    "sweet": null,
@@ -2759,6 +4343,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 0,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "herbal",
+    "tropical",
+    "stone-fruit"
+   ],
+   "pairings": [
+    "seafood",
+    "salad",
+    "fish",
+    "spicy-asian"
+   ],
    "priceFrom": 15.2,
    "inStock": true
   },
@@ -2788,6 +4390,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 2,
+    "acidity": 2,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "spice",
+    "herbal"
+   ],
+   "pairings": [
+    "grilled",
+    "poultry",
+    "charcuterie"
+   ],
    "priceFrom": 34.5,
    "inStock": true
   },
@@ -2798,7 +4416,7 @@
    "producer": "Biscardo",
    "appellation": "Doc Spumate",
    "grapes": [
-    "Millesimato"
+    "Glera"
    ],
    "sweet": null,
    "source": "Biscardo CAV",
@@ -2823,6 +4441,22 @@
     }
    ],
    "image": "images/prosecco-millesimato.png",
+   "profile": {
+    "body": 1,
+    "tannin": 0,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "floral",
+    "stone-fruit"
+   ],
+   "pairings": [
+    "aperitif",
+    "seafood",
+    "salad"
+   ],
    "priceFrom": 19.35,
    "inStock": true
   },
@@ -2833,8 +4467,7 @@
    "producer": "Modella",
    "appellation": "Doc Spumente",
    "grapes": [
-    "Prosecco",
-    "Sparking White"
+    "Glera"
    ],
    "sweet": null,
    "source": "Biscardo CAV",
@@ -2847,6 +4480,22 @@
     }
    ],
    "image": "images/prosecco-millesimato.png",
+   "profile": {
+    "body": 1,
+    "tannin": 0,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "floral",
+    "stone-fruit"
+   ],
+   "pairings": [
+    "aperitif",
+    "seafood",
+    "salad"
+   ],
    "priceFrom": 16.75,
    "inStock": true
   },
@@ -2872,6 +4521,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese",
+    "poultry"
+   ],
    "priceFrom": 30,
    "inStock": true
   },
@@ -2882,9 +4549,9 @@
    "producer": "Casato Mastino",
    "appellation": "Ripasso Valpolicella DOC Superiore",
    "grapes": [
-    "Corvina Veronese",
-    "Moli.",
-    "Rondi."
+    "Corvina",
+    "Molinara",
+    "Rondinella"
    ],
    "sweet": null,
    "source": "Biscardo CAV",
@@ -2897,6 +4564,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "dried-fruit",
+    "spice",
+    "floral"
+   ],
+   "pairings": [
+    "red-meat",
+    "cheese",
+    "pasta",
+    "aperitif"
+   ],
    "priceFrom": 18.75,
    "inStock": true
   },
@@ -2920,6 +4605,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
    "priceFrom": 27.5,
    "inStock": true
   },
@@ -2930,7 +4631,7 @@
    "producer": "Biscardo",
    "appellation": "IGT Veneto",
    "grapes": [
-    "Pinot Nero"
+    "Pinot Noir"
    ],
    "sweet": null,
    "source": "Biscardo CAV",
@@ -2949,6 +4650,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 2,
+    "tannin": 1,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "floral",
+    "earthy"
+   ],
+   "pairings": [
+    "poultry",
+    "fish",
+    "cheese"
+   ],
    "priceFrom": 19.35,
    "inStock": true
   },
@@ -2973,6 +4690,21 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "earthy",
+    "spice"
+   ],
+   "pairings": [
+    "red-meat",
+    "pasta"
+   ],
    "priceFrom": 16.5,
    "inStock": true
   },
@@ -2996,6 +4728,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 5,
+    "tannin": 5,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese"
+   ],
    "priceFrom": 14.1,
    "inStock": true
   },
@@ -3006,8 +4754,7 @@
    "producer": "Domaine de Blanville",
    "appellation": "IGP Paydoc",
    "grapes": [
-    "Grenache",
-    "Cinsault"
+    "Grenache"
    ],
    "sweet": null,
    "source": "Blanville CAV",
@@ -3020,6 +4767,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 1,
+    "acidity": 2,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "spice",
+    "herbal"
+   ],
+   "pairings": [
+    "grilled",
+    "poultry",
+    "charcuterie"
+   ],
    "priceFrom": 14.1,
    "inStock": true
   },
@@ -3043,6 +4806,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
    "priceFrom": 14.1,
    "inStock": true
   },
@@ -3066,6 +4845,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 2,
+    "tannin": 0,
+    "acidity": 5,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "herbal",
+    "tropical"
+   ],
+   "pairings": [
+    "seafood",
+    "salad",
+    "fish"
+   ],
    "priceFrom": 14.1,
    "inStock": true
   },
@@ -3089,6 +4884,21 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 0,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "herbal"
+   ],
+   "pairings": [
+    "seafood",
+    "fish",
+    "salad"
+   ],
    "priceFrom": 14.1,
    "inStock": true
   },
@@ -3113,6 +4923,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice",
+    "black-fruit"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese",
+    "red-meat"
+   ],
    "priceFrom": 17.42,
    "inStock": true
   },
@@ -3123,7 +4951,8 @@
    "producer": null,
    "appellation": null,
    "grapes": [
-    "Mauzac Sauvignon"
+    "Mauzac",
+    "Sauvignon Blanc"
    ],
    "sweet": null,
    "source": "Gayrel Wine",
@@ -3136,6 +4965,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 2,
+    "tannin": 0,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "stone-fruit",
+    "herbal",
+    "tropical"
+   ],
+   "pairings": [
+    "aperitif",
+    "seafood",
+    "salad",
+    "fish"
+   ],
    "priceFrom": 12,
    "inStock": true
   },
@@ -3159,6 +5006,21 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 2,
+    "tannin": 0,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "stone-fruit"
+   ],
+   "pairings": [
+    "seafood",
+    "salad",
+    "aperitif"
+   ],
    "priceFrom": 14.55,
    "inStock": true
   },
@@ -3169,7 +5031,7 @@
    "producer": "Biscardo",
    "appellation": "Doc Sicilia",
    "grapes": [
-    "Nero D'Avola",
+    "Nero d'Avola",
     "Frappato"
    ],
    "sweet": null,
@@ -3189,6 +5051,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "plum",
+    "spice",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "pasta",
+    "aperitif"
+   ],
    "priceFrom": 26,
    "inStock": true
   },
@@ -3199,7 +5079,7 @@
    "producer": "Biscardo",
    "appellation": "IGT Terre Sicilia",
    "grapes": [
-    "Zibibbo"
+    "Muscat"
    ],
    "sweet": null,
    "source": "Biscardo CAV",
@@ -3212,6 +5092,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 2,
+    "tannin": 0,
+    "acidity": 2,
+    "sweetness": 2
+   },
+   "flavours": [
+    "floral",
+    "stone-fruit",
+    "tropical"
+   ],
+   "pairings": [
+    "aperitif",
+    "spicy-asian",
+    "dessert"
+   ],
    "priceFrom": 26,
    "inStock": true
   },
@@ -3225,7 +5121,6 @@
     "Merlot",
     "Braucol",
     "Duras",
-    "Shiraz",
     "Syrah"
    ],
    "sweet": null,
@@ -3239,6 +5134,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice",
+    "pepper"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese",
+    "charcuterie"
+   ],
    "priceFrom": 24.25,
    "inStock": true
   },
@@ -3249,7 +5162,7 @@
    "producer": "Biscardo",
    "appellation": null,
    "grapes": [
-    "Corvina Veronese",
+    "Corvina",
     "Rondinella",
     "Molinara"
    ],
@@ -3270,6 +5183,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "dried-fruit",
+    "spice",
+    "floral"
+   ],
+   "pairings": [
+    "red-meat",
+    "cheese",
+    "pasta",
+    "aperitif"
+   ],
    "priceFrom": 24.68,
    "inStock": true
   },
@@ -3280,7 +5211,8 @@
    "producer": null,
    "appellation": null,
    "grapes": [
-    "Haut Medoc"
+    "Duras",
+    "Cabernet Sauvignon"
    ],
    "sweet": null,
    "source": "Bordeaux Wine",
@@ -3293,6 +5225,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "pepper",
+    "black-fruit",
+    "cedar"
+   ],
+   "pairings": [
+    "red-meat",
+    "charcuterie",
+    "grilled",
+    "cheese"
+   ],
    "priceFrom": 11,
    "inStock": true
   },
@@ -3303,7 +5253,7 @@
    "producer": null,
    "appellation": null,
    "grapes": [
-    "Igp Cote De Tarne"
+    "Merlot"
    ],
    "sweet": null,
    "source": "Bordeaux Wine",
@@ -3316,6 +5266,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
    "priceFrom": 11,
    "inStock": true
   },
@@ -3326,7 +5292,6 @@
    "producer": "Vignobles Gayrel",
    "appellation": "AOP Gaillac",
    "grapes": [
-    "Shiraz",
     "Syrah",
     "Merlot",
     "Braucol",
@@ -3355,6 +5320,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie",
+    "poultry"
+   ],
    "priceFrom": 17.75,
    "inStock": true
   },
@@ -3684,6 +5667,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 2,
+    "tannin": 0,
+    "acidity": 2,
+    "sweetness": 2
+   },
+   "flavours": [
+    "floral",
+    "stone-fruit",
+    "tropical"
+   ],
+   "pairings": [
+    "aperitif",
+    "spicy-asian",
+    "dessert"
+   ],
    "priceFrom": 16.25,
    "inStock": false
   },
@@ -3707,6 +5706,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
    "priceFrom": 33,
    "inStock": false
   },
@@ -3730,6 +5745,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 0,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "stone-fruit",
+    "butter"
+   ],
+   "pairings": [
+    "fish",
+    "poultry",
+    "seafood"
+   ],
    "priceFrom": 24.25,
    "inStock": false
   },
@@ -3740,7 +5771,9 @@
    "producer": "Domaine de Blanville",
    "appellation": "IGP Pays d'Oc",
    "grapes": [
-    "Cabernet Sauvignon"
+    "Cabernet Sauvignon",
+    "Syrah",
+    "Merlot"
    ],
    "sweet": null,
    "source": "Blanville WT",
@@ -3753,6 +5786,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal",
+    "pepper"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese",
+    "charcuterie"
+   ],
    "priceFrom": 35,
    "inStock": false
   },
@@ -3794,6 +5845,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
    "priceFrom": 187,
    "inStock": false
   },
@@ -3817,6 +5884,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 0,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
    "priceFrom": 18,
    "inStock": false
   },
@@ -3827,8 +5910,7 @@
    "producer": "Chateau Blason D'Issan",
    "appellation": "AOC Margaux",
    "grapes": [
-    "Cabernet Sauvignon",
-    "Merlot"
+    "Cabernet Sauvignon"
    ],
    "sweet": null,
    "source": "Bordeaux Wine",
@@ -3841,6 +5923,22 @@
     }
    ],
    "image": "images/blason-issan.png",
+   "profile": {
+    "body": 5,
+    "tannin": 5,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese"
+   ],
    "priceFrom": 63,
    "inStock": false
   },
@@ -3866,6 +5964,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice",
+    "black-fruit"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese",
+    "red-meat"
+   ],
    "priceFrom": 15,
    "inStock": false
   },
@@ -3889,6 +6005,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
    "priceFrom": 13,
    "inStock": false
   },
@@ -3920,6 +6052,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese",
+    "poultry"
+   ],
    "priceFrom": 95,
    "inStock": false
   },
@@ -3943,6 +6093,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie"
+   ],
    "priceFrom": 63,
    "inStock": false
   },
@@ -3988,6 +6154,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice",
+    "black-fruit"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese",
+    "red-meat"
+   ],
    "priceFrom": 58.75,
    "inStock": false
   },
@@ -4018,6 +6202,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 3,
+    "acidity": 2,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie",
+    "poultry"
+   ],
    "priceFrom": 18,
    "inStock": false
   },
@@ -4044,6 +6246,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie",
+    "poultry"
+   ],
    "priceFrom": 36.5,
    "inStock": false
   },
@@ -4070,6 +6290,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie",
+    "poultry"
+   ],
    "priceFrom": 50,
    "inStock": false
   },
@@ -4094,6 +6332,24 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 3,
+    "acidity": 2,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie",
+    "poultry"
+   ],
    "priceFrom": 32,
    "inStock": false
   },
@@ -4103,9 +6359,7 @@
    "colour": "red",
    "producer": null,
    "appellation": null,
-   "grapes": [
-    "Haut Medoc"
-   ],
+   "grapes": [],
    "sweet": null,
    "source": "Bordeaux Wine",
    "variants": [
@@ -4127,7 +6381,7 @@
    "producer": null,
    "appellation": null,
    "grapes": [
-    "Haut Medoc"
+    "Syrah"
    ],
    "sweet": null,
    "source": "Bordeaux Wine",
@@ -4146,6 +6400,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 1,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie"
+   ],
    "priceFrom": 11,
    "inStock": false
   },
@@ -4181,6 +6451,22 @@
     }
    ],
    "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie"
+   ],
    "priceFrom": 35,
    "inStock": false
   },

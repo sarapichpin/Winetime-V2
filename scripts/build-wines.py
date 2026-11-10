@@ -69,6 +69,98 @@ def clean_appellation(raw):
     return out or None
 
 
+# --- Grape knowledge: canonical name -> (regex on normalised text, style traits) -------------------------
+# Traits are indicative grape-typical styles (not producer tasting notes): body/tannin/acidity 1-5,
+# sweetness 0 (dry) - 4 (sweet). flavours / pairings are translation keys used by js/catalogue.js.
+GRAPE_TRAITS = {
+    "Syrah":              (r"syrah|shiraz",                   dict(body=4, tannin=4, acidity=3, flavours=["black-fruit", "pepper", "spice"], pairings=["red-meat", "grilled", "charcuterie"])),
+    "Grenache":           (r"grenache(?! blanc)|garnacha",    dict(body=4, tannin=2, acidity=2, flavours=["red-fruit", "spice", "herbal"], pairings=["grilled", "poultry", "charcuterie"])),
+    "Merlot":             (r"merlot",                         dict(body=3, tannin=3, acidity=3, flavours=["red-fruit", "plum", "soft-spice"], pairings=["poultry", "pasta", "cheese"])),
+    "Cabernet Sauvignon": (r"cabernet\s*sa?[ou]v[ig]+n|cab\.?\s*sauv|cabernet(?!\s*franc)(?!\s*sauv)", dict(body=5, tannin=5, acidity=4, flavours=["black-fruit", "cedar", "herbal"], pairings=["red-meat", "grilled", "cheese"])),
+    "Cabernet Franc":     (r"cabernet\s*franc|cab\.?\s*franc", dict(body=3, tannin=3, acidity=4, flavours=["red-fruit", "herbal", "pepper"], pairings=["poultry", "red-meat", "cheese"])),
+    "Malbec":             (r"malbec|cot\b|auxerrois",        dict(body=4, tannin=4, acidity=3, flavours=["black-fruit", "plum", "spice"], pairings=["red-meat", "grilled"])),
+    "Carignan":           (r"carignan",                       dict(body=4, tannin=4, acidity=4, flavours=["black-fruit", "earthy", "spice"], pairings=["charcuterie", "grilled"])),
+    "Mourvedre":          (r"mourv[eè]dre|mouvedre|monastrell", dict(body=5, tannin=5, acidity=3, flavours=["black-fruit", "earthy", "spice"], pairings=["red-meat", "grilled"])),
+    "Cinsault":           (r"cinsault|cinsaut",               dict(body=2, tannin=2, acidity=3, flavours=["red-fruit", "floral"], pairings=["poultry", "aperitif", "salad"])),
+    "Duras":              (r"duras",                          dict(body=3, tannin=4, acidity=3, flavours=["red-fruit", "pepper"], pairings=["red-meat", "charcuterie"])),
+    "Braucol":            (r"braucol|fer servadou",           dict(body=3, tannin=4, acidity=4, flavours=["red-fruit", "pepper", "herbal"], pairings=["charcuterie", "grilled"])),
+    "Carmenere":          (r"carmenere",                      dict(body=4, tannin=4, acidity=3, flavours=["black-fruit", "herbal", "pepper"], pairings=["red-meat", "grilled"])),
+    "Sangiovese":         (r"sangiovese",                     dict(body=3, tannin=4, acidity=4, flavours=["red-fruit", "herbal", "earthy"], pairings=["pasta", "red-meat", "cheese"])),
+    "Corvina":            (r"corvina|corvinone",              dict(body=4, tannin=3, acidity=4, flavours=["red-fruit", "dried-fruit", "spice"], pairings=["red-meat", "cheese", "pasta"])),
+    "Rondinella":         (r"rondi",                          dict(body=3, tannin=3, acidity=3, flavours=["red-fruit", "floral"], pairings=["pasta", "cheese"])),
+    "Molinara":           (r"moli",                           dict(body=2, tannin=2, acidity=4, flavours=["red-fruit", "floral"], pairings=["pasta", "aperitif"])),
+    "Nero d'Avola":       (r"nero d.?avola",                  dict(body=4, tannin=4, acidity=3, flavours=["black-fruit", "plum", "spice"], pairings=["red-meat", "grilled", "pasta"])),
+    "Pinot Noir":         (r"pinot (nero|noir)",              dict(body=2, tannin=2, acidity=4, flavours=["red-fruit", "floral", "earthy"], pairings=["poultry", "fish", "cheese"])),
+    "Frappato":           (r"frappato",                       dict(body=2, tannin=2, acidity=3, flavours=["red-fruit", "floral"], pairings=["aperitif", "poultry", "fish"])),
+    "Malvasia Nera":      (r"malvasia nera",                  dict(body=3, tannin=3, acidity=3, flavours=["black-fruit", "spice"], pairings=["pasta", "red-meat"])),
+    "Negroamaro":         (r"negroamaro",                     dict(body=4, tannin=4, acidity=3, flavours=["black-fruit", "earthy"], pairings=["red-meat", "pasta"])),
+    "Chardonnay":         (r"chardonn?(a|e)y?",               dict(body=3, tannin=0, acidity=3, flavours=["citrus", "stone-fruit", "butter"], pairings=["fish", "poultry", "seafood"])),
+    "Sauvignon Blanc":    (r"sauvignon blanc|(?<!cabernet )(?<!cab )(?<!cab\.)sauvignon(?!\s*,?\s*(syrah|merlot))(?! cabernet)", dict(body=2, tannin=0, acidity=5, flavours=["citrus", "herbal", "tropical"], pairings=["seafood", "salad", "fish"])),
+    "Viognier":           (r"viognier",                       dict(body=4, tannin=0, acidity=2, flavours=["stone-fruit", "floral", "tropical"], pairings=["spicy-asian", "poultry", "seafood"])),
+    "Roussanne":          (r"rouss?ann?e",                    dict(body=4, tannin=0, acidity=3, flavours=["stone-fruit", "floral", "honey"], pairings=["fish", "poultry", "cheese"])),
+    "Marsanne":           (r"mars+anne",                      dict(body=4, tannin=0, acidity=2, flavours=["stone-fruit", "floral", "honey"], pairings=["fish", "poultry"])),
+    "Grenache Blanc":     (r"grenache blanc",                 dict(body=3, tannin=0, acidity=2, flavours=["stone-fruit", "herbal"], pairings=["seafood", "fish", "salad"])),
+    "Rolle":              (r"\brolle\b|vermentino",         dict(body=3, tannin=0, acidity=4, flavours=["citrus", "herbal"], pairings=["seafood", "fish", "salad"])),
+    "Semillon":           (r"semillon",                       dict(body=4, tannin=0, acidity=3, flavours=["stone-fruit", "honey", "citrus"], pairings=["fish", "poultry", "cheese"])),
+    "Mauzac":             (r"mauzac",                         dict(body=2, tannin=0, acidity=4, flavours=["citrus", "stone-fruit"], pairings=["aperitif", "seafood"])),
+    "Muscat":             (r"muscat|zibibbo|moscato",         dict(body=2, tannin=0, acidity=2, sweetness=2, flavours=["floral", "stone-fruit", "tropical"], pairings=["aperitif", "spicy-asian", "dessert"])),
+    "Grillo":             (r"grillo",                         dict(body=3, tannin=0, acidity=4, flavours=["citrus", "stone-fruit"], pairings=["seafood", "fish", "pasta"])),
+    "Garganega":          (r"garganega",                      dict(body=2, tannin=0, acidity=3, flavours=["citrus", "floral"], pairings=["seafood", "salad", "aperitif"])),
+    "Pinot Grigio":       (r"pinot grigio",                   dict(body=2, tannin=0, acidity=3, flavours=["citrus", "stone-fruit"], pairings=["seafood", "salad", "aperitif"])),
+    "Glera":              (r"glera|prosecco",                 dict(body=1, tannin=0, acidity=4, flavours=["citrus", "floral", "stone-fruit"], pairings=["aperitif", "seafood", "salad"])),
+}
+GRAPE_RX = [(g, re.compile(rx, re.I)) for g, (rx, _) in GRAPE_TRAITS.items()]
+PAIRING_DEFAULT = {"red": ["red-meat", "cheese"], "white": ["fish", "salad"], "rose": ["salad", "aperitif"], "sparkling": ["aperitif"]}
+
+
+def extract_grapes(*texts):
+    """Known grape names found in the given texts, in order of first appearance."""
+    text = norm(" ".join(t for t in texts if t))
+    found = []
+    for g, rx in GRAPE_RX:
+        m = rx.search(text)
+        if m:
+            found.append((m.start(), g))
+    found.sort()
+    out = []
+    for _, g in found:
+        if g not in out:
+            out.append(g)
+    if "Cabernet Sauvignon" in out and "Cabernet Franc" in out and not re.search(r"cabernet\s*sa?[ou]v|cab\.?\s*sauv", text):
+        out.remove("Cabernet Sauvignon")
+    return out
+
+
+def style_profile(colour, grapes, name, sweet):
+    """Average the grape traits into a wine-level profile; None for spirits / unknown grapes."""
+    if colour == "spirit":
+        return None
+    n = norm(name)
+    traits = [GRAPE_TRAITS[g][1] for g in grapes if g in GRAPE_TRAITS]
+    if not traits:
+        return None
+    avg = lambda k: round(sum(t.get(k, 0) for t in traits) / len(traits))
+    prof = dict(body=max(1, avg("body")), tannin=avg("tannin"), acidity=max(1, avg("acidity")),
+                sweetness=max(t.get("sweetness", 0) for t in traits))
+    if colour in ("white", "rose", "sparkling"):
+        prof["tannin"] = 0 if colour != "rose" else min(prof["tannin"], 1)
+    if sweet:
+        prof["sweetness"] = 2
+    if "amarone" in n:
+        prof.update(body=5, tannin=4, sweetness=1)
+    flavours, pairings = [], []
+    for t in traits:
+        for key, bucket in (("flavours", flavours), ("pairings", pairings)):
+            for v in t[key]:
+                if v not in bucket:
+                    bucket.append(v)
+    if "amarone" in n:
+        flavours = ["dried-fruit"] + [f for f in flavours if f != "dried-fruit"]
+    if not pairings:
+        pairings = list(PAIRING_DEFAULT.get(colour, []))
+    return dict(profile=prof, flavours=flavours[:4], pairings=pairings[:4])
+
+
 def norm(s):
     return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
 
@@ -139,8 +231,7 @@ def parse(o):
         if producer and norm(producer).startswith(("aop", "aoc", "igp")):
             appellation, producer = appellation or producer, None
         appellation = clean_appellation(appellation)
-        grapes = [closest(g, GRAPES, 0.8) or g for g in grapes]
-        grapes = list(dict.fromkeys(grapes))
+        grapes = extract_grapes(o["desc"]) or extract_grapes(name)
     return dict(base=base, colour=colour, producer=producer, appellation=appellation, grapes=grapes,
                 sweet=sweet, year=int(year.group(0)) if year else None, size=size,
                 price=o["price"], in_stock=(o["stock"] or 0) > 0, category=cat, name=name)
@@ -171,6 +262,7 @@ def main(src):
         img = next((f for kw, f in IMAGES if any(kw in n for n in g["_names"]) or kw in norm(g["name"])), None)
         priced = [v["price"] for v in g["variants"] if v["price"] > 0]
         g["image"] = ("images/" + img) if img else None
+        g.update(style_profile(g["colour"], g["grapes"], g["name"], g["sweet"]) or {})
         g["priceFrom"] = min(priced) if priced else None
         g["inStock"] = any(v["inStock"] for v in g["variants"])
         del g["_names"]
@@ -182,7 +274,8 @@ def main(src):
     c = collections.Counter(w["colour"] for w in wines)
     print(f"{len(items)} products -> {len(wines)} wines ({skipped} skipped). By colour: {dict(c)}")
     print("with image:", sum(1 for w in wines if w["image"]), " with grapes:", sum(1 for w in wines if w["grapes"]),
-          " with producer:", sum(1 for w in wines if w["producer"]))
+          " with producer:", sum(1 for w in wines if w["producer"]),
+          " with profile:", sum(1 for w in wines if w.get("profile")))
 
 
 if __name__ == "__main__":
