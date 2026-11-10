@@ -17,7 +17,7 @@
   var PAGE_FILE = {
     home: "index.html", about: "about.html", event: "event-wedding.html",
     bar: "bar-a-vin.html", contact: "contact.html", blog: "blog.html",
-    forum: "forum.html", cookie: "cookie-policy.html", vineyards: "vineyards.html"
+    forum: "forum.html", cookie: "cookie-policy.html", vineyards: "vineyards.html", wines: "wines.html"
   };
 
   /* ------------------------------------------------------------------ */
@@ -47,7 +47,7 @@
   /* ------------------------------------------------------------------ */
   var I18N = {
     en: {
-      navHome: "Home", navShop: "Shop", navEvent: "Event &amp; Wedding", navBar: "Bar &agrave; Vin", navAbout: "About",
+      navHome: "Home", navWines: "Wines", navShop: "Shop", navEvent: "Event &amp; Wedding", navBar: "Bar &agrave; Vin", navAbout: "About",
       navCommunities: "Communities", navBlog: "Blog", navForum: "Forum", navContact: "Contact us", navIntranet: "Intranet",
       shopAria: "opens the official Winetime shop in a new tab",
       intranetAria: "opens the Winetime intranet in a new tab",
@@ -74,7 +74,7 @@
       goToSlide: "Go to slide {n}"
     },
     fr: {
-      navHome: "Accueil", navShop: "Boutique", navEvent: "Événement &amp; Mariage", navBar: "Bar &agrave; Vin", navAbout: "À propos",
+      navHome: "Accueil", navWines: "Vins", navShop: "Boutique", navEvent: "Événement &amp; Mariage", navBar: "Bar &agrave; Vin", navAbout: "À propos",
       navCommunities: "Communauté", navBlog: "Blog", navForum: "Forum", navContact: "Contact", navIntranet: "Intranet",
       shopAria: "ouvre la boutique officielle Winetime dans un nouvel onglet",
       intranetAria: "ouvre l'intranet Winetime dans un nouvel onglet",
@@ -101,7 +101,7 @@
       goToSlide: "Aller à la diapositive {n}"
     },
     zh: {
-      navHome: "首页", navShop: "商店", navEvent: "活动与婚礼", navBar: "品酒吧", navAbout: "关于我们",
+      navHome: "首页", navWines: "葡萄酒", navShop: "商店", navEvent: "活动与婚礼", navBar: "品酒吧", navAbout: "关于我们",
       navCommunities: "社区", navBlog: "博客", navForum: "论坛", navContact: "联系我们", navIntranet: "内部系统",
       shopAria: "在新标签页中打开 Winetime 官方商店",
       intranetAria: "在新标签页中打开 Winetime 内部系统",
@@ -128,7 +128,7 @@
       goToSlide: "转到第 {n} 张幻灯片"
     },
     km: {
-      navHome: "ទំព័រដើម", navShop: "ហាង", navEvent: "កម្មវិធី &amp; អាពាហ៍ពិពាហ៍", navBar: "បារស្រាទំពាំងបាយជូរ", navAbout: "អំពីយើង",
+      navHome: "ទំព័រដើម", navWines: "ស្រា", navShop: "ហាង", navEvent: "កម្មវិធី &amp; អាពាហ៍ពិពាហ៍", navBar: "បារស្រាទំពាំងបាយជូរ", navAbout: "អំពីយើង",
       navCommunities: "សហគមន៍", navBlog: "ប្លុក", navForum: "វេទិកា", navContact: "ទាក់ទងយើង", navIntranet: "អ៊ីនត្រាណែត",
       shopAria: "បើកហាងផ្លូវការ Winetime នៅផ្ទាំងថ្មី",
       intranetAria: "បើកអ៊ីនត្រាណែត Winetime នៅផ្ទាំងថ្មី",
@@ -178,6 +178,7 @@
   function getNav() {
     return [
       { key: "home", label: t("navHome"), href: "index.html" },
+      { key: "wines", label: t("navWines"), href: "wines.html" },
       { key: "shop", label: t("navShop"), href: SHOP_URL, external: true, shop: true, ariaSuffix: t("shopAria") },
       { key: "event", label: t("navEvent"), href: "event-wedding.html" },
       { key: "bar", label: t("navBar"), href: "bar-a-vin.html" },
@@ -322,6 +323,7 @@
             "<h4>" + t("footerExplore") + "</h4>" +
             "<ul>" +
               '<li><a href="index.html">' + t("footerHome") + "</a></li>" +
+              '<li><a href="wines.html">' + t("navWines") + "</a></li>" +
               '<li><a href="about.html">' + t("footerAboutUs") + "</a></li>" +
               '<li><a href="event-wedding.html">' + t("footerEvent") + "</a></li>" +
               '<li><a href="bar-a-vin.html">' + t("footerBar") + "</a></li>" +

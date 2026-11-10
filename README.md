@@ -21,6 +21,17 @@ Every **Shop** link on this site (nav, footer, product cards, CTAs) points out t
 - `images/` — Licensed hero/banner photography (see **Images** below).
 - `fr/`, `zh/`, `km/` — Full French, Simplified Chinese and Khmer translations (see **Languages** below).
 
+## Wine catalogue
+
+`wines.html` (and `fr/`, `zh/`, `km/` copies) is a searchable, filterable catalogue of the Odoo range: search by name/producer/grape, filter by style, producer and stock, open any wine to see its vintages and sizes. It is a **read-only discovery layer** — every Buy button deep-links to `winetime-asia.odoo.com/shop?search=…`, so Odoo stays the only place for cart, pricing and checkout.
+
+- `data/wines.json` — the public snapshot the page loads. Wines are grouped from Odoo products (vintages and magnums become variants); only public-safe fields are kept (no cost, SKU, barcode or stock counts, just an in-stock flag). Prices are USD.
+- `scripts/build-wines.py <odoo-export.json>` — rebuilds `data/wines.json` from an Odoo product export (`name, price, category, desc, stock`). Re-run whenever the catalogue changes, then bump the `?v=` asset version and `CACHE_VERSION` in `sw.js`.
+- `scripts/gen-wines-pages.py` — regenerates the four `wines.html` pages from each locale's `vineyards.html` shell.
+- `js/catalogue.js` — rendering, filters, detail dialog, and the catalogue UI strings for the four locales (the Khmer text should be reviewed by a native speaker).
+- Wines without a photo show a coloured bottle placeholder; add `images/<name>.png` and map it in `IMAGES` in `build-wines.py`.
+- Grape/appellation/producer come from free-text Odoo descriptions and are cleaned with a small alias list; fixing the typos at the source in Odoo (or adding structured fields) will improve the catalogue.
+
 ## Languages
 
 The site ships in English (root), French (`/fr/`), Simplified Chinese (`/zh/`) and Khmer (`/km/`) — pick one from the language switcher in the header (a globe menu on desktop, a row of buttons in the mobile drawer) or the footer. English is the default/canonical language; every page has matching translated copies at the same filename under `fr/`, `zh/` and `km/` (e.g. `about.html` ↔ `fr/about.html` ↔ `zh/about.html` ↔ `km/about.html`), plus `hreflang` alternate tags in each page's `<head>` and in `sitemap.xml` for search engines.

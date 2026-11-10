@@ -1,0 +1,186 @@
+/*!
+ * Winetime Asia — wine catalogue (read-only discovery layer)
+ * Loads data/wines.json, renders a searchable/filterable grid and a detail
+ * dialog. Every Buy action deep-links to the Odoo shop (system of record).
+ */
+(function () {
+  "use strict";
+
+  var SHOP_URL = "https://winetime-asia.odoo.com/shop";
+  var locale = document.body.getAttribute("data-locale") || "en";
+  var depth = locale === "en" ? "" : "../";
+
+  var T = {
+    en: { search: "Search a wine, producer or grape", all: "All", red: "Red", white: "White", rose: "Rosé", sparkling: "Sparkling", spirit: "Spirits",
+          producer: "Producer", allProducers: "All producers", inStock: "In stock only", sort: "Sort", sortFeatured: "Featured", sortPriceAsc: "Price: low to high",
+          sortPriceDesc: "Price: high to low", sortName: "Name A–Z", count: "{n} wines", from: "from", buy: "Buy on the shop", stock: "In stock", out: "Out of stock",
+          grapes: "Grapes", appellation: "Appellation", vintages: "Vintages & sizes", size: "Bottle", noMatch: "No wine matches these filters.", reset: "Reset filters",
+          close: "Close", loadError: "The catalogue could not be loaded. Please try again.", semiSweet: "Semi-sweet", nv: "Non-vintage", magnum: "Magnum 1.5L", bottle: "Bottle {n}cl", details: "Details",
+          priceNote: "Prices in USD. Final price and availability are confirmed at checkout on the shop." },
+    fr: { search: "Chercher un vin, un producteur ou un cépage", all: "Tous", red: "Rouge", white: "Blanc", rose: "Rosé", sparkling: "Pétillant", spirit: "Spiritueux",
+          producer: "Producteur", allProducers: "Tous les producteurs", inStock: "En stock uniquement", sort: "Trier", sortFeatured: "Sélection", sortPriceAsc: "Prix croissant",
+          sortPriceDesc: "Prix décroissant", sortName: "Nom A–Z", count: "{n} vins", from: "dès", buy: "Acheter sur la boutique", stock: "En stock", out: "Rupture de stock",
+          grapes: "Cépages", appellation: "Appellation", vintages: "Millésimes et formats", size: "Format", noMatch: "Aucun vin ne correspond à ces filtres.", reset: "Réinitialiser",
+          close: "Fermer", loadError: "Le catalogue n’a pas pu être chargé. Veuillez réessayer.", semiSweet: "Demi-doux", nv: "Sans millésime", magnum: "Magnum 1,5L", bottle: "Bouteille {n}cl", details: "Détails",
+          priceNote: "Prix en USD. Le prix final et la disponibilité sont confirmés à la commande sur la boutique." },
+    zh: { search: "搜索葡萄酒、酿酒庄或葡萄品种", all: "全部", red: "红葡萄酒", white: "白葡萄酒", rose: "桃红酒", sparkling: "气泡酒", spirit: "烈酒",
+          producer: "酿酒庄", allProducers: "所有酿酒庄", inStock: "仅显示有货", sort: "排序", sortFeatured: "推荐", sortPriceAsc: "价格从低到高",
+          sortPriceDesc: "价格从高到低", sortName: "名称 A–Z", count: "{n} 款酒", from: "起", buy: "前往商店购买", stock: "有货", out: "缺货",
+          grapes: "葡萄品种", appellation: "产区", vintages: "年份与规格", size: "规格", noMatch: "没有符合筛选条件的葡萄酒。", reset: "重置筛选",
+          close: "关闭", loadError: "无法加载酒款目录，请重试。", semiSweet: "半甜", nv: "无年份", magnum: "大瓶 1.5L",bottle: "{n}cl 整瓶", details: "详情",
+          priceNote: "价格以美元计。最终价格和库存以商店结算为准。" },
+    km: { search: "ស្វែងរកឈ្មោះស្រា អ្នកផលិត ឬទំពាំងបាយជូរ", all: "ទាំងអស់", red: "ក្រហម", white: "ស", rose: "រ៉ូសេ", sparkling: "ពពុះ", spirit: "ស្រាខ្លាំង",
+          producer: "អ្នកផលិត", allProducers: "អ្នកផលិតទាំងអស់", inStock: "មានក្នុងស្តុកប៉ុណ្ណោះ", sort: "តម្រៀប", sortFeatured: "គួរជាក្រុម", sortPriceAsc: "តម្លៃទាបទៅខ្ពស់",
+          sortPriceDesc: "តម្លៃខ្ពស់ទៅទាប", sortName: "ឈ្មោះ A–Z", count: "{n} ឈ្មោះស្រា", from: "ចាប់ផ្តើមពី", buy: "ទិញនៅហាង", stock: "មានក្នុងស្តុក", out: "អស់ស្តុក",
+          grapes: "ទំពាំងបាយជូរ", appellation: "តំបន់", vintages: "ឆ្នាំ និងទំហំ", size: "ទំហំ", noMatch: "គ្មានឈ្មោះស្រាត្រូវនឹងតម្រងទាំងនេះទេ។", reset: "ត្រឡប់ស្តារ",
+          close: "បិទ", loadError: "មិនអាចប្រូល៉ូតបញ្ជីឈ្មោះ។ សូមព្យាយាមម្តងទៀត។", semiSweet: "ហ្គាមួយផ្អែម", nv: "គ្មានឆ្នាំ", magnum: "Magnum 1.5L", bottle: "ក្រុប {n}cl", details: "ព័ត៌មាន",
+          priceNote: "តម្លៃជាដុល្លារអាមេរិក។ តម្លៃចុងក្រោយ និងស្ថានភាពស្តុក អាស្រ័យនឹងការបញ្ជាក់នៅហាង។" }
+  };
+  var L = T[locale] || T.en;
+  var state = { wines: [], q: "", colour: "all", producer: "", stockOnly: false, sort: "featured" };
+  var root = document.getElementById("catalogue");
+  var $ = function (sel, el) { return (el || root).querySelector(sel); };
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function norm(s) { return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
+  function money(n) { return "$" + (Math.round(n * 100) % 100 === 0 ? Math.round(n) : n.toFixed(2)); }
+  function fmt(tpl, n) { return tpl.replace("{n}", n); }
+  function shopLink(term) { return SHOP_URL + "?search=" + encodeURIComponent(term); }
+
+  function variantLabel(v) {
+    var size = v.size === 150 ? L.magnum : fmt(L.bottle, v.size);
+    return (v.year ? v.year : L.nv) + " · " + size;
+  }
+
+  function haystack(w) {
+    return norm([w.name, w.producer, w.appellation, (w.grapes || []).join(" ")].join(" "));
+  }
+
+  function filtered() {
+    var q = norm(state.q).trim();
+    var list = state.wines.filter(function (w) {
+      if (state.colour !== "all" && w.colour !== state.colour) return false;
+      if (state.producer && w.producer !== state.producer) return false;
+      if (state.stockOnly && !w.inStock) return false;
+      if (q && !q.split(/\s+/).every(function (t) { return w._h.indexOf(t) > -1; })) return false;
+      return true;
+    });
+    var by = state.sort;
+    if (by === "priceAsc") list.sort(function (a, b) { return (a.priceFrom || 1e9) - (b.priceFrom || 1e9); });
+    else if (by === "priceDesc") list.sort(function (a, b) { return (b.priceFrom || 0) - (a.priceFrom || 0); });
+    else if (by === "name") list.sort(function (a, b) { return a.name.localeCompare(b.name); });
+    return list;
+  }
+
+  function cardHTML(w, i) {
+    var img = w.image ? '<img src="' + depth + esc(w.image) + '" alt="' + esc(w.name) + '" loading="lazy">'
+                      : '<div class="wine-card__ph wine-card__ph--' + esc(w.colour) + '" aria-hidden="true"></div>';
+    var meta = [w.producer, w.appellation].filter(Boolean).join(" · ");
+    return '<button type="button" class="wine-card' + (w.inStock ? "" : " is-out") + '" data-i="' + i + '" aria-label="' + esc(w.name + ", " + L.details) + '">' +
+      '<span class="wine-card__art">' + img + (w.inStock ? "" : '<span class="wine-card__badge">' + L.out + "</span>") + "</span>" +
+      '<span class="wine-card__body">' +
+        '<span class="wine-card__colour wine-card__colour--' + esc(w.colour) + '">' + esc(L[w.colour] || w.colour) + (w.sweet ? " · " + L.semiSweet : "") + "</span>" +
+        '<span class="wine-card__name">' + esc(w.name) + "</span>" +
+        '<span class="wine-card__meta">' + esc(meta) + "</span>" +
+        '<span class="wine-card__price">' + (w.priceFrom ? L.from + " <strong>" + money(w.priceFrom) + "</strong>" : "&nbsp;") + "</span>" +
+      "</span></button>";
+  }
+
+  function render() {
+    var list = filtered();
+    $("[data-count]").textContent = fmt(L.count, list.length);
+    var grid = $("[data-grid]");
+    if (!list.length) {
+      grid.innerHTML = '<div class="catalogue-empty"><p>' + L.noMatch + '</p><button type="button" class="btn btn-outline on-light btn-sm" data-reset>' + L.reset + "</button></div>";
+      return;
+    }
+    grid.innerHTML = list.map(function (w) { return cardHTML(w, state.wines.indexOf(w)); }).join("");
+  }
+
+  function openDialog(w) {
+    var dlg = $("[data-dialog]");
+    var variants = w.variants.map(function (v) {
+      var term = w.name + (v.year ? " " + v.year : "");
+      return '<li class="wine-variant"><span class="wine-variant__label">' + esc(variantLabel(v)) + "</span>" +
+        '<span class="wine-variant__price">' + (v.price ? money(v.price) : "") + "</span>" +
+        '<span class="wine-variant__stock ' + (v.inStock ? "ok" : "out") + '">' + (v.inStock ? L.stock : L.out) + "</span>" +
+        '<a class="btn btn-primary btn-sm" href="' + esc(shopLink(term)) + '" target="_blank" rel="noopener"' + (v.inStock ? "" : ' aria-disabled="true"') + ">" + L.buy + "</a></li>";
+    }).join("");
+    var facts = [];
+    if (w.producer) facts.push("<dt>" + L.producer + "</dt><dd>" + esc(w.producer) + "</dd>");
+    if (w.appellation) facts.push("<dt>" + L.appellation + "</dt><dd>" + esc(w.appellation) + "</dd>");
+    if (w.grapes && w.grapes.length) facts.push("<dt>" + L.grapes + "</dt><dd>" + esc(w.grapes.join(", ")) + "</dd>");
+    $("[data-dialog-body]").innerHTML =
+      '<div class="wine-detail__art">' + (w.image ? '<img src="' + depth + esc(w.image) + '" alt="' + esc(w.name) + '">' : '<div class="wine-card__ph wine-card__ph--' + esc(w.colour) + '"></div>') + "</div>" +
+      '<div class="wine-detail__info"><span class="wine-card__colour wine-card__colour--' + esc(w.colour) + '">' + esc(L[w.colour] || w.colour) + (w.sweet ? " · " + L.semiSweet : "") + "</span>" +
+      "<h2>" + esc(w.name) + "</h2><dl class=\"wine-facts\">" + facts.join("") + "</dl>" +
+      "<h3>" + L.vintages + '</h3><ul class="wine-variants">' + variants + "</ul>" +
+      '<p class="wine-detail__note">' + L.priceNote + "</p></div>";
+    if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");
+    if (window.gtag) window.gtag("event", "view_item", { items: [{ item_name: w.name }] });
+  }
+
+  function buildControls() {
+    var colours = ["all", "red", "white", "rose", "sparkling", "spirit"].filter(function (c) {
+      return c === "all" || state.wines.some(function (w) { return w.colour === c; });
+    });
+    var producers = Array.from(new Set(state.wines.map(function (w) { return w.producer; }).filter(Boolean))).sort();
+    $("[data-chips]").innerHTML = colours.map(function (c) {
+      return '<button type="button" class="chip' + (c === state.colour ? " is-active" : "") + '" data-colour="' + c + '" aria-pressed="' + (c === state.colour) + '">' + (c === "all" ? L.all : L[c]) + "</button>";
+    }).join("");
+    $("[data-producer]").innerHTML = '<option value="">' + L.allProducers + "</option>" +
+      producers.map(function (p) { return '<option value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
+    $("[data-sort]").innerHTML = [["featured", L.sortFeatured], ["priceAsc", L.sortPriceAsc], ["priceDesc", L.sortPriceDesc], ["name", L.sortName]]
+      .map(function (o) { return '<option value="' + o[0] + '">' + o[1] + "</option>"; }).join("");
+    $("[data-q]").placeholder = L.search;
+    $("[data-stock-label]").textContent = L.inStock;
+    $("[data-dialog-close]").setAttribute("aria-label", L.close);
+  }
+
+  function bind() {
+    $("[data-q]").addEventListener("input", function (e) { state.q = e.target.value; render(); });
+    $("[data-producer]").addEventListener("change", function (e) { state.producer = e.target.value; render(); });
+    $("[data-sort]").addEventListener("change", function (e) { state.sort = e.target.value; render(); });
+    $("[data-stock]").addEventListener("change", function (e) { state.stockOnly = e.target.checked; render(); });
+    $("[data-chips]").addEventListener("click", function (e) {
+      var b = e.target.closest("[data-colour]"); if (!b) return;
+      state.colour = b.getAttribute("data-colour");
+      Array.prototype.forEach.call($("[data-chips]").children, function (c) {
+        var on = c === b; c.classList.toggle("is-active", on); c.setAttribute("aria-pressed", on);
+      });
+      render();
+    });
+    root.addEventListener("click", function (e) {
+      var card = e.target.closest("[data-i]");
+      if (card) return openDialog(state.wines[+card.getAttribute("data-i")]);
+      if (e.target.closest("[data-reset]")) {
+        state.q = ""; state.colour = "all"; state.producer = ""; state.stockOnly = false; state.sort = "featured";
+        $("[data-q]").value = ""; $("[data-producer]").value = ""; $("[data-sort]").value = "featured"; $("[data-stock]").checked = false;
+        buildControls(); render();
+      }
+    });
+    var dlg = $("[data-dialog]");
+    $("[data-dialog-close]").addEventListener("click", function () { dlg.close ? dlg.close() : dlg.removeAttribute("open"); });
+    dlg.addEventListener("click", function (e) { if (e.target === dlg && dlg.close) dlg.close(); });
+  }
+
+  function init() {
+    if (!root) return;
+    fetch(depth + "data/wines.json", { cache: "no-cache" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) {
+        state.wines = d.wines.map(function (w) { w._h = haystack(w); return w; });
+        buildControls(); bind(); render();
+        var q = new URLSearchParams(location.search).get("q");
+        if (q) { state.q = q; $("[data-q]").value = q; render(); }
+      })
+      .catch(function () {
+        $("[data-grid]").innerHTML = '<div class="catalogue-empty"><p>' + L.loadError + "</p></div>";
+      });
+  }
+  init();
+})();

@@ -3,7 +3,7 @@
  * App-shell caching for offline-friendly browsing.
  * Bump CACHE_VERSION whenever precached files change.
  */
-const CACHE_VERSION = "wt-v36";
+const CACHE_VERSION = "wt-v37";
 const STATIC_CACHE = CACHE_VERSION + "-static";
 const PAGES_CACHE = CACHE_VERSION + "-pages";
 
@@ -12,6 +12,7 @@ const PRECACHE_URLS = [
   "./index.html",
   "./about.html",
   "./vineyards.html",
+  "./wines.html",
   "./event-wedding.html",
   "./bar-a-vin.html",
   "./contact.html",
@@ -20,8 +21,10 @@ const PRECACHE_URLS = [
   "./cookie-policy.html",
   "./offline.html",
   "./404.html",
-  "./css/style.css?v=36",
-  "./js/site.js?v=36",
+  "./css/style.css?v=37",
+  "./js/site.js?v=37",
+  "./js/catalogue.js?v=37",
+  "./data/wines.json",
   "./manifest.webmanifest",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
@@ -32,6 +35,7 @@ const PRECACHE_URLS = [
   "./fr/index.html",
   "./fr/about.html",
   "./fr/vineyards.html",
+  "./fr/wines.html",
   "./fr/event-wedding.html",
   "./fr/bar-a-vin.html",
   "./fr/contact.html",
@@ -41,6 +45,7 @@ const PRECACHE_URLS = [
   "./zh/index.html",
   "./zh/about.html",
   "./zh/vineyards.html",
+  "./zh/wines.html",
   "./zh/event-wedding.html",
   "./zh/bar-a-vin.html",
   "./zh/contact.html",
@@ -50,6 +55,7 @@ const PRECACHE_URLS = [
   "./km/index.html",
   "./km/about.html",
   "./km/vineyards.html",
+  "./km/wines.html",
   "./km/event-wedding.html",
   "./km/bar-a-vin.html",
   "./km/contact.html",
@@ -102,6 +108,22 @@ self.addEventListener("fetch", (event) => {
         .catch(() =>
           caches.match(request).then((cached) => cached || caches.match("./offline.html"))
         )
+    );
+    return;
+  }
+
+  // Catalogue data: network-first so prices and stock never lag a visit behind.
+  if (new URL(request.url).pathname.endsWith("/data/wines.json")) {
+    event.respondWith(
+      fetch(request)
+        .then((response) => {
+          if (response && response.ok) {
+            const copy = response.clone();
+            caches.open(STATIC_CACHE).then((cache) => cache.put(request, copy));
+          }
+          return response;
+        })
+        .catch(() => caches.match(request))
     );
     return;
   }

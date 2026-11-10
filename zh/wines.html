@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我们的葡萄酒 — 浏览 Winetime 精选系列 | Winetime Asia</title>
+<meta name="description" content="浏览 Winetime 葡萄酒系列：来自法国和意大利手工酿酒庄的红葡萄酒、白葡萄酒、桃红酒、气泡酒和烈酒。搜索、筛选，并在我们的商店购买。">
+<meta name="theme-color" content="#333333">
+<link rel="alternate" hreflang="en" href="https://www.winetime.asia/wines.html">
+<link rel="alternate" hreflang="fr" href="https://www.winetime.asia/fr/wines.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.winetime.asia/zh/wines.html">
+<link rel="alternate" hreflang="km" href="https://www.winetime.asia/km/wines.html">
+<link rel="alternate" hreflang="x-default" href="https://www.winetime.asia/wines.html">
+<link rel="canonical" href="https://www.winetime.asia/zh/wines.html">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icons/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css?v=37">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYPTT31KGH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('consent', 'default', { 'analytics_storage': 'denied' });
+  gtag('config', 'G-JYPTT31KGH', { 'anonymize_ip': true });
+</script>
+</head>
+<body data-page="wines" data-locale="zh">
+<a class="skip-link" href="#main">跳至内容</a>
+<div id="site-header"></div>
+
+<main id="main">
+
+  <section class="page-hero" style="background-image: linear-gradient(100deg, rgba(26,26,26,0.85) 0%, rgba(26,26,26,0.6) 55%, rgba(51,51,51,0.4) 100%), url('../images/collection-banner.jpg'); background-size: cover; background-position: center;">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">首页</a><span>/</span><span>我们的葡萄酒</span></div>
+      <span class="eyebrow">我们的葡萄酒</span>
+      <h1 style="max-width:26ch;">探索我们的精选葡萄酒系列</h1>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container" id="catalogue">
+      <p style="max-width:70ch;color:var(--text-muted);margin-bottom:28px;">按名称、酿酒庄或葡萄品种搜索，按类型筛选，点击任意一款酒即可查看年份与规格。购买请前往 Winetime 官方商店。</p>
+      <div class="catalogue-bar" role="search" aria-label="筛选">
+        <div class="catalogue-search"><label class="visually-hidden" for="wine-q">搜索</label><input id="wine-q" type="search" data-q autocomplete="off"></div>
+        <div class="catalogue-chips" data-chips></div>
+        <div class="catalogue-row">
+          <select data-producer aria-label="Producer"></select>
+          <select data-sort aria-label="Sort"></select>
+          <label class="catalogue-toggle"><input type="checkbox" data-stock><span data-stock-label></span></label>
+          <p class="catalogue-count" data-count aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="wine-grid" data-grid></div>
+      <dialog class="wine-dialog" data-dialog aria-label="Wine details">
+        <button type="button" class="icon-btn wine-dialog__close" data-dialog-close>&times;</button>
+        <div class="wine-dialog__body" data-dialog-body></div>
+      </dialog>
+    </div>
+  </section>
+
+</main>
+
+<div id="site-footer"></div>
+<script src="../js/site.js?v=37"></script>
+<script src="../js/catalogue.js?v=37"></script>
+</body>
+</html>
