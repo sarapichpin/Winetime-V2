@@ -13,28 +13,28 @@ COPY = {
              title="Our Wines — Browse the Winetime Collection | Winetime Asia",
              desc="Browse the Winetime wine collection: reds, whites, rosés, sparkling and spirits from craft producers in France and Italy. Search, filter and buy on our shop.",
              h1="Discover our collection of craft wines",
-             intro="Search by name, producer or grape, filter by style, then open any wine to see its vintages and sizes. Buying happens on the official Winetime shop.",
+             intro="Search by name, producer or grape, filter by style, then open any wine to see its vintages and sizes. Add bottles to your cart and send us an order request, or buy directly on the Winetime shop.",
              search="Search", filters="Wine filters",
              qtitle="Not sure what to pick?", qtext="Answer 6 quick questions and we will match you with wines in stock.", qgo="Take the taste quiz", qclear="Forget my taste"),
     "fr": dict(home="Accueil", crumb="Nos vins", eyebrow="Nos vins",
                title="Nos vins — Découvrez la collection Winetime | Winetime Asia",
                desc="Découvrez la collection Winetime : rouges, blancs, rosés, pétillants et spiritueux de vignerons artisans de France et d’Italie. Recherchez, filtrez et achetez sur notre boutique.",
                h1="Découvrez notre collection de vins d’artisans",
-               intro="Cherchez par nom, producteur ou cépage, filtrez par style, puis ouvrez un vin pour voir ses millésimes et formats. L’achat se fait sur la boutique officielle Winetime.",
+               intro="Cherchez par nom, producteur ou cépage, filtrez par style, puis ouvrez un vin pour voir ses millésimes et formats. Ajoutez des bouteilles au panier et envoyez-nous une demande de commande, ou achetez directement sur la boutique Winetime.",
                search="Recherche", filters="Filtres",
                qtitle="Pas s\u00fbr de votre choix ?", qtext="R\u00e9pondez \u00e0 6 questions rapides et nous vous proposons des vins en stock.", qgo="Faire le quiz go\u00fbt", qclear="Effacer mon profil"),
     "zh": dict(home="首页", crumb="我们的葡萄酒", eyebrow="我们的葡萄酒",
                title="我们的葡萄酒 — 浏览 Winetime 精选系列 | Winetime Asia",
                desc="浏览 Winetime 葡萄酒系列：来自法国和意大利手工酿酒庄的红葡萄酒、白葡萄酒、桃红酒、气泡酒和烈酒。搜索、筛选，并在我们的商店购买。",
                h1="探索我们的精选葡萄酒系列",
-               intro="按名称、酿酒庄或葡萄品种搜索，按类型筛选，点击任意一款酒即可查看年份与规格。购买请前往 Winetime 官方商店。",
+               intro="按名称、酿酒庄或葡萄品种搜索，按类型筛选，点击任意一款酒即可查看年份与规格。可将酒款加入购物车并向我们发送订购请求，或直接在 Winetime 商店购买。",
                search="搜索", filters="筛选",
                qtitle="不确定选哪款？", qtext="回答 6 个简单问题，我们为您匹配有货的葡萄酒。", qgo="做口味测试", qclear="清除我的口味"),
     "km": dict(home="ទំព័រដើម", crumb="ស្រារបស់យើង", eyebrow="ស្រារបស់យើង",
                title="ស្រារបស់យើង — ស្វែងរកបណ្តុំ Winetime | Winetime Asia",
                desc="ស្វែងរកបណ្តុំស្រា Winetime៖ ស្រាក្រហម ស្រាស ស្រារ៉ូសេ ស្រាពពុះ និងស្រាខ្លាំង ពីអ្នកផលិតសិប្បកម្មនៅបារាំង និងអ៊ីតាលី។ ស្វែងរក ចម្រោះ ហើយទិញនៅហាងរបស់យើង។",
                h1="ស្វែងយល់ពីបណ្តុំស្រាសិប្បកម្មរបស់យើង",
-               intro="ស្វែងរកតាមឈ្មោះ អ្នកផលិត ឬទំពាំងបាយជូរ ចម្រោះតាមប្រភេទ រួចបើកស្រាណាមួយដើម្បីមើលឆ្នាំ និងទំហំ។ ការទិញធ្វើនៅហាងផ្លូវការ Winetime។",
+               intro="ស្វែងរកតាមឈ្មោះ អ្នកផលិត ឬទំពាំងបាយជូរ ចម្រោះតាមប្រភេទ រួចបើកស្រាណាមួយដើម្បីមើលឆ្នាំ និងទំហំ។ បញ្ចូលដបស្រាក្នុងកន្ត្រក ហើយផ្ញើសំណើបញ្ជាទិញមកយើង ឬទិញផ្ទាល់នៅហាង Winetime។",
                search="ស្វែងរក", filters="តម្រង",
                qtitle="មិនប្រាកដថាជ្រើសអ្វី?", qtext="ឆ្លើយសំណួរខ្លីៗ ៦ ហើយយើងនឹងណែនាំស្រាដែលមានក្នុងស្តុក។", qgo="ធ្វើតេស្តរសជាតិ", qclear="លុបចោលរសជាតិរបស់ខ្ញុំ"),
 }
@@ -97,6 +97,7 @@ for loc, c in COPY.items():
                   lambda m: (f'<script src="{depth}js/site.js?v={m.group(1)}"></script>\n'
                              f'<script src="{depth}js/wine-terms.js?v={m.group(1)}"></script>\n'
                              f'<script src="{depth}js/catalogue.js?v={m.group(1)}"></script>\n'
-                             f'<script src="{depth}js/quiz.js?v={m.group(1)}"></script>'), tail)
+                             f'<script src="{depth}js/quiz.js?v={m.group(1)}"></script>'
+                             f'\n<script src="{depth}js/cart.js?v={m.group(1)}"></script>'), tail)
     (folder / "wines.html").write_text(head + main_html(c, depth) + tail, encoding="utf-8")
     print("wrote", (folder / "wines.html").relative_to(ROOT))

@@ -11,25 +11,25 @@
   var depth = locale === "en" ? "" : "../";
 
   var T = {
-    en: { ref: "Ref.", other: "Wine", search: "Search a wine, producer or grape", all: "All", red: "Red", white: "White", rose: "Rosé", sparkling: "Sparkling", spirit: "Spirits",
+    en: { orShop: "or buy on the shop", share: "Copy link to this wine", shared: "Link copied", ref: "Ref.", other: "Wine", search: "Search a wine, producer or grape", all: "All", red: "Red", white: "White", rose: "Rosé", sparkling: "Sparkling", spirit: "Spirits",
           producer: "Producer", allProducers: "All producers", inStock: "In stock only", sort: "Sort", sortFeatured: "Featured", sortPriceAsc: "Price: low to high",
           sortPriceDesc: "Price: high to low", sortName: "Name A–Z", count: "{n} wines", from: "from", buy: "Buy on the shop", stock: "In stock", out: "Out of stock",
           grapes: "Grapes", appellation: "Appellation", vintages: "Vintages & sizes", size: "Bottle", noMatch: "No wine matches these filters.", reset: "Reset filters",
           close: "Close", loadError: "The catalogue could not be loaded. Please try again.", semiSweet: "Semi-sweet", nv: "Non-vintage", magnum: "Magnum 1.5L", bottle: "Bottle {n}cl", details: "Details",
           priceNote: "Prices in USD. Final price and availability are confirmed at checkout on the shop." },
-    fr: { ref: "R\u00e9f.", other: "Vin", search: "Chercher un vin, un producteur ou un cépage", all: "Tous", red: "Rouge", white: "Blanc", rose: "Rosé", sparkling: "Pétillant", spirit: "Spiritueux",
+    fr: { orShop: "ou acheter sur la boutique", share: "Copier le lien de ce vin", shared: "Lien copi\u00e9", ref: "R\u00e9f.", other: "Vin", search: "Chercher un vin, un producteur ou un cépage", all: "Tous", red: "Rouge", white: "Blanc", rose: "Rosé", sparkling: "Pétillant", spirit: "Spiritueux",
           producer: "Producteur", allProducers: "Tous les producteurs", inStock: "En stock uniquement", sort: "Trier", sortFeatured: "Sélection", sortPriceAsc: "Prix croissant",
           sortPriceDesc: "Prix décroissant", sortName: "Nom A–Z", count: "{n} vins", from: "dès", buy: "Acheter sur la boutique", stock: "En stock", out: "Rupture de stock",
           grapes: "Cépages", appellation: "Appellation", vintages: "Millésimes et formats", size: "Format", noMatch: "Aucun vin ne correspond à ces filtres.", reset: "Réinitialiser",
           close: "Fermer", loadError: "Le catalogue n’a pas pu être chargé. Veuillez réessayer.", semiSweet: "Demi-doux", nv: "Sans millésime", magnum: "Magnum 1,5L", bottle: "Bouteille {n}cl", details: "Détails",
           priceNote: "Prix en USD. Le prix final et la disponibilité sont confirmés à la commande sur la boutique." },
-    zh: { ref: "编号", other: "葡萄酒", search: "搜索葡萄酒、酿酒庄或葡萄品种", all: "全部", red: "红葡萄酒", white: "白葡萄酒", rose: "桃红酒", sparkling: "气泡酒", spirit: "烈酒",
+    zh: { orShop: "或前往商店购买", share: "复制此酒款链接", shared: "链接已复制", ref: "编号", other: "葡萄酒", search: "搜索葡萄酒、酿酒庄或葡萄品种", all: "全部", red: "红葡萄酒", white: "白葡萄酒", rose: "桃红酒", sparkling: "气泡酒", spirit: "烈酒",
           producer: "酿酒庄", allProducers: "所有酿酒庄", inStock: "仅显示有货", sort: "排序", sortFeatured: "推荐", sortPriceAsc: "价格从低到高",
           sortPriceDesc: "价格从高到低", sortName: "名称 A–Z", count: "{n} 款酒", from: "起", buy: "前往商店购买", stock: "有货", out: "缺货",
           grapes: "葡萄品种", appellation: "产区", vintages: "年份与规格", size: "规格", noMatch: "没有符合筛选条件的葡萄酒。", reset: "重置筛选",
           close: "关闭", loadError: "无法加载酒款目录，请重试。", semiSweet: "半甜", nv: "无年份", magnum: "大瓶 1.5L",bottle: "{n}cl 整瓶", details: "详情",
           priceNote: "价格以美元计。最终价格和库存以商店结算为准。" },
-    km: { ref: "លេខកូដ", other: "ស្រា", search: "ស្វែងរកឈ្មោះស្រា អ្នកផលិត ឬទំពាំងបាយជូរ", all: "ទាំងអស់", red: "ក្រហម", white: "ស", rose: "រ៉ូសេ", sparkling: "ពពុះ", spirit: "ស្រាខ្លាំង",
+    km: { orShop: "ឬទិញនៅហាង", share: "ចម្លងតំណស្រានេះ", shared: "បានចម្លងតំណ", ref: "លេខកូដ", other: "ស្រា", search: "ស្វែងរកឈ្មោះស្រា អ្នកផលិត ឬទំពាំងបាយជូរ", all: "ទាំងអស់", red: "ក្រហម", white: "ស", rose: "រ៉ូសេ", sparkling: "ពពុះ", spirit: "ស្រាខ្លាំង",
           producer: "អ្នកផលិត", allProducers: "អ្នកផលិតទាំងអស់", inStock: "មានក្នុងស្តុកប៉ុណ្ណោះ", sort: "តម្រៀប", sortFeatured: "គួរជាក្រុម", sortPriceAsc: "តម្លៃទាបទៅខ្ពស់",
           sortPriceDesc: "តម្លៃខ្ពស់ទៅទាប", sortName: "ឈ្មោះ A–Z", count: "{n} ឈ្មោះស្រា", from: "ចាប់ផ្តើមពី", buy: "ទិញនៅហាង", stock: "មានក្នុងស្តុក", out: "អស់ស្តុក",
           grapes: "ទំពាំងបាយជូរ", appellation: "តំបន់", vintages: "ឆ្នាំ និងទំហំ", size: "ទំហំ", noMatch: "គ្មានឈ្មោះស្រាត្រូវនឹងតម្រងទាំងនេះទេ។", reset: "ត្រឡប់ស្តារ",
@@ -42,7 +42,7 @@
   var TASTE_KEY = "wt-taste";
   function loadTaste() { try { return JSON.parse(localStorage.getItem(TASTE_KEY)) || null; } catch (e) { return null; } }
   function saveTaste(t) { try { if (t) localStorage.setItem(TASTE_KEY, JSON.stringify(t)); else localStorage.removeItem(TASTE_KEY); } catch (e) { /* storage unavailable */ } }
-  var state = { wines: [], q: "", colour: "all", producer: "", stockOnly: false, sort: "featured", taste: loadTaste() };
+  var state = { wines: [], open: null, q: "", colour: "all", producer: "", stockOnly: false, sort: "featured", taste: loadTaste() };
 
   /* Taste matching: shared by the card badges, the detail dialog and the quiz. */
   var FLAVOUR_GROUPS = {
@@ -158,7 +158,10 @@
         (v.sku ? '<small class="wine-variant__ref" title="' + esc(v.odooName || "") + '">' + L.ref + " " + esc(v.sku) + "</small>" : "") + "</span>" +
         '<span class="wine-variant__price">' + (v.price ? money(v.price) : "") + "</span>" +
         '<span class="wine-variant__stock ' + (v.inStock ? "ok" : "out") + '">' + (v.inStock ? L.stock : L.out) + "</span>" +
-        '<a class="btn btn-primary btn-sm" href="' + esc(shopLink(term)) + '" target="_blank" rel="noopener"' + (v.inStock ? "" : ' aria-disabled="true"') + ">" + L.buy + "</a></li>";
+        (window.WTCart && v.inStock
+          ? '<span class="wine-variant__buy"><button type="button" class="btn btn-primary btn-sm" data-add="' + v.id + '">' + window.WTCart.label + "</button>" +
+            '<a class="wine-variant__shop" href="' + esc(shopLink(term)) + '" target="_blank" rel="noopener">' + L.orShop + "</a></span>"
+          : '<a class="btn btn-primary btn-sm" href="' + esc(shopLink(term)) + '" target="_blank" rel="noopener"' + (v.inStock ? "" : ' aria-disabled="true"') + ">" + L.buy + "</a>") + "</li>";
     }).join("");
     var facts = [];
     if (w.producer) facts.push("<dt>" + L.producer + "</dt><dd>" + esc(w.producer) + "</dd>");
@@ -197,8 +200,18 @@
       '<div class="wine-detail__info"><span class="wine-card__colour wine-card__colour--' + esc(w.colour) + '">' + esc(L[w.colour] || w.colour) + (w.sweet ? " · " + L.semiSweet : "") + "</span>" +
       "<h2>" + esc(w.name) + "</h2>" + matchLine + "<dl class=\"wine-facts\">" + facts.join("") + "</dl>" + about + awards + prof +
       "<h3>" + L.vintages + '</h3><ul class="wine-variants">' + variants + "</ul>" +
-      '<p class="wine-detail__note">' + L.priceNote + "</p></div>";
-    if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");
+      '<p class="wine-detail__note">' + L.priceNote + "</p>" +
+      '<button type="button" class="btn btn-ghost wine-detail__share" data-share>' + L.share + "</button></div>";
+    if (!dlg.open) { if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", ""); }
+    // Each wine has its own address (wines.html#wine=<id>) so it can be shared, bookmarked or linked from a scan.
+    // One history entry per visit to a wine: switching wine inside the dialog replaces it.
+    var hash = "#wine=" + encodeURIComponent(w.id);
+    if (location.hash !== hash) {
+      if (history.state && history.state.wine) history.replaceState({ wine: w.id }, "", hash);
+      else if (/^#wine=/.test(location.hash)) history.replaceState(null, "", hash);
+      else history.pushState({ wine: w.id }, "", hash);
+    }
+    state.open = w;
     if (window.gtag) window.gtag("event", "view_item", { items: [{ item_name: w.name }] });
   }
 
@@ -244,7 +257,31 @@
     });
     var dlg = $("[data-dialog]");
     $("[data-dialog-close]").addEventListener("click", function () { dlg.close ? dlg.close() : dlg.removeAttribute("open"); });
-    dlg.addEventListener("click", function (e) { if (e.target === dlg && dlg.close) dlg.close(); });
+    dlg.addEventListener("click", function (e) {
+      if (e.target === dlg && dlg.close) return dlg.close();
+      var sh = e.target.closest("[data-share]");
+      if (sh) {
+        var url = location.href;
+        var done = function () { sh.textContent = "\u2713 " + L.shared; };
+        if (navigator.share && matchMedia("(pointer: coarse)").matches) navigator.share({ title: state.open ? state.open.name : document.title, url: url }).catch(function () {});
+        else if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () {});
+      }
+    });
+    // Closing the dialog drops the wine from the address; Back closes it; a #wine= link opens it.
+    dlg.addEventListener("close", function () {
+      state.open = null;
+      if (!/^#wine=/.test(location.hash)) return;
+      if (history.state && history.state.wine) history.back(); // undo our own pushState
+      else history.replaceState(null, "", location.pathname + location.search); // arrived via a shared link
+    });
+    window.addEventListener("popstate", openFromHash);
+  }
+
+  function openFromHash() {
+    var m = /^#wine=(.+)$/.exec(location.hash), dlg = $("[data-dialog]");
+    var w = m && state.wines.filter(function (x) { return x.id === decodeURIComponent(m[1]); })[0];
+    if (w) openDialog(w);
+    else if (dlg.open) dlg.close();
   }
 
   function applyTaste(t) {
@@ -260,7 +297,7 @@
   window.WTCatalogue = {
     ready: new Promise(function (res) { resolveReady = res; }),
     locale: locale, depth: depth, terms: TERMS, state: state, score: score, applyTaste: applyTaste,
-    cardHTML: cardHTML, openDialog: openDialog, esc: esc, fmt: fmt
+    cardHTML: cardHTML, openDialog: openDialog, variantLabel: variantLabel, esc: esc, fmt: fmt
   };
 
   function init() {
@@ -274,6 +311,7 @@
         resolveReady(window.WTCatalogue);
         var q = new URLSearchParams(location.search).get("q");
         if (q) { state.q = q; $("[data-q]").value = q; render(); }
+        openFromHash();
       })
       .catch(function () {
         $("[data-grid]").innerHTML = '<div class="catalogue-empty"><p>' + L.loadError + "</p></div>";

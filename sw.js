@@ -3,7 +3,7 @@
  * App-shell caching for offline-friendly browsing.
  * Bump CACHE_VERSION whenever precached files change.
  */
-const CACHE_VERSION = "wt-v52";
+const CACHE_VERSION = "wt-v53";
 const STATIC_CACHE = CACHE_VERSION + "-static";
 const PAGES_CACHE = CACHE_VERSION + "-pages";
 
@@ -21,11 +21,12 @@ const PRECACHE_URLS = [
   "./cookie-policy.html",
   "./offline.html",
   "./404.html",
-  "./css/style.css?v=52",
-  "./js/site.js?v=52",
-  "./js/wine-terms.js?v=52",
-  "./js/catalogue.js?v=52",
-  "./js/quiz.js?v=52",
+  "./css/style.css?v=53",
+  "./js/site.js?v=53",
+  "./js/wine-terms.js?v=53",
+  "./js/catalogue.js?v=53",
+  "./js/quiz.js?v=53",
+  "./js/cart.js?v=53",
   "./data/wines.json",
   "./manifest.webmanifest",
   "./icons/icon-192.png",
