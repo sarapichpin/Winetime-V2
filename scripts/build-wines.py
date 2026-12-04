@@ -12,6 +12,8 @@ import json, re, sys, unicodedata, collections, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "wines.json"
+INFO_FILE = ROOT / "data" / "wine-info.json"
+INFO = json.load(open(INFO_FILE, encoding="utf-8")) if INFO_FILE.exists() else {}
 
 # Existing bottle photos in images/, matched by keyword in the product name.
 IMAGES = [
@@ -107,10 +109,27 @@ GRAPE_TRAITS = {
     "Grillo":             (r"grillo",                         dict(body=3, tannin=0, acidity=4, flavours=["citrus", "stone-fruit"], pairings=["seafood", "fish", "pasta"])),
     "Garganega":          (r"garganega",                      dict(body=2, tannin=0, acidity=3, flavours=["citrus", "floral"], pairings=["seafood", "salad", "aperitif"])),
     "Pinot Grigio":       (r"pinot grigio",                   dict(body=2, tannin=0, acidity=3, flavours=["citrus", "stone-fruit"], pairings=["seafood", "salad", "aperitif"])),
+    "Primitivo":          (r"primitivo|zinfandel",            dict(body=5, tannin=4, acidity=3, flavours=["black-fruit", "plum", "spice"], pairings=["red-meat", "grilled", "pasta"])),
     "Glera":              (r"glera|prosecco",                 dict(body=1, tannin=0, acidity=4, flavours=["citrus", "floral", "stone-fruit"], pairings=["aperitif", "seafood", "salad"])),
 }
 GRAPE_RX = [(g, re.compile(rx, re.I)) for g, (rx, _) in GRAPE_TRAITS.items()]
 PAIRING_DEFAULT = {"red": ["red-meat", "cheese"], "white": ["fish", "salad"], "rose": ["salad", "aperitif"], "sparkling": ["aperitif"]}
+
+
+RED_GRAPES = {"Syrah", "Grenache", "Merlot", "Cabernet Sauvignon", "Cabernet Franc", "Malbec", "Carignan", "Mourvedre", "Cinsault",
+              "Duras", "Braucol", "Carmenere", "Sangiovese", "Corvina", "Rondinella", "Molinara", "Nero d'Avola", "Pinot Noir",
+              "Frappato", "Malvasia Nera", "Negroamaro", "Primitivo"}
+SPIRIT_RX = re.compile(r"whisk|\brum\b|umeshu|vodka|\bgin\b|liqueur|\bsake\b|tequila|macallan|langjiu|asahara|suteki|yuzu|\byzu\b|\bchu\b|baijiu|cognac", re.I)
+NON_DRINK_RX = re.compile(r"water|barrique|baeren|pilsner|radler|cider", re.I)
+# Supplier categories that only hold wine: a product there without a detectable colour is still a wine.
+WINE_CAT_RX = re.compile(r"Blanville|Arjolle|Bordeaux|Biscardo|Gayrel|Corbi|Hebrard|Roquefort|La Vintage|Ferraud", re.I)
+PARTNER_WINE_NAME_RX = re.compile(r"chateau|domaine|\bclos\b|cuv[e\u00e9]e|penfolds|\bcrest\b|rivesaltes", re.I)
+
+
+def grape_colour(grapes):
+    if not grapes:
+        return None
+    return "red" if any(g in RED_GRAPES for g in grapes) else "white"
 
 
 def extract_grapes(*texts):
@@ -184,11 +203,18 @@ def parse(o):
     is_spirit = cat.startswith("SPIRITS")
     if NOT_WINE_CATS.search(cat) and not is_spirit:
         return None
-    colour = "spirit" if is_spirit else colour_of(name, o["desc"])
-    if re.search(r"whisky|\brum\b|umeshu|vodka|\bgin\b|liqueur|\bsake\b|tequila", n):
+    if NON_DRINK_RX.search(name):
+        return None  # water, beer, cider, empty barrels: not part of the wine catalogue
+    if is_spirit or SPIRIT_RX.search(name):
         colour = "spirit"
-    if not colour:
-        return None  # water, soft drinks, undescribed non-wine items
+    else:
+        colour = colour_of(name, o["desc"]) or grape_colour(extract_grapes(o["desc"]) or extract_grapes(name))
+        if not colour:
+            by_cat = WINE_CAT_RX.search(cat) and "Partners" not in cat
+            by_name = "Partners" in cat  # partner catalogue: beer, cider and water are already filtered out above
+            colour = "other" if (by_cat or by_name) else None  # a wine whose colour Odoo doesn't tell us
+        if not colour:
+            return None
     years = list(re.finditer(r"\b(19|20)\d{2}\b", name))
     year = years[-1] if years else None
     magnum = bool(re.search(r"magnum|1[.,]5\s*l", n))
@@ -232,7 +258,8 @@ def parse(o):
             appellation, producer = appellation or producer, None
         appellation = clean_appellation(appellation)
         grapes = extract_grapes(o["desc"]) or extract_grapes(name)
-    return dict(base=base, colour=colour, producer=producer, appellation=appellation, grapes=grapes,
+    return dict(oid=o["id"], sku=o.get("sku") or None, barcode=o.get("barcode") or None, odoo_name=o["name"],
+                base=base, colour=colour, producer=producer, appellation=appellation, grapes=grapes,
                 sweet=sweet, year=int(year.group(0)) if year else None, size=size,
                 price=o["price"], in_stock=(o["stock"] or 0) > 0, category=cat, name=name)
 
@@ -241,10 +268,12 @@ def main(src):
     items = json.load(open(src))
     groups = collections.OrderedDict()
     skipped = 0
+    left_out = []
     for o in items:
         p = parse(o)
         if not p:
             skipped += 1
+            left_out.append(o)
             continue
         key = (slug(p["base"]), p["colour"], p["sweet"])
         g = groups.setdefault(key, dict(
@@ -255,14 +284,25 @@ def main(src):
         g["appellation"] = g["appellation"] or p["appellation"]
         g["grapes"] = g["grapes"] or p["grapes"]
         g["_names"].append(norm(p["name"]))
-        g["variants"].append(dict(year=p["year"], size=p["size"], price=p["price"], inStock=p["in_stock"]))
+        g["variants"].append(dict(id=p["oid"], sku=p["sku"], barcode=p["barcode"], odooName=p["odoo_name"],
+                                  year=p["year"], size=p["size"], price=p["price"], inStock=p["in_stock"]))
     wines = []
     for g in groups.values():
-        g["variants"].sort(key=lambda v: (v["size"], -(v["year"] or 0)))
+        g["variants"].sort(key=lambda v: (v["size"], -(v["year"] or 0), v["sku"] or ""))
         img = next((f for kw, f in IMAGES if any(kw in n for n in g["_names"]) or kw in norm(g["name"])), None)
         priced = [v["price"] for v in g["variants"] if v["price"] > 0]
-        g["image"] = ("images/" + img) if img else None
+        g["image"] = ("images/wines/c-" + img) if img else None  # normalised copy, see scripts/normalize-wine-images.py
+        if not g["image"]:
+            # Prefer the shop's own photo: in-stock, newest 75cl first.
+            for v in sorted(g["variants"], key=lambda v: (not v["inStock"], v["size"] != 75, -(v["year"] or 0))):
+                found = sorted((ROOT / "images" / "wines").glob(f"{v['id']}.*"))
+                if found:
+                    g["image"] = "images/wines/" + found[0].name
+                    break
         g.update(style_profile(g["colour"], g["grapes"], g["name"], g["sweet"]) or {})
+        extra = INFO.get(g["id"])  # researched notes/awards from data/wine-info.json
+        if extra:
+            g.update({k: extra[k] for k in ("notes", "notesSource", "awards") if k in extra})
         g["priceFrom"] = min(priced) if priced else None
         g["inStock"] = any(v["inStock"] for v in g["variants"])
         del g["_names"]
@@ -271,11 +311,21 @@ def main(src):
     OUT.parent.mkdir(exist_ok=True)
     json.dump(dict(generated=__import__("datetime").date.today().isoformat(), wines=wines),
               open(OUT, "w"), ensure_ascii=False, indent=1)
+    kept = sum(len(w["variants"]) for w in wines)
+    assert kept + skipped == len(items), "every Odoo product must be either kept or deliberately skipped"
+    print(f"{kept} Odoo products kept as variants; skipped (not wine/spirits, or colour unknown):")
+    for o in left_out:
+        if "Others Products" not in o["category"]:
+            print("   ", o.get("sku"), "|", o["name"], "|", o["category"])
     c = collections.Counter(w["colour"] for w in wines)
     print(f"{len(items)} products -> {len(wines)} wines ({skipped} skipped). By colour: {dict(c)}")
     print("with image:", sum(1 for w in wines if w["image"]), " with grapes:", sum(1 for w in wines if w["grapes"]),
           " with producer:", sum(1 for w in wines if w["producer"]),
-          " with profile:", sum(1 for w in wines if w.get("profile")))
+          " with profile:", sum(1 for w in wines if w.get("profile")),
+          " with notes:", sum(1 for w in wines if w.get("notes")), " with awards:", sum(1 for w in wines if w.get("awards")))
+    unknown = [k for k in INFO if not k.startswith("_") and k not in {w["id"] for w in wines}]
+    if unknown:
+        print("WARNING: wine-info.json ids not in the catalogue:", unknown)
 
 
 if __name__ == "__main__":

@@ -14,55 +14,87 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 1344,
+     "sku": "195519R",
+     "barcode": null,
+     "odooName": "1955 - Red - Vintage 2019",
      "year": 2019,
      "size": 75,
      "price": 66.98,
      "inStock": true
     },
     {
+     "id": 1242,
+     "sku": "195518R",
+     "barcode": null,
+     "odooName": "1955 - Red - Vintage 2018",
      "year": 2018,
      "size": 75,
      "price": 65,
      "inStock": true
     },
     {
+     "id": 1158,
+     "sku": "195S17R",
+     "barcode": null,
+     "odooName": "1955 - Red - Vintage 2017",
      "year": 2017,
      "size": 75,
      "price": 65,
      "inStock": false
     },
     {
+     "id": 186,
+     "sku": "195S16R",
+     "barcode": "3590410160755",
+     "odooName": "1955 - Red - Vintage 2016",
      "year": 2016,
      "size": 75,
      "price": 65,
      "inStock": true
     },
     {
+     "id": 20,
+     "sku": "19515R",
+     "barcode": "3590410150756",
+     "odooName": "1955 - Red - Vintage 2015",
      "year": 2015,
      "size": 75,
      "price": 65,
      "inStock": true
     },
     {
+     "id": 1400,
+     "sku": "195MS20R",
+     "barcode": null,
+     "odooName": "1955 - Red - Vintage 2020 (Magnum 1,5L)",
      "year": 2020,
      "size": 150,
      "price": 158.4,
      "inStock": true
     },
     {
+     "id": 1159,
+     "sku": "195MS17R",
+     "barcode": null,
+     "odooName": "1955 - Red - Vintage 2017 (Magnum 1,5L)",
      "year": 2017,
      "size": 150,
      "price": 158.4,
      "inStock": true
     },
     {
+     "id": 1389,
+     "sku": "195MS15R",
+     "barcode": null,
+     "odooName": "1955 - Red - Vintage 2015 (Magnum 1,5L)",
      "year": 2015,
      "size": 150,
      "price": 158.4,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/186.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -78,6 +110,35 @@
     "red-meat",
     "grilled",
     "charcuterie"
+   ],
+   "notes": {
+    "en": "A single-parcel Syrah from clay-limestone soils at about 150 m, aged in new oak. The producer describes aromas of black cherry, thyme, rosemary and toasted oak spice, and a dense, deep palate with silky tannins, stewed black fruit, liquorice, vanilla and candied prune. Built to age for ten years or more; suggested with prime rib of beef or spiced couscous.",
+    "fr": "Syrah de parcelle unique sur sols argilo-calcaires, à environ 150 m d’altitude, élevé en fûts de chêne neufs. Selon le producteur : arômes de cerise noire, de thym, de romarin et d’épices boisées ; bouche dense et profonde aux tanins soyeux, avec des fruits noirs cuits, de la réglisse, de la vanille et de la prune confite. Il peut se garder dix ans et plus ; à associer à une côte de bœuf ou à un couscous épicé.",
+    "zh": "来自单一地块的西拉，土壤为黏土石灰质，海拔约150米，在新橡木桶中陈年。据酒庄介绍，香气有黑樱桃、百里香、迷迭香和橡木香料，口感浓郁深邃，单宁丝滑，带有炖煮黑色水果、甘草、香草和蜜饾李子的风味。可陈年十年以上；建议搭配带骨牛肋排或香料北非小米饭。"
+   },
+   "notesSource": {
+    "label": "Producer technical sheet, vintage 2019",
+    "url": "https://www.blanville.com/wp-content/uploads/2024/04/1955-19-fr.pdf"
+   },
+   "awards": [
+    {
+     "vintage": 2012,
+     "score": "91/100",
+     "by": "Wine Spectator",
+     "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+    },
+    {
+     "vintage": 2013,
+     "score": "96/100",
+     "by": "DVE Guide / Gilbert & Gaillard",
+     "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+    },
+    {
+     "vintage": 2013,
+     "kind": "gold",
+     "by": "Concours National des Vignerons Indépendants",
+     "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+    }
    ],
    "priceFrom": 65,
    "inStock": true
@@ -97,13 +158,17 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 169,
+     "sku": "3ORMR",
+     "barcode": "8055965652599",
+     "odooName": "3 ORI - Red",
      "year": null,
      "size": 75,
      "price": 22,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/169.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -138,12 +203,20 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 68,
+     "sku": "ALEM19W",
+     "barcode": "3700578410221",
+     "odooName": "Alegria - White - 2019",
      "year": 2019,
      "size": 75,
      "price": 16.25,
      "inStock": true
     },
     {
+     "id": 1120,
+     "sku": "ALEM18W",
+     "barcode": null,
+     "odooName": "Alegria - White - 2018",
      "year": 2018,
      "size": 75,
      "price": 16.25,
@@ -183,12 +256,20 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 1294,
+     "sku": "ALEM22W",
+     "barcode": null,
+     "odooName": "Alegria - Semi-Sweet - White - 2022",
      "year": 2022,
      "size": 75,
      "price": 16.25,
      "inStock": true
     },
     {
+     "id": 1162,
+     "sku": "ALEM21W",
+     "barcode": null,
+     "odooName": "Alegria - Semi-Sweet Wine - White - 2021",
      "year": 2021,
      "size": 75,
      "price": 16.25,
@@ -229,6 +310,10 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 1295,
+     "sku": "ARLE22R",
+     "barcode": null,
+     "odooName": "Alegria - Semi-Sweet wine Rose - 2022",
      "year": 2022,
      "size": 75,
      "price": 16.25,
@@ -272,37 +357,57 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 1458,
+     "sku": "AMAC22R",
+     "barcode": null,
+     "odooName": "AMARONE - Red - 2022",
      "year": 2022,
      "size": 75,
      "price": 53,
      "inStock": true
     },
     {
+     "id": 1414,
+     "sku": "AMAC20R",
+     "barcode": null,
+     "odooName": "AMARONE - Red - 2020",
      "year": 2020,
      "size": 75,
      "price": 53,
      "inStock": true
     },
     {
+     "id": 1287,
+     "sku": "AMAC18R",
+     "barcode": null,
+     "odooName": "AMARONE - Red - 2018",
      "year": 2018,
      "size": 75,
      "price": 51,
      "inStock": false
     },
     {
+     "id": 1238,
+     "sku": "AMAC17R",
+     "barcode": null,
+     "odooName": "AMARONE - Red - 2017",
      "year": 2017,
      "size": 75,
      "price": 51,
      "inStock": false
     },
     {
+     "id": 29,
+     "sku": "AMAC15R",
+     "barcode": "8055965650076",
+     "odooName": "AMARONE - Red - 2015",
      "year": 2015,
      "size": 75,
      "price": 51,
      "inStock": true
     }
    ],
-   "image": "images/amarone-2015.png",
+   "image": "images/wines/c-amarone-2015.png",
    "profile": {
     "body": 5,
     "tannin": 4,
@@ -320,6 +425,24 @@
     "cheese",
     "pasta",
     "aperitif"
+   ],
+   "notes": {
+    "en": "A strong-charactered Amarone from Corvina, Corvinone and Rondinella, at 15.5% alcohol and served at 16–18 °C. The producer describes a deep garnet colour, a vinous, persistent bouquet of cherry and plum, and a velvety palate of cherry, bitter almond, black pepper, liquorice and raisin. Suggested with red meats and mature cheeses, or as a contemplative “meditation” wine.",
+    "fr": "Un amarone de caractère issu de corvina, corvinone et rondinella, à 15,5 % d’alcool, à servir entre 16 et 18 °C. Selon le producteur : robe grenat profond, bouquet vineux et persistant de cerise et de prune, bouche veloutée de cerise, amande amère, poivre noir, réglisse et raisin sec. À associer à des viandes rouges et des fromages affinés, ou à déguster seul comme un vin de méditation.",
+    "zh": "性格强劲的阿玛罗尼，由科维纳、科维诺内和罗迪内拉酿成，酒精度15.5%，建议16–18°C饮用。酒庄描述其呈深石榴红色，酒香浓郁持久，带樱桃和李子；口感如丝绒般柔滑，带有樱桃、苦杏仁、黑胡椒、甘草和葡萄干风味。建议搭配红肉和熟成奶酪，或作为“沉思之酒”单独品味。"
+   },
+   "notesSource": {
+    "label": "Biscardo Vini official wine page",
+    "url": "https://www.biscardovini.com/en/wine/biscardo/amarone/"
+   },
+   "awards": [
+    {
+     "year": 2024,
+     "score": "87/100",
+     "medal": "silver",
+     "by": "USA Wine Ratings 2024",
+     "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+    }
    ],
    "priceFrom": 51,
    "inStock": true
@@ -339,13 +462,17 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 30,
+     "sku": "AMRC11R",
+     "barcode": "8055965651493",
+     "odooName": "AMARONE RISERVA - Red - 2011",
      "year": 2011,
      "size": 75,
      "price": 63.5,
      "inStock": true
     }
    ],
-   "image": "images/amarone-riserva.png",
+   "image": "images/wines/c-amarone-riserva.png",
    "profile": {
     "body": 5,
     "tannin": 4,
@@ -381,25 +508,37 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 1088,
+     "sku": "AMCC18R",
+     "barcode": null,
+     "odooName": "Amarone, Casato Mastino - Red - 2018",
      "year": 2018,
      "size": 75,
      "price": 36.5,
      "inStock": true
     },
     {
+     "id": 1091,
+     "sku": "AMCC17R",
+     "barcode": null,
+     "odooName": "AMARONE, Casato Mastino - Red - 2017",
      "year": 2017,
      "size": 75,
      "price": 36.5,
      "inStock": false
     },
     {
+     "id": 166,
+     "sku": "AMCC15R",
+     "barcode": "8055965650809",
+     "odooName": "Amarone, Casato Mastino - Red - 2015",
      "year": 2015,
      "size": 75,
      "price": 36.5,
      "inStock": true
     }
    ],
-   "image": "images/amarone-2015.png",
+   "image": "images/wines/c-amarone-2015.png",
    "profile": {
     "body": 5,
     "tannin": 4,
@@ -434,6 +573,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1265,
+     "sku": "ARIBMC16R",
+     "barcode": "3760111833412",
+     "odooName": "Arion By Moulin de Clotte - Red - 2016",
      "year": 2016,
      "size": 75,
      "price": 33,
@@ -474,18 +617,30 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 1460,
+     "sku": "ARLE22R",
+     "barcode": null,
+     "odooName": "Arlequin - Red - 2022",
      "year": 2022,
      "size": 75,
      "price": 60.95,
      "inStock": true
     },
     {
+     "id": 1296,
+     "sku": "ARLE20R",
+     "barcode": null,
+     "odooName": "Arlequin - Red - 2020",
      "year": 2020,
      "size": 75,
      "price": 60.95,
      "inStock": true
     },
     {
+     "id": 1161,
+     "sku": "ARLE19R",
+     "barcode": null,
+     "odooName": "Arlequin - Red - 2019",
      "year": 2019,
      "size": 75,
      "price": 60.95,
@@ -511,6 +666,15 @@
     "charcuterie",
     "cheese"
    ],
+   "notes": {
+    "en": "Syrah and Cabernet Sauvignon with a few Grenache grapes, made only in outstanding vintages and aged 12–14 months in “Haute Futaie” barrels. The producer stresses depth, finesse, density and elegance from the very first nose and sip. Suggested with duck fillet, beef teppanyaki, truffled brie or dark chocolate (70% or more).",
+    "fr": "Syrah et cabernet sauvignon avec quelques grappes de grenache, produit seulement dans les grands millésimes et élevé 12 à 14 mois en barriques « Haute Futaie ». Le producteur insiste sur la profondeur, la finesse, la densité et l’élégance dès le premier nez et la première gorgée. À associer à un filet de canard, un teppanyaki de bœuf, un brie à la truffe ou du chocolat noir (70 % minimum).",
+    "zh": "以西拉和赤霞珠为主，加入少量歌海娜，仅在出色年份酿造，在“Haute Futaie”橡木桶中陈年12至14个月。酒庄强调其深度、细腻、浓度与优雅从第一口就显现。建议搭配鸭胸、铁板牛肉、松露布里奶酪或 70% 以上黑巧克力。"
+   },
+   "notesSource": {
+    "label": "Domaine de l’Arjolle web shop (vintage 2022 described)",
+    "url": "https://caveau.arjolle.com/arlequin/5-arlequin-rouge.html"
+   },
    "priceFrom": 60.95,
    "inStock": true
   },
@@ -528,6 +692,10 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 203,
+     "sku": "ASRP18R",
+     "barcode": "8053626470193",
+     "odooName": "Assurdo Roso - Red - 2018",
      "year": 2018,
      "size": 75,
      "price": 20.84,
@@ -569,6 +737,10 @@
    "source": "Blanville WT",
    "variants": [
     {
+     "id": 1401,
+     "sku": "BLASY",
+     "barcode": null,
+     "odooName": "B-Blanville Syrah - Red",
      "year": null,
      "size": 75,
      "price": 18.5,
@@ -608,6 +780,10 @@
    "source": "Blanville WT",
    "variants": [
     {
+     "id": 1339,
+     "sku": "BBLACR",
+     "barcode": null,
+     "odooName": "B Blanville - Cabernet Sauvignon - RED",
      "year": null,
      "size": 75,
      "price": 18.5,
@@ -647,6 +823,10 @@
    "source": "Blanville WT",
    "variants": [
     {
+     "id": 1334,
+     "sku": "BLACH",
+     "barcode": null,
+     "odooName": "B Blanville - Chardonnay - White",
      "year": null,
      "size": 75,
      "price": 18.5,
@@ -687,12 +867,20 @@
    "source": "Blanville WT",
    "variants": [
     {
+     "id": 1457,
+     "sku": "BDB22R",
+     "barcode": null,
+     "odooName": "B de Blanville - Red - 2022",
      "year": 2022,
      "size": 75,
      "price": 29.91,
      "inStock": true
     },
     {
+     "id": 1225,
+     "sku": "BDB",
+     "barcode": null,
+     "odooName": "B de Blanville - Red - 2018",
      "year": 2018,
      "size": 75,
      "price": 29.91,
@@ -733,13 +921,17 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 46,
+     "sku": "BACGW",
+     "barcode": "8053626470797",
+     "odooName": "Baronie Coraldo - Grillo - White",
      "year": null,
      "size": 75,
      "price": 13.75,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/46.png",
    "profile": {
     "body": 3,
     "tannin": 0,
@@ -771,13 +963,17 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 172,
+     "sku": "BACMR",
+     "barcode": "8053626470032",
+     "odooName": "Baronie Coraldo - Merlot - Red",
      "year": null,
      "size": 75,
      "price": 13.75,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/172.png",
    "profile": {
     "body": 3,
     "tannin": 3,
@@ -810,13 +1006,17 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 47,
+     "sku": "BACNR",
+     "barcode": "8053626470018",
+     "odooName": "Baronie Coraldo - Nero d’Avola - Red",
      "year": null,
      "size": 75,
      "price": 13.75,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/47.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -837,6 +1037,74 @@
    "inStock": true
   },
   {
+   "id": "baronie-coraldo-syrah-red",
+   "name": "Baronie Coraldo, Syrah",
+   "colour": "red",
+   "producer": "Baronie Coraldo",
+   "appellation": "IGT Terre Siciliane",
+   "grapes": [
+    "Syrah"
+   ],
+   "sweet": null,
+   "source": "Biscardo CAV",
+   "variants": [
+    {
+     "id": 173,
+     "sku": "BACSR",
+     "barcode": "8053626470056",
+     "odooName": "Baronie Coraldo, Syrah",
+     "year": null,
+     "size": 75,
+     "price": 13.75,
+     "inStock": true
+    }
+   ],
+   "image": "images/wines/173.jpg",
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie"
+   ],
+   "priceFrom": 13.75,
+   "inStock": true
+  },
+  {
+   "id": "bib-de-blanville-other",
+   "name": "BIB de Blanville",
+   "colour": "other",
+   "producer": null,
+   "appellation": null,
+   "grapes": [],
+   "sweet": null,
+   "source": "Partners Product Wine",
+   "variants": [
+    {
+     "id": 1259,
+     "sku": "BIBDB5L",
+     "barcode": "3590410001324",
+     "odooName": "BIB de Blanville",
+     "year": null,
+     "size": 75,
+     "price": 35,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "priceFrom": 35,
+   "inStock": true
+  },
+  {
    "id": "bib-de-blanville-white",
    "name": "BIB de Blanville",
    "colour": "white",
@@ -850,6 +1118,10 @@
    "source": "Blanville WT",
    "variants": [
     {
+     "id": 1345,
+     "sku": "BIBDBB",
+     "barcode": null,
+     "odooName": "BIB de Blanville - White",
      "year": null,
      "size": 75,
      "price": 35,
@@ -893,13 +1165,17 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 165,
+     "sku": "BLRSRO",
+     "barcode": "3590410000440",
+     "odooName": "Blanville - Rosé",
      "year": null,
      "size": 75,
      "price": 21,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/165.jpg",
    "profile": {
     "body": 3,
     "tannin": 1,
@@ -922,6 +1198,49 @@
    "inStock": true
   },
   {
+   "id": "blanville-apogee-aop-languedoc-red",
+   "name": "Blanville Apogee - AOP Languedoc",
+   "colour": "red",
+   "producer": "Domaine de Blanville",
+   "appellation": "IGP Pays d'Oc",
+   "grapes": [
+    "Cabernet Sauvignon"
+   ],
+   "sweet": null,
+   "source": "Blanville WT",
+   "variants": [
+    {
+     "id": 1456,
+     "sku": "BVAPL",
+     "barcode": null,
+     "odooName": "Blanville Apogee - AOP Languedoc",
+     "year": null,
+     "size": 75,
+     "price": 13.5,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "profile": {
+    "body": 5,
+    "tannin": 5,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "cedar",
+    "herbal"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "cheese"
+   ],
+   "priceFrom": 13.5,
+   "inStock": true
+  },
+  {
    "id": "blanville-gaya-rolle-white",
    "name": "Blanville Gaya - Rolle",
    "colour": "white",
@@ -934,6 +1253,10 @@
    "source": "Blanville WT",
    "variants": [
     {
+     "id": 1382,
+     "sku": "BGAYRW",
+     "barcode": null,
+     "odooName": "Blanville Gaya - Rolle - White",
      "year": null,
      "size": 75,
      "price": 13.5,
@@ -961,6 +1284,49 @@
    "inStock": true
   },
   {
+   "id": "blanville-premier-amour-red",
+   "name": "Blanville Premier Amour",
+   "colour": "red",
+   "producer": "Domaine de Blanville",
+   "appellation": "IGP Pays d'Oc",
+   "grapes": [
+    "Merlot"
+   ],
+   "sweet": null,
+   "source": "Blanville WT",
+   "variants": [
+    {
+     "id": 1361,
+     "sku": "BLAPA",
+     "barcode": null,
+     "odooName": "Blanville Premier Amour",
+     "year": null,
+     "size": 75,
+     "price": 32,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
+   "priceFrom": 32,
+   "inStock": true
+  },
+  {
    "id": "blanville-vague-cabernet-sauvignon-red",
    "name": "Blanville Vague - Cabernet Sauvignon",
    "colour": "red",
@@ -973,6 +1339,10 @@
    "source": "Blanville WT",
    "variants": [
     {
+     "id": 1098,
+     "sku": "BLACR",
+     "barcode": null,
+     "odooName": "Blanville Vague - Cabernet Sauvignon - Red",
      "year": null,
      "size": 75,
      "price": 13.5,
@@ -1012,6 +1382,10 @@
    "source": "Blanville WT",
    "variants": [
     {
+     "id": 1102,
+     "sku": "BLAMR",
+     "barcode": null,
+     "odooName": "Blanville Vague - MERLOT - Red",
      "year": null,
      "size": 75,
      "price": 13.5,
@@ -1051,31 +1425,47 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 1283,
+     "sku": "CALS18R",
+     "barcode": null,
+     "odooName": "Calypso - Red - 2018",
      "year": 2018,
      "size": 75,
      "price": 41.4,
      "inStock": true
     },
     {
+     "id": 1156,
+     "sku": "CALS16R",
+     "barcode": null,
+     "odooName": "Calypso - Red - 2016",
      "year": 2016,
      "size": 75,
      "price": 40.5,
      "inStock": true
     },
     {
+     "id": 163,
+     "sku": "CALS15R",
+     "barcode": "3590410150701",
+     "odooName": "Calypso - Red - 2015",
      "year": 2015,
      "size": 75,
      "price": 40.5,
      "inStock": true
     },
     {
+     "id": 17,
+     "sku": "CALS12R",
+     "barcode": "3590410000709",
+     "odooName": "Calypso - Red - 2012",
      "year": 2012,
      "size": 75,
      "price": 40.5,
      "inStock": true
     }
    ],
-   "image": "images/calypso.png",
+   "image": "images/wines/c-calypso.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -1108,13 +1498,17 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 170,
+     "sku": "CADS18R",
+     "barcode": "8055965651813",
+     "odooName": "Castelbarco Deco' - Red - 2018",
      "year": 2018,
      "size": 75,
      "price": 17.77,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/170.png",
    "profile": {
     "body": 3,
     "tannin": 4,
@@ -1148,6 +1542,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1264,
+     "sku": "CAMBTP19R",
+     "barcode": "3760191500143",
+     "odooName": "Ch. Ambe Tour Pourret - Red - 2019",
      "year": 2019,
      "size": 75,
      "price": 60,
@@ -1189,13 +1587,17 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 71,
+     "sku": "CAFM16R",
+     "barcode": "3760208630573",
+     "odooName": "Ch. Cap de Faugeres - 2016 - Red",
      "year": 2016,
      "size": 75,
      "price": 35.25,
      "inStock": true
     }
    ],
-   "image": "images/faugeres.png",
+   "image": "images/wines/c-faugeres.png",
    "profile": {
     "body": 3,
     "tannin": 3,
@@ -1229,13 +1631,17 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 180,
+     "sku": "ISSM17",
+     "barcode": null,
+     "odooName": "Chateau d'Issan - 2017 - Red",
      "year": 2017,
      "size": 75,
      "price": 130,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/180.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -1254,6 +1660,35 @@
     "cheese",
     "poultry"
    ],
+   "notes": {
+    "en": "A Margaux built on Cabernet Sauvignon (65%) with Merlot (35%). The 2017 shows blackcurrant and plum with delicate dried-flower notes; the palate is fresh and crunchy with silky, enveloping tannins and a long, mineral finish. The estate sits beside the Gironde estuary behind a 17th-century stone wall, which sheltered it from the April 2017 frost. Best with a few more years of cellaring.",
+    "fr": "Un margaux construit sur le cabernet sauvignon (65 %) et le merlot (35 %). Le 2017 offre cassis et prune, avec de délicates notes de fleurs séchées ; la bouche est fraîche et croquante, aux tanins soyeux et enveloppants, sur une longue finale minérale. Le domaine borde l’estuaire de la Gironde derrière un mur de pierre du XVIIe siècle, qui l’a protégé du gel d’avril 2017. À garder encore quelques années.",
+    "zh": "玛歌产区的佳酿，以赤霞珠（65%）为主，辅以梅洛（35%）。2017年份带有黑加仑和李子香气，并有细腻的干花气息；入口清新爽脆，单宁丝滑包裹，余味悠长并带矿物感。酒庄毗邻吉伦特河口，由17世纪石墙环绕，躲过了2017年4月的霜冻。再陈放数年会更出色。"
+   },
+   "notesSource": {
+    "label": "Millesima — description of the 2017 vintage",
+    "url": "https://www.millesima-usa.com/chateau-d-issan-2017.html"
+   },
+   "awards": [
+    {
+     "vintage": 2017,
+     "score": "94/100",
+     "by": "James Suckling",
+     "url": "https://www.millesima-usa.com/chateau-d-issan-2017.html"
+    },
+    {
+     "vintage": 2017,
+     "score": "93/100",
+     "by": "Decanter",
+     "url": "https://www.millesima-usa.com/chateau-d-issan-2017.html"
+    },
+    {
+     "vintage": 2017,
+     "score": "93/100",
+     "by": "Vinous (Antonio Galloni)",
+     "url": "https://www.millesima-usa.com/chateau-d-issan-2017.html"
+    }
+   ],
    "priceFrom": 130,
    "inStock": true
   },
@@ -1268,12 +1703,20 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 1220,
+     "sku": "CHADE",
+     "barcode": null,
+     "odooName": "Chateau De l'Enclos - Red - 2018",
      "year": 2018,
      "size": 75,
      "price": 18,
      "inStock": false
     },
     {
+     "id": 1245,
+     "sku": "CHADE10R",
+     "barcode": null,
+     "odooName": "Chateau de l'Enclos - Red - 2010",
      "year": 2010,
      "size": 75,
      "price": 18,
@@ -1298,6 +1741,10 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 1212,
+     "sku": "CCEC20R",
+     "barcode": null,
+     "odooName": "Chateau des Charmettes Excellence - RED",
      "year": null,
      "size": 75,
      "price": 18,
@@ -1339,31 +1786,47 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 178,
+     "sku": "FAUM18R",
+     "barcode": "3760306310018",
+     "odooName": "Chateau Faugeres - 2018 - Red",
      "year": 2018,
      "size": 75,
      "price": 95.75,
      "inStock": true
     },
     {
+     "id": 74,
+     "sku": "FAUM17R",
+     "barcode": "3492723161025",
+     "odooName": "Chateau Faugeres - 2017 - Red",
      "year": 2017,
      "size": 75,
      "price": 95.75,
      "inStock": false
     },
     {
+     "id": 73,
+     "sku": "FAUM16R",
+     "barcode": "3492723161023",
+     "odooName": "Chateau Faugeres - 2016 - Red",
      "year": 2016,
      "size": 75,
      "price": 95.75,
      "inStock": false
     },
     {
+     "id": 72,
+     "sku": "FAUM15R",
+     "barcode": "3492723161020",
+     "odooName": "Chateau Faugeres - 2015 - Red",
      "year": 2015,
      "size": 75,
      "price": 95.75,
      "inStock": true
     }
    ],
-   "image": "images/faugeres.png",
+   "image": "images/wines/c-faugeres.png",
    "profile": {
     "body": 3,
     "tannin": 3,
@@ -1379,6 +1842,41 @@
     "poultry",
     "pasta",
     "cheese"
+   ],
+   "notes": {
+    "en": "A Saint-Émilion Grand Cru Classé from the cooler eastern edge of the appellation, mostly Merlot with Cabernet Franc and a little Cabernet Sauvignon. The 2018 is described as dense, silky and intense, with ripe dark fruit and a sunny, generous character; the estate compares it with 2009 and 2005. Aged about 15 months in oak. The note describes 2018 and the producer’s blend may differ slightly from other vintages.",
+    "fr": "Un saint-émilion grand cru classé de la partie est de l’appellation, plus fraîche, surtout merlot avec du cabernet franc et un peu de cabernet sauvignon. Le 2018 est décrit comme dense, soyeux et intense, aux fruits noirs mûrs et au caractère solaire et généreux ; le domaine le rapproche de 2009 et 2005. Environ 15 mois d’élevage en fût. Cette note décrit le 2018 ; l’assemblage peut varier selon les millésimes.",
+    "zh": "圣埃美隆特级一级庄，位于产区较凉爽的东部，以梅洛为主，辅以品丽珠和少量赤霞珠。2018年份被描述为浓郁、丝滑、强劲，带成熟黑色水果香，风格阳光而慷慨；酒庄将其与2009和2005年相提并论。橡木桶陈酿约15个月。本说明针对2018年份，其他年份的调配比例可能略有不同。"
+   },
+   "notesSource": {
+    "label": "Millesima — description of the 2018 vintage",
+    "url": "https://www.millesima-usa.com/chateau-faugeres-2018.html"
+   },
+   "awards": [
+    {
+     "vintage": 2018,
+     "score": "97/100",
+     "by": "James Suckling",
+     "url": "https://www.millesima-usa.com/chateau-faugeres-2018.html"
+    },
+    {
+     "vintage": 2018,
+     "score": "96/100",
+     "by": "Vinous (Antonio Galloni)",
+     "url": "https://www.millesima-usa.com/chateau-faugeres-2018.html"
+    },
+    {
+     "vintage": 2018,
+     "score": "92/100",
+     "by": "Wine Spectator",
+     "url": "https://www.millesima-usa.com/chateau-faugeres-2018.html"
+    },
+    {
+     "vintage": 2018,
+     "score": "92/100",
+     "by": "Decanter",
+     "url": "https://www.millesima-usa.com/chateau-faugeres-2018.html"
+    }
    ],
    "priceFrom": 95.75,
    "inStock": true
@@ -1397,25 +1895,47 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 1415,
+     "sku": null,
+     "barcode": "GRY2019",
+     "odooName": "Chateau Graveyres - 2019 - Red",
      "year": 2019,
      "size": 75,
      "price": 19.33,
      "inStock": false
     },
     {
+     "id": 1374,
+     "sku": "GRAM19R",
+     "barcode": null,
+     "odooName": "Chateau Graveyres - 2019",
+     "year": 2019,
+     "size": 75,
+     "price": 18,
+     "inStock": true
+    },
+    {
+     "id": 1126,
+     "sku": "GRAM18R",
+     "barcode": null,
+     "odooName": "Chateau Graveyres - 2018 - Red",
      "year": 2018,
      "size": 75,
      "price": 18,
      "inStock": false
     },
     {
+     "id": 129,
+     "sku": "GRAM16R",
+     "barcode": "GRAM16R",
+     "odooName": "Chateau Graveyres - 2016 - Red",
      "year": 2016,
      "size": 75,
      "price": 18,
      "inStock": true
     }
    ],
-   "image": "images/graveyres.png",
+   "image": "images/wines/c-graveyres.png",
    "profile": {
     "body": 3,
     "tannin": 3,
@@ -1451,13 +1971,17 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 75,
+     "sku": "HERC16R",
+     "barcode": "3492723161019",
+     "odooName": "Chateau Herve Laroque - 2016 - Red",
      "year": 2016,
      "size": 75,
      "price": 33.25,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/75.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -1493,6 +2017,10 @@
    "source": "Gayrel Wine",
    "variants": [
     {
+     "id": 1132,
+     "sku": "CTOM16R",
+     "barcode": null,
+     "odooName": "Chateau la Tour Olivier - Red",
      "year": null,
      "size": 75,
      "price": 17.5,
@@ -1534,13 +2062,17 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 76,
+     "sku": "LAFS16W",
+     "barcode": "3492723161027",
+     "odooName": "Chateau Lafaurie Peyraguey - 2016 - White",
      "year": 2016,
      "size": 75,
      "price": 104,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/76.png",
    "profile": {
     "body": 4,
     "tannin": 0,
@@ -1574,6 +2106,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1267,
+     "sku": "CHALB16R",
+     "barcode": "3760111834440",
+     "odooName": "Chateau Lanberac Cuvée Vieilles Vignes - 2016 - Red",
      "year": 2016,
      "size": 75,
      "price": 30.5,
@@ -1617,18 +2153,30 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1205,
+     "sku": "CLPS16R",
+     "barcode": null,
+     "odooName": "Chateau Les Pins - 2016 - Red",
      "year": 2016,
      "size": 75,
      "price": 37.45,
      "inStock": false
     },
     {
+     "id": 1084,
+     "sku": "CLPS15R",
+     "barcode": "CLPS15R",
+     "odooName": "Chateau Les Pins - Red",
      "year": null,
      "size": 75,
      "price": 38.6,
      "inStock": true
     },
     {
+     "id": 1206,
+     "sku": "CLPS17R",
+     "barcode": null,
+     "odooName": "Chateau Les Pins - 2017 - Red - Magnum",
      "year": 2017,
      "size": 150,
      "price": 93.63,
@@ -1672,6 +2220,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1086,
+     "sku": "CLPS3L17R",
+     "barcode": "CLPS3L17R",
+     "odooName": "Chateau Les Pins - Red ( Double Magnum 3L)",
      "year": null,
      "size": 150,
      "price": 218,
@@ -1715,19 +2267,37 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 181,
+     "sku": "MAIC18R",
+     "barcode": "MAIC18R",
+     "odooName": "Chateau Maillet - 2018",
+     "year": 2018,
+     "size": 75,
+     "price": 72.75,
+     "inStock": false
+    },
+    {
+     "id": 182,
+     "sku": "MAIC17R",
+     "barcode": "MAIC17R",
+     "odooName": "Chateau Maillet - 2017 - Red",
      "year": 2017,
      "size": 75,
      "price": 75.5,
      "inStock": true
     },
     {
+     "id": 183,
+     "sku": "MAIC16R",
+     "barcode": "MAIC16R",
+     "odooName": "Chateau Maillet - 2016 - Red",
      "year": 2016,
      "size": 75,
      "price": 85.5,
      "inStock": false
     }
    ],
-   "image": null,
+   "image": "images/wines/182.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -1746,7 +2316,7 @@
     "cheese",
     "poultry"
    ],
-   "priceFrom": 75.5,
+   "priceFrom": 72.75,
    "inStock": true
   },
   {
@@ -1764,15 +2334,23 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
-     "year": 2018,
-     "size": 75,
-     "price": 18.5,
-     "inStock": true
-    },
-    {
+     "id": 1341,
+     "sku": null,
+     "barcode": null,
+     "odooName": "Chateau Monier-La Fraisse - 2018 - Red",
      "year": 2018,
      "size": 75,
      "price": 17,
+     "inStock": true
+    },
+    {
+     "id": 1244,
+     "sku": "CMLF18R",
+     "barcode": null,
+     "odooName": "Chateau Monier la Fraisse - 2018 - Red",
+     "year": 2018,
+     "size": 75,
+     "price": 18.5,
      "inStock": true
     }
    ],
@@ -1813,6 +2391,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1268,
+     "sku": "CHAMDC20R",
+     "barcode": "3760111833122",
+     "odooName": "Chateau Moulin de Clotte - 2020 - Red",
      "year": 2020,
      "size": 75,
      "price": 19,
@@ -1856,13 +2438,17 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 77,
+     "sku": "MHLC16R",
+     "barcode": "3492723161029",
+     "odooName": "Chateau Moulin Haut-laroque - 2016 - Red",
      "year": 2016,
      "size": 75,
      "price": 51,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/77.png",
    "profile": {
     "body": 3,
     "tannin": 2,
@@ -1897,19 +2483,27 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 1226,
+     "sku": "PEDM17R",
+     "barcode": null,
+     "odooName": "Chateau Pedesclaux - 2017 - Red",
      "year": 2017,
      "size": 75,
      "price": 110.75,
      "inStock": true
     },
     {
+     "id": 174,
+     "sku": "PEDM16R",
+     "barcode": "PEDM16R",
+     "odooName": "Chateau Pedesclaux - 2016 - Red",
      "year": 2016,
      "size": 75,
      "price": 110.75,
      "inStock": false
     }
    ],
-   "image": null,
+   "image": "images/wines/174.png",
    "profile": {
     "body": 5,
     "tannin": 5,
@@ -1925,6 +2519,41 @@
     "red-meat",
     "grilled",
     "cheese"
+   ],
+   "notes": {
+    "en": "A Fifth Growth Pauillac. The 2017 blends Cabernet Sauvignon (65%), Merlot (25%), Cabernet Franc (7%) and Petit Verdot (3%). Expect blackcurrant and small black fruits with cinnamon, aniseed and pepper; the palate is structured, with fine-grained tannins and a mineral finish. The 2016 has far more Merlot (45%) and is described with blackberry, violet and roasted notes. Both are built to age.",
+    "fr": "Un pauillac cinquième cru classé. Le 2017 assemble cabernet sauvignon (65 %), merlot (25 %), cabernet franc (7 %) et petit verdot (3 %). On y trouve cassis et petits fruits noirs, cannelle, anis et poivre ; la bouche est structurée, aux tanins finement grainés, avec une finale minérale. Le 2016 fait une bien plus grande place au merlot (45 %), avec mûre, violette et notes torréfiées. Deux vins faits pour vieillir.",
+    "zh": "波亚克列级酒庄（五级庄）。2017年份由赤霞珠（65%）、梅洛（25%）、品丽珠（7%）和小维多（3%）调配。带有黑加仑和黑色小浆果香气，伴有肉桂、茴香和胡椒；口感结构扎实，单宁细腻，余味带矿物感。2016年份梅洛比例高得多（45%），带黑莓、紫罗兰和烘烤气息。两个年份都适合陈年。"
+   },
+   "notesSource": {
+    "label": "Millesima — description of the 2017 vintage (2016 blend from its 2016 page)",
+    "url": "https://www.millesima-usa.com/chateau-pedesclaux-2017.html"
+   },
+   "awards": [
+    {
+     "vintage": 2017,
+     "score": "94/100",
+     "by": "James Suckling",
+     "url": "https://www.millesima-usa.com/chateau-pedesclaux-2017.html"
+    },
+    {
+     "vintage": 2017,
+     "score": "92/100",
+     "by": "Wine Spectator",
+     "url": "https://www.millesima-usa.com/chateau-pedesclaux-2017.html"
+    },
+    {
+     "vintage": 2017,
+     "score": "92/100",
+     "by": "Decanter",
+     "url": "https://www.millesima-usa.com/chateau-pedesclaux-2017.html"
+    },
+    {
+     "vintage": 2016,
+     "score": "93/100",
+     "by": "Decanter",
+     "url": "https://www.millesima-usa.com/chateau-pedesclaux-2016.html"
+    }
    ],
    "priceFrom": 110.75,
    "inStock": true
@@ -1943,6 +2572,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1263,
+     "sku": "CROEC18R",
+     "barcode": "3468170014109",
+     "odooName": "Chateau Rocher Calon - 2018 - Red",
      "year": 2018,
      "size": 75,
      "price": 28,
@@ -1986,6 +2619,10 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 1076,
+     "sku": "CHARHM18",
+     "barcode": "3700563401364",
+     "odooName": "Chateau Romefort - 2018 - Red",
      "year": 2018,
      "size": 75,
      "price": 22.75,
@@ -2028,12 +2665,20 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1419,
+     "sku": null,
+     "barcode": "CHROQ2020",
+     "odooName": "Chateau Roquefort - 2020 - Red",
      "year": 2020,
      "size": 75,
      "price": 18,
      "inStock": true
     },
     {
+     "id": 1262,
+     "sku": "CROQ19R",
+     "barcode": "3760052854750",
+     "odooName": "Chateau Roquefort - 2019 - Red",
      "year": 2019,
      "size": 75,
      "price": 18,
@@ -2059,6 +2704,23 @@
     "cheese",
     "poultry"
    ],
+   "notes": {
+    "en": "The estate’s classic Entre-Deux-Mers red. The producer describes a bright ruby colour, red-currant and black-cherry aromas, a frank attack of morello cherry and vanilla, and soft, present tannins ending on liquorice. Serve at 16–18 °C; it keeps 5–7 years. Suggested with duck confit, or roasted figs with honey and burrata. The producer’s current vintage is Merlot-led (85% Merlot, 15% Cabernet Sauvignon), so the blend in the older vintages in stock may differ.",
+    "fr": "Le rouge classique du domaine, en Entre-Deux-Mers. Selon le producteur : robe rubis brillante, arômes de groseille et de cerise noire, attaque franche de griotte et de vanille, tanins souples mais présents, finale sur la réglisse. À servir entre 16 et 18 °C ; se garde 5 à 7 ans. À marier avec un parmentier de canard confit ou des figues rôties au miel et burrata. Le millésime actuel du producteur est dominé par le merlot (85 % merlot, 15 % cabernet sauvignon) ; l’assemblage des millésimes plus anciens en stock peut différer.",
+    "zh": "酒庄经典的双海之间（Entre-Deux-Mers）红葡萄酒。酒庄描述其呈明亮宝石红色，带红醋栗和黑樱桃香气，入口直接，有酸樱桃和香草风味，单宁柔和而明显，余味带甘草。建议16–18°C饮用，可陈放5–7年。可搭配油封鸭或蜂蜜烤无花果配布拉塔奶酪。酒庄当前年份以梅洛为主（85%梅洛、15%赤霞珠），库存的较早年份调配比例可能不同。"
+   },
+   "notesSource": {
+    "label": "Château Roquefort — current vintage (2024) wine page",
+    "url": "https://www.chateau-roquefort.com/en/les-vins/chateau-roquefort-rouge-2/"
+   },
+   "awards": [
+    {
+     "vintage": 2019,
+     "by": "Mondial des Féminalise 2023",
+     "url": "https://www.chateau-roquefort.com/en/les-vins/chateau-roquefort-rouge-2/",
+     "kind": "gold"
+    }
+   ],
    "priceFrom": 18,
    "inStock": true
   },
@@ -2077,19 +2739,57 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1452,
+     "sku": "SANM19R",
+     "barcode": null,
+     "odooName": "Chateau Saint Nicolas - 2019",
+     "year": 2019,
+     "size": 75,
+     "price": 26.59,
+     "inStock": true
+    },
+    {
+     "id": 1416,
+     "sku": null,
+     "barcode": "SANY18",
+     "odooName": "Chateau Saint Nicolas 2018",
+     "year": 2018,
+     "size": 75,
+     "price": 26.59,
+     "inStock": true
+    },
+    {
+     "id": 1373,
+     "sku": "SANM18R",
+     "barcode": null,
+     "odooName": "Chateau Saint Nicolas - 2018",
+     "year": 2018,
+     "size": 75,
+     "price": 26.59,
+     "inStock": true
+    },
+    {
+     "id": 1127,
+     "sku": "SANM16R",
+     "barcode": null,
+     "odooName": "Chateau Saint Nicolas - 2016 - Red",
      "year": 2016,
      "size": 75,
      "price": 25,
      "inStock": true
     },
     {
+     "id": 130,
+     "sku": "SANM15R",
+     "barcode": null,
+     "odooName": "Chateau Saint Nicolas - 2015 - Red",
      "year": 2015,
      "size": 75,
      "price": 25,
      "inStock": false
     }
    ],
-   "image": "images/st-nicolas.png",
+   "image": "images/wines/c-st-nicolas.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -2112,6 +2812,53 @@
    "inStock": true
   },
   {
+   "id": "chateau-saint-nicolas-lascaut-merlot-red",
+   "name": "Chateau Saint Nicolas Lascaut Merlot",
+   "colour": "red",
+   "producer": "Chateau Saint Nicolas",
+   "appellation": "AOP Cadillac - Cotes de Bordeaux",
+   "grapes": [
+    "Merlot",
+    "Cabernet Franc",
+    "Cabernet Sauvignon"
+   ],
+   "sweet": null,
+   "source": "Partners Product Wine",
+   "variants": [
+    {
+     "id": 1453,
+     "sku": "SANL20R",
+     "barcode": null,
+     "odooName": "Chateau Saint Nicolas Lascaut Merlot - 2020",
+     "year": 2020,
+     "size": 75,
+     "price": 26.59,
+     "inStock": true
+    }
+   ],
+   "image": "images/wines/c-st-nicolas.png",
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice",
+    "herbal"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese",
+    "red-meat"
+   ],
+   "priceFrom": 26.59,
+   "inStock": true
+  },
+  {
    "id": "chateau-tour-du-videau-red",
    "name": "Chateau Tour du Videau",
    "colour": "red",
@@ -2126,6 +2873,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1167,
+     "sku": "CTVS16R",
+     "barcode": "CTVS16R",
+     "odooName": "Chateau Tour du Videau - Red",
      "year": null,
      "size": 75,
      "price": 20.75,
@@ -2155,6 +2906,127 @@
    "inStock": true
   },
   {
+   "id": "claude-romancello-other",
+   "name": "Claude Romancello",
+   "colour": "other",
+   "producer": null,
+   "appellation": null,
+   "grapes": [],
+   "sweet": null,
+   "source": "Partners Product Wine",
+   "variants": [
+    {
+     "id": 1276,
+     "sku": "CLARMCL",
+     "barcode": "LQR-00001A",
+     "odooName": "Claude Romancello",
+     "year": null,
+     "size": 75,
+     "price": 28,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "priceFrom": 28,
+   "inStock": true
+  },
+  {
+   "id": "clos-des-legendes-1-50l-other",
+   "name": "Clos des Legendes (1.50L)",
+   "colour": "other",
+   "producer": "Clos Des Legendes (1.50L)",
+   "appellation": null,
+   "grapes": [],
+   "sweet": null,
+   "source": "Blanville CAV",
+   "variants": [
+    {
+     "id": 206,
+     "sku": "CDGMS13R",
+     "barcode": "CDGMS13R",
+     "odooName": "Clos des Legendes (1.50L)",
+     "year": null,
+     "size": 75,
+     "price": 140,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "priceFrom": 140,
+   "inStock": true
+  },
+  {
+   "id": "crest-petit-red",
+   "name": "Crest Petit",
+   "colour": "red",
+   "producer": "Domaine de Dom Brial",
+   "appellation": "Côtes du Roussillon Villages",
+   "grapes": [
+    "Syrah",
+    "Grenache"
+   ],
+   "sweet": null,
+   "source": "Partners Product Wine",
+   "variants": [
+    {
+     "id": 1305,
+     "sku": "CP17",
+     "barcode": null,
+     "odooName": "Crest Petit 2017",
+     "year": 2017,
+     "size": 75,
+     "price": 37.45,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 3,
+    "acidity": 2,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "red-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie",
+    "poultry"
+   ],
+   "priceFrom": 37.45,
+   "inStock": true
+  },
+  {
+   "id": "cuvee-100-ans-rivesaltes-75-cl-other",
+   "name": "Cuvée 100 ans Rivesaltes - 75 CL",
+   "colour": "other",
+   "producer": null,
+   "appellation": null,
+   "grapes": [],
+   "sweet": null,
+   "source": "Partners Product Wine",
+   "variants": [
+    {
+     "id": 1306,
+     "sku": "CUR03",
+     "barcode": null,
+     "odooName": "Cuvée 100 ans Rivesaltes - 75 CL 2003",
+     "year": 2003,
+     "size": 75,
+     "price": 37.45,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "priceFrom": 37.45,
+   "inStock": true
+  },
+  {
    "id": "cuvee-juillet-cabernet-sauvignon-red",
    "name": "Cuvée Juillet - Cabernet Sauvignon",
    "colour": "red",
@@ -2167,6 +3039,10 @@
    "source": "Blanville WT",
    "variants": [
     {
+     "id": 1099,
+     "sku": "CUJCR",
+     "barcode": null,
+     "odooName": "Cuvée Juillet - Cabernet Sauvignon - Red",
      "year": null,
      "size": 75,
      "price": 13.5,
@@ -2194,6 +3070,49 @@
    "inStock": true
   },
   {
+   "id": "cuvee-juillet-merlot-red",
+   "name": "Cuvée Juillet Merlot",
+   "colour": "red",
+   "producer": "Domaine de Blanville",
+   "appellation": "IGP Pays d'Oc",
+   "grapes": [
+    "Merlot"
+   ],
+   "sweet": null,
+   "source": "Blanville WT",
+   "variants": [
+    {
+     "id": 1100,
+     "sku": "CUJMR",
+     "barcode": null,
+     "odooName": "Cuvée Juillet Merlot",
+     "year": null,
+     "size": 75,
+     "price": 13,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 3,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "plum",
+    "soft-spice"
+   ],
+   "pairings": [
+    "poultry",
+    "pasta",
+    "cheese"
+   ],
+   "priceFrom": 13,
+   "inStock": true
+  },
+  {
    "id": "cuvee-juillet-prestige-red",
    "name": "Cuvée Juillet Prestige",
    "colour": "red",
@@ -2208,6 +3127,10 @@
    "source": "Blanville WT",
    "variants": [
     {
+     "id": 1221,
+     "sku": "CUJPT",
+     "barcode": null,
+     "odooName": "Cuvée Juillet Prestige - Red",
      "year": null,
      "size": 75,
      "price": 17.5,
@@ -2251,6 +3174,10 @@
    "source": "Blanville WT",
    "variants": [
     {
+     "id": 1101,
+     "sku": "CUJSW",
+     "barcode": null,
+     "odooName": "Cuvée Juillet Sauvignon Blanc",
      "year": null,
      "size": 75,
      "price": 13.5,
@@ -2293,12 +3220,20 @@
    "source": "Blanville WT",
    "variants": [
     {
+     "id": 1257,
+     "sku": "DMCSG",
+     "barcode": null,
+     "odooName": "Domaine des Celtis - Red",
      "year": null,
      "size": 75,
      "price": 22,
      "inStock": true
     },
     {
+     "id": 1169,
+     "sku": "DOCS18R",
+     "barcode": null,
+     "odooName": "Domaine des Celtis - Red",
      "year": null,
      "size": 75,
      "price": 22,
@@ -2343,24 +3278,40 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 1418,
+     "sku": "ELES19R",
+     "barcode": null,
+     "odooName": "Elegante - 2019 Red",
      "year": 2019,
      "size": 75,
      "price": 27.7,
      "inStock": true
     },
     {
+     "id": 1360,
+     "sku": "ELES18R",
+     "barcode": null,
+     "odooName": "Elegante - 2018 Red",
      "year": 2018,
      "size": 75,
      "price": 27.7,
      "inStock": true
     },
     {
+     "id": 1074,
+     "sku": "ELES16R",
+     "barcode": "3590410160458",
+     "odooName": "Elegante - 2016 - Red",
      "year": 2016,
      "size": 75,
      "price": 27,
      "inStock": true
     },
     {
+     "id": 1109,
+     "sku": "ELES12R",
+     "barcode": null,
+     "odooName": "Elegante - 2012 - Red",
      "year": 2012,
      "size": 75,
      "price": 26,
@@ -2403,13 +3354,17 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 15,
+     "sku": "ELACR",
+     "barcode": "3590410000600",
+     "odooName": "Elixir d'Amour - RED",
      "year": null,
      "size": 75,
      "price": 22.8,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/15.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -2445,13 +3400,17 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 16,
+     "sku": "ELAGW",
+     "barcode": "3590410000174",
+     "odooName": "Elixir d'Amour - White",
      "year": null,
      "size": 75,
      "price": 19.2,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/16.png",
    "profile": {
     "body": 4,
     "tannin": 0,
@@ -2486,37 +3445,57 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 1459,
+     "sku": "ENIS24R",
+     "barcode": null,
+     "odooName": "Enigma - 2024 - Red",
      "year": 2024,
      "size": 75,
      "price": 37,
      "inStock": true
     },
     {
+     "id": 1417,
+     "sku": "ENIS22R",
+     "barcode": null,
+     "odooName": "Enigma - 2022 - Red",
      "year": 2022,
      "size": 75,
      "price": 37,
      "inStock": true
     },
     {
+     "id": 1286,
+     "sku": "ENIS21R",
+     "barcode": null,
+     "odooName": "Enigma - 2021 - Red",
      "year": 2021,
      "size": 75,
      "price": 36.5,
      "inStock": true
     },
     {
+     "id": 31,
+     "sku": "ENIS18R",
+     "barcode": "8055965652131",
+     "odooName": "Enigma - 2018 - Red",
      "year": 2018,
      "size": 75,
      "price": 36.5,
      "inStock": true
     },
     {
+     "id": 1118,
+     "sku": "ENIS16R",
+     "barcode": null,
+     "odooName": "Enigma - 2016 - Red",
      "year": 2016,
      "size": 75,
      "price": 36.5,
      "inStock": false
     }
    ],
-   "image": null,
+   "image": "images/wines/31.png",
    "profile": {
     "body": 3,
     "tannin": 4,
@@ -2532,6 +3511,15 @@
     "pasta",
     "red-meat",
     "cheese"
+   ],
+   "awards": [
+    {
+     "year": 2024,
+     "score": "87/100",
+     "medal": "silver",
+     "by": "USA Wine Ratings 2024",
+     "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+    }
    ],
    "priceFrom": 36.5,
    "inStock": true
@@ -2549,13 +3537,17 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 61,
+     "sku": "EQUCW",
+     "barcode": "3700578410047",
+     "odooName": "Equilibre - Chardonnay - White",
      "year": null,
      "size": 75,
      "price": 18.2,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/61.png",
    "profile": {
     "body": 3,
     "tannin": 0,
@@ -2572,6 +3564,15 @@
     "poultry",
     "seafood"
    ],
+   "notes": {
+    "en": "A fresh, easy-drinking 100% Chardonnay aged three months on the lees in tank. The producer describes a nose of white-fleshed fruit and a supple, round, fresh and elegant palate. Suggested with aperitif, a seafood platter, veal blanquette, roast chicken or fresh goat cheese.",
+    "fr": "100 % chardonnay tout en fraîcheur, élevé trois mois sur lies en cuve. Selon le producteur : nez de fruits à chair blanche, bouche souple, ronde, fraîche et élégante. À associer à l’apéritif, un plateau de fruits de mer, une blanquette de veau, un poulet rôti ou un chèvre frais.",
+    "zh": "100%霞多丽，清新易饮，在酒罐中带酒泥陈年3个月。香气带白肉水果；口感柔顺、圆润、清新而优雅。建议搭配开胃小食、海鲜拼盘、白酱炖小牛肉、烤鸡或新鲜山羊奶酪。"
+   },
+   "notesSource": {
+    "label": "Domaine de l’Arjolle web shop (vintage 2025 described)",
+    "url": "https://caveau.arjolle.com/equilibre/11-chardonnay-.html"
+   },
    "priceFrom": 18.2,
    "inStock": true
   },
@@ -2589,13 +3590,17 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 59,
+     "sku": "EQUMR",
+     "barcode": "3455900003021",
+     "odooName": "Equilibre - Merlot, Cabernet Sauvignon - Red",
      "year": null,
      "size": 75,
      "price": 18.2,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/59.webp",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -2614,6 +3619,15 @@
     "cheese",
     "red-meat"
    ],
+   "notes": {
+    "en": "An easy-drinking “pleasure” wine from 50% Merlot and 50% Cabernet Sauvignon, aged 12 months in tank. The producer suggests grilled beef with vegetables, stuffed tomatoes, hachis parmentier or hard cheese aged six months.",
+    "fr": "Vin plaisir composé de 50 % de merlot et 50 % de cabernet-sauvignon, élevé 12 mois en cuve. Le producteur le suggère avec du bœuf grillé et des légumes, des tomates farcies, un hachis parmentier ou un fromage à pâte dure affiné six mois.",
+    "zh": "50%梅洛与50%赤霞珠酿成的轻松易饮款，在酒罐中陈年12个月。酒庄建议搭配烤牛肉配蔬菜、醇番茄、法式土豆肉派或熟成六个月的硬质奶酪。"
+   },
+   "notesSource": {
+    "label": "Domaine de l’Arjolle web shop (vintage 2023 described)",
+    "url": "https://caveau.arjolle.com/equilibre/10-cuvee-cabernet-merlot-.html"
+   },
    "priceFrom": 18.2,
    "inStock": true
   },
@@ -2630,13 +3644,17 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 60,
+     "sku": "EQUSR",
+     "barcode": "3700578410351",
+     "odooName": "Equilibre - Syrah - Red",
      "year": null,
      "size": 75,
      "price": 18.2,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/60.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -2653,6 +3671,15 @@
     "grilled",
     "charcuterie"
    ],
+   "notes": {
+    "en": "A 100% Syrah (IGP Côtes de Thongue). The producer describes a deep colour and an intense nose of ripe blackcurrant and blackberry, then a round, silky “fruit coulis” palate. Suggested with appetiser charcuterie, Mediterranean cooking, rosemary chicken, grilled lamb or flavourful cheeses.",
+    "fr": "100 % syrah (IGP Côtes de Thongue). Selon le producteur : robe profonde, nez intense de cassis et de mûre bien mûrs, bouche ronde et soyeuse, comme un coulis de fruits. À associer à une charcuterie apéritive, une cuisine méditerranéenne, un poulet au romarin, un agneau grillé ou des fromages goûteux.",
+    "zh": "100%西拉（IGP Côtes de Thongue）。酒色深郁，香气浓郁，带成熟黑加仑和黑莓；口感圆润，如丝滑的果酱般柔顺。建议搭配开胃冷切肉、地中海菜肴、迷迭香烤鸡、烤羊肉或风味浓郁的奶酪。"
+   },
+   "notesSource": {
+    "label": "Domaine de l’Arjolle web shop (vintage 2025 described)",
+    "url": "https://caveau.arjolle.com/equilibre/44-equilibre-syrah.html"
+   },
    "priceFrom": 18.2,
    "inStock": true
   },
@@ -2670,31 +3697,67 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 1445,
+     "sku": "EQNC23R",
+     "barcode": null,
+     "odooName": "Equinox - Cabernet, Syrah - 2023",
+     "year": 2023,
+     "size": 75,
+     "price": 24.5,
+     "inStock": true
+    },
+    {
+     "id": 1372,
+     "sku": "EQNC22R",
+     "barcode": null,
+     "odooName": "Equinox - Cabernet, Syrah - 2022",
+     "year": 2022,
+     "size": 75,
+     "price": 23.75,
+     "inStock": false
+    },
+    {
+     "id": 1289,
+     "sku": "EQNC21R",
+     "barcode": null,
+     "odooName": "Equinox - Cabernet, Syrah - 2021 - Red",
      "year": 2021,
      "size": 75,
      "price": 23.75,
      "inStock": true
     },
     {
+     "id": 1160,
+     "sku": "EQNC20R",
+     "barcode": null,
+     "odooName": "Equinox - Cabernet, Syrah - 2020 - Red",
      "year": 2020,
      "size": 75,
      "price": 23.75,
      "inStock": true
     },
     {
+     "id": 1124,
+     "sku": "EQNC19R",
+     "barcode": null,
+     "odooName": "Equinox - Cabernet, Syrah - 2019 - Red",
      "year": 2019,
      "size": 75,
      "price": 23.75,
      "inStock": false
     },
     {
+     "id": 70,
+     "sku": "EQNC18R",
+     "barcode": "3700578410443",
+     "odooName": "Equinox - Cabernet, Syrah - 2018 - Red",
      "year": 2018,
      "size": 75,
      "price": 23.75,
      "inStock": true
     }
    ],
-   "image": "images/equinox-cabsyrah.png",
+   "image": "images/wines/c-equinox-cabsyrah.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -2713,6 +3776,15 @@
     "cheese",
     "charcuterie"
    ],
+   "notes": {
+    "en": "A blend of about 70% Cabernet and 30% Syrah (IGP Côtes de Thongue), aged two-thirds in oak barrels and one-third in tank. The producer describes a deep dark-cherry colour, a dense nose of ripe black fruit and spice, and a clean, fine attack leading to a harmonious finish. Suggested with côte de bœuf, guinea fowl, beef bourguignon or sheep’s-milk cheese.",
+    "fr": "Assemblage d’environ 70 % de cabernet et 30 % de syrah (IGP Côtes de Thongue), élevé pour deux tiers en fûts de chêne et un tiers en cuve. Selon le producteur : robe cerise noire soutenue, nez dense de fruits noirs mûrs et d’épices, attaque franche et fine, finale harmonieuse. À associer à une côte de bœuf, une pintade, un bœuf bourguignon ou un fromage de brebis.",
+    "zh": "约70%赤霞珠与30%西拉的混酿（IGP Côtes de Thongue），三分之二在橡木桶中陈年，三分之一在酒罐中。酒庄描述其呈深樱桃色，香气浓郁，带成熟黑色水果与香料，入口干净细腻，余味和谐。建议搭配带骨肋眼牛排、珍珠鸡、红酒炖牛肉或羊奶奶酪。"
+   },
+   "notesSource": {
+    "label": "Domaine de l’Arjolle web shop (vintage 2024 described)",
+    "url": "https://caveau.arjolle.com/equinoxe/9-equinoxe-cabernet-syrah-rouge.html"
+   },
    "priceFrom": 23.75,
    "inStock": true
   },
@@ -2729,6 +3801,10 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 1290,
+     "sku": "EQNC22W",
+     "barcode": null,
+     "odooName": "Equinox - Chardonnay - 2022 - White",
      "year": 2022,
      "size": 75,
      "price": 24.5,
@@ -2752,6 +3828,15 @@
     "poultry",
     "seafood"
    ],
+   "notes": {
+    "en": "A 100% Chardonnay: two-thirds aged in barrel on the lees for ten months (with lees-stirring for two months), one-third in tank. The producer describes a bright golden colour and a fresh, inviting nose, then a supple, round palate of very ripe white fruit and toasted bread, finishing smooth with brioche and light smoky notes. Suggested with scallops, turbot fillet, risotto or white meats.",
+    "fr": "100 % chardonnay : deux tiers élevés en barriques sur lies pendant dix mois (avec bâtonnage pendant deux mois), un tiers en cuve. Selon le producteur : robe or intense et brillante, nez fin et frais ; bouche souple et ronde de fruits blancs très mûrs et de pain grillé, finale onctueuse sur la brioche et de légères notes fumées. À associer à des noix de Saint-Jacques, un filet de turbot, un risotto ou des viandes blanches.",
+    "zh": "100%霞多丽：三分之二在橡木桶中带酒泥陈年10个月（其中两个月搅拌酒泥），三分之一在酒罐中。酒色金黄明亮，香气清新诱人；口感柔顺圆润，带有非常成熟的白色水果和烤面包风味，余味柔滑，有布里欧修和淡淡烟熏感。建议搭配扇贝、多宝鱼排、意式烩饭或白肉。"
+   },
+   "notesSource": {
+    "label": "Domaine de l’Arjolle web shop (vintage 2025 described)",
+    "url": "https://caveau.arjolle.com/equinoxe/58-equinoxe-chardonnay.html"
+   },
    "priceFrom": 24.5,
    "inStock": true
   },
@@ -2768,31 +3853,47 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 1371,
+     "sku": "EQNM22R",
+     "barcode": null,
+     "odooName": "Equinox - Merlot - 2022 - Red",
      "year": 2022,
      "size": 75,
      "price": 24.5,
      "inStock": true
     },
     {
+     "id": 1288,
+     "sku": "EQNM20R",
+     "barcode": null,
+     "odooName": "Equinox - Merlot - 2020 - Red",
      "year": 2020,
      "size": 75,
      "price": 23.75,
      "inStock": false
     },
     {
+     "id": 176,
+     "sku": "EQNM19R",
+     "barcode": "3700578410429",
+     "odooName": "Equinox - Merlot - 2019 - Red",
      "year": 2019,
      "size": 75,
      "price": 23.75,
      "inStock": true
     },
     {
+     "id": 62,
+     "sku": "EQNM18R",
+     "barcode": "3700578410448",
+     "odooName": "Equinox - Merlot - 2018 - Red",
      "year": 2018,
      "size": 75,
      "price": 23.75,
      "inStock": false
     }
    ],
-   "image": "images/equinox-merlot.png",
+   "image": "images/wines/c-equinox-merlot.png",
    "profile": {
     "body": 3,
     "tannin": 3,
@@ -2808,6 +3909,28 @@
     "poultry",
     "pasta",
     "cheese"
+   ],
+   "notes": {
+    "en": "A 100% Merlot, aged two-thirds in oak barrels and one-third in tank. The producer describes a bright ruby colour and a complex nose of jammy red fruit, with a generous attack and a finish of fine, mature tannins. Suggested with filet mignon, leg of lamb with figs and honey, or pélardon goat cheese.",
+    "fr": "100 % merlot, élevé pour deux tiers en fûts de chêne et un tiers en cuve. Selon le producteur : robe rubis brillante, nez complexe de fruits rouges confits, attaque généreuse et finale aux tanins fins et mûrs. À associer à un filet mignon, un gigot d’agneau aux figues et au miel ou un pélardon.",
+    "zh": "100%梅洛，三分之二在橡木桶中陈年，三分之一在酒罐中。酒色为明亮宝石红，香气复杂，带有果酱般的红色水果；入口饱满，收尾单宁细腻而成熟。建议搭配菲力牛排、无花果蜜糖烤羊腿或 Pélardon 山羊奶酪。"
+   },
+   "notesSource": {
+    "label": "Domaine de l’Arjolle web shop (vintage 2023 described)",
+    "url": "https://caveau.arjolle.com/equinoxe/26-equinoxe-merlot.html"
+   },
+   "awards": [
+    {
+     "kind": "gold",
+     "by": "Mondial du Merlot",
+     "url": "https://caveau.arjolle.com/equinoxe/26-equinoxe-merlot.html"
+    },
+    {
+     "label": "2 stars",
+     "year": 2015,
+     "by": "Guide Hachette des Vins",
+     "url": "https://caveau.arjolle.com/equinoxe/26-equinoxe-merlot.html"
+    }
    ],
    "priceFrom": 23.75,
    "inStock": true
@@ -2825,6 +3948,10 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 1291,
+     "sku": "EQNV22W",
+     "barcode": null,
+     "odooName": "Equinox - Viognier - 2022 - White",
      "year": 2022,
      "size": 75,
      "price": 24.5,
@@ -2864,13 +3991,17 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 65,
+     "sku": "ETKC17R",
+     "barcode": "3455900003090",
+     "odooName": "Etonnant K - 2017 - Red",
      "year": 2017,
      "size": 75,
      "price": 23.75,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/65.jpg",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -2903,6 +4034,10 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 1209,
+     "sku": "EXL16R",
+     "barcode": null,
+     "odooName": "Excelium - 2016 - Red",
      "year": 2016,
      "size": 75,
      "price": 19,
@@ -2944,13 +4079,17 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 184,
+     "sku": "FUMC19R",
+     "barcode": "3700578410481",
+     "odooName": "FUME - 2019 - Red",
      "year": 2019,
      "size": 75,
      "price": 18.5,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/184.png",
    "profile": {
     "body": 3,
     "tannin": 3,
@@ -2983,13 +4122,17 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 185,
+     "sku": "FUMS20W",
+     "barcode": "370057841067",
+     "odooName": "FUME - 2020 - White",
      "year": 2020,
      "size": 75,
      "price": 18.5,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/185.png",
    "profile": {
     "body": 2,
     "tannin": 0,
@@ -3006,6 +4149,15 @@
     "salad",
     "fish"
    ],
+   "notes": {
+    "en": "A 100% Sauvignon Blanc aged three months on fine lees, in stainless steel only. The producer describes a white-gold colour, an intense nose of white flowers and minerals, and a fresh yet surprisingly round palate. Suggested with aperitif, a seafood platter, grilled or sauced fish, or an Asian wok.",
+    "fr": "100 % sauvignon blanc élevé trois mois sur lies fines, exclusivement en cuve inox. Selon le producteur : robe or blanc, nez intense de fleurs blanches et de minéralité, bouche fraîche et étonnamment ronde. À associer à l’apéritif, un plateau de fruits de mer, un poisson grillé ou en sauce, ou un wok asiatique.",
+    "zh": "100%长相思，在不锈钢罐中带细酒泥陈年三个月。酒色为白金色，香气浓郁，带白花和矿物感；口感清新而出人意料地圆润。建议搭配开胃小食、海鲜拼盘、烤鱼或酱汁鱼、亚洲炒菜。"
+   },
+   "notesSource": {
+    "label": "Domaine de l’Arjolle web shop (vintage 2025 described)",
+    "url": "https://caveau.arjolle.com/les-f/23-fume-blanc.html"
+   },
    "priceFrom": 18.5,
    "inStock": true
   },
@@ -3022,6 +4174,10 @@
    "source": "Blanville WT",
    "variants": [
     {
+     "id": 1116,
+     "sku": "GAYCR",
+     "barcode": null,
+     "odooName": "Gaya - Cabernet Sauvignon - Red",
      "year": null,
      "size": 75,
      "price": 13.5,
@@ -3061,6 +4217,10 @@
    "source": "Blanville WT",
    "variants": [
     {
+     "id": 1117,
+     "sku": "GAYMR",
+     "barcode": null,
+     "odooName": "Gaya - Merlot - Red",
      "year": null,
      "size": 75,
      "price": 13.5,
@@ -3103,61 +4263,97 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 1359,
+     "sku": "GRCS18R",
+     "barcode": null,
+     "odooName": "Grande Cuvée - 2018 - Red",
      "year": 2018,
      "size": 75,
      "price": 37.2,
      "inStock": true
     },
     {
+     "id": 1282,
+     "sku": "GRCS17R",
+     "barcode": null,
+     "odooName": "Grande Cuvée - 2017 - Red",
      "year": 2017,
      "size": 75,
      "price": 36.5,
      "inStock": true
     },
     {
+     "id": 151,
+     "sku": "GRCS16R",
+     "barcode": "3590410160014",
+     "odooName": "Grande Cuvée - 2016 - Red",
      "year": 2016,
      "size": 75,
      "price": 36.5,
      "inStock": true
     },
     {
+     "id": 26,
+     "sku": "GRCS15R",
+     "barcode": "3590410130017",
+     "odooName": "Grande Cuvée - 2015 - Red",
      "year": 2015,
      "size": 75,
      "price": 36.5,
      "inStock": true
     },
     {
+     "id": 53,
+     "sku": "GRCS14R",
+     "barcode": "3590410140016",
+     "odooName": "Grande Cuvée - 2014 - Red",
      "year": 2014,
      "size": 75,
      "price": 36.5,
      "inStock": true
     },
     {
+     "id": 55,
+     "sku": "GRCS12R",
+     "barcode": "3590410000012",
+     "odooName": "Grande Cuvée - Red - 2012",
      "year": 2012,
      "size": 75,
      "price": 36.5,
      "inStock": true
     },
     {
+     "id": 49,
+     "sku": "GRCS07R",
+     "barcode": "3590410070016",
+     "odooName": "Grande Cuvée - 2007 - Red",
      "year": 2007,
      "size": 75,
      "price": 39,
      "inStock": true
     },
     {
+     "id": 1388,
+     "sku": "GRCMS18R",
+     "barcode": null,
+     "odooName": "Grande Cuvée Magnum - 2018 - Red",
      "year": 2018,
      "size": 150,
      "price": 80,
      "inStock": true
     },
     {
+     "id": 51,
+     "sku": "GRCMS12R",
+     "barcode": "3590410000020",
+     "odooName": "Grande Cuvée Magnum - 2012 - Red",
      "year": 2012,
      "size": 150,
      "price": 65,
      "inStock": false
     }
    ],
-   "image": null,
+   "image": "images/wines/151.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -3193,13 +4389,17 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 12,
+     "sku": "GRRCW",
+     "barcode": "3590410000617",
+     "odooName": "Grande Reserve - Chardonney, Roussanne - White",
      "year": null,
      "size": 75,
      "price": 19.2,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/12.png",
    "profile": {
     "body": 4,
     "tannin": 0,
@@ -3218,6 +4418,15 @@
     "seafood",
     "cheese"
    ],
+   "awards": [
+    {
+     "vintage": 2016,
+     "score": "89/100",
+     "extra": "Best Buy",
+     "by": "Wine Enthusiast",
+     "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+    }
+   ],
    "priceFrom": 19.2,
    "inStock": true
   },
@@ -3235,13 +4444,17 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 13,
+     "sku": "GRRPR",
+     "barcode": "3590410000563",
+     "odooName": "Grande Reserve - Pinot Noir - Red",
      "year": null,
      "size": 75,
      "price": 19.2,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/13.png",
    "profile": {
     "body": 4,
     "tannin": 0,
@@ -3277,13 +4490,17 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 14,
+     "sku": "GRRSR",
+     "barcode": "3590410000297",
+     "odooName": "Grande Reserve - Syrah, Grenache - Red",
      "year": null,
      "size": 75,
      "price": 19.2,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/14.png",
    "profile": {
     "body": 4,
     "tannin": 0,
@@ -3319,6 +4536,10 @@
    "source": "Blanville WT",
    "variants": [
     {
+     "id": 1104,
+     "sku": "HORGW",
+     "barcode": null,
+     "odooName": "Horus - Grenache, Roussanne - White",
      "year": null,
      "size": 75,
      "price": 19.5,
@@ -3361,6 +4582,10 @@
    "source": "Blanville WT",
    "variants": [
     {
+     "id": 1105,
+     "sku": "HORSR",
+     "barcode": null,
+     "odooName": "Horus - Syrah, Grenache - Red",
      "year": null,
      "size": 75,
      "price": 19.5,
@@ -3403,6 +4628,10 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 1133,
+     "sku": "ISAMW",
+     "barcode": null,
+     "odooName": "Isatis - White",
      "year": null,
      "size": 75,
      "price": 12,
@@ -3446,6 +4675,10 @@
    "source": "Gayrel Wine",
    "variants": [
     {
+     "id": 1134,
+     "sku": "ISASR",
+     "barcode": null,
+     "odooName": "Isatis RED",
      "year": null,
      "size": 75,
      "price": 12,
@@ -3475,6 +4708,54 @@
    "inStock": true
   },
   {
+   "id": "isatis-premium-red",
+   "name": "Isatis Premium",
+   "colour": "red",
+   "producer": null,
+   "appellation": null,
+   "grapes": [
+    "Duras",
+    "Braucol",
+    "Syrah",
+    "Merlot"
+   ],
+   "sweet": null,
+   "source": "Gayrel Wine",
+   "variants": [
+    {
+     "id": 1135,
+     "sku": "ISPDR",
+     "barcode": null,
+     "odooName": "Isatis Premium",
+     "year": null,
+     "size": 75,
+     "price": 16,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "red-fruit",
+    "pepper",
+    "herbal",
+    "black-fruit"
+   ],
+   "pairings": [
+    "red-meat",
+    "charcuterie",
+    "grilled",
+    "poultry"
+   ],
+   "priceFrom": 16,
+   "inStock": true
+  },
+  {
    "id": "jardin-d-albisson-white",
    "name": "Jardin d'Albisson",
    "colour": "white",
@@ -3490,19 +4771,27 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 1284,
+     "sku": "JAAV21W",
+     "barcode": null,
+     "odooName": "Jardin d'Albisson - 2021 - White",
      "year": 2021,
      "size": 75,
      "price": 31.2,
      "inStock": true
     },
     {
+     "id": 18,
+     "sku": "JAAV16W",
+     "barcode": "3590410000518",
+     "odooName": "Jardin d'Albisson - 2016 - White",
      "year": 2016,
      "size": 75,
      "price": 30.5,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/18.png",
    "profile": {
     "body": 4,
     "tannin": 0,
@@ -3521,6 +4810,14 @@
     "seafood",
     "spicy-asian"
    ],
+   "awards": [
+    {
+     "year": 2018,
+     "kind": "top100",
+     "by": "Top 100 Sud de France, UK",
+     "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+    }
+   ],
    "priceFrom": 30.5,
    "inStock": true
   },
@@ -3537,19 +4834,27 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 1285,
+     "sku": "JDLV22W",
+     "barcode": null,
+     "odooName": "Jardin des Legendes - 2022 - White",
      "year": 2022,
      "size": 75,
      "price": 31.2,
      "inStock": true
     },
     {
+     "id": 22,
+     "sku": "JDLV15W",
+     "barcode": "3590410000785",
+     "odooName": "Jardin des Legendes - 2015 - White",
      "year": 2015,
      "size": 75,
      "price": 30.5,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/22.png",
    "profile": {
     "body": 4,
     "tannin": 0,
@@ -3580,6 +4885,10 @@
    "source": "Gayrel Wine",
    "variants": [
     {
+     "id": 1210,
+     "sku": "KYPCSW",
+     "barcode": null,
+     "odooName": "Kyprocco Sparkling - Dry white",
      "year": null,
      "size": 75,
      "price": 18,
@@ -3588,6 +4897,31 @@
    ],
    "image": null,
    "priceFrom": 18,
+   "inStock": true
+  },
+  {
+   "id": "l-echos-du-clos-de-legendes-other",
+   "name": "L'ECHOS du Clos de Légendes",
+   "colour": "other",
+   "producer": null,
+   "appellation": "IGP Pays d'Oc",
+   "grapes": [],
+   "sweet": null,
+   "source": "Blanville CAV",
+   "variants": [
+    {
+     "id": 24,
+     "sku": "ECLV15W",
+     "barcode": "3590410000786",
+     "odooName": "L'ECHOS du Clos de Légendes 2015",
+     "year": 2015,
+     "size": 75,
+     "price": 29.5,
+     "inStock": true
+    }
+   ],
+   "image": "images/wines/24.png",
+   "priceFrom": 29.5,
    "inStock": true
   },
   {
@@ -3604,12 +4938,20 @@
    "source": "Corbière",
    "variants": [
     {
+     "id": 1213,
+     "sku": "ENFM21R",
+     "barcode": null,
+     "odooName": "L'Enclos de Ferrand - 2021 - Red",
      "year": 2021,
      "size": 75,
      "price": 18,
      "inStock": true
     },
     {
+     "id": 1075,
+     "sku": "ENFM16R",
+     "barcode": "3760094410211",
+     "odooName": "L'Enclos de Ferrand - 2019 - Red",
      "year": 2019,
      "size": 75,
      "price": 18,
@@ -3654,12 +4996,20 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1304,
+     "sku": "LPPSG21R",
+     "barcode": null,
+     "odooName": "Les Petits Pins - 2021 - Red",
      "year": 2021,
      "size": 75,
      "price": 37.45,
      "inStock": true
     },
     {
+     "id": 1085,
+     "sku": "LPPSG20R",
+     "barcode": "3294910512815",
+     "odooName": "Les Petits Pins - 2020 - Red",
      "year": 2020,
      "size": 75,
      "price": 37.45,
@@ -3699,6 +5049,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1269,
+     "sku": "LEARB20R",
+     "barcode": "3760052854804",
+     "odooName": "Les Rocher Blanches - 2020 - Red",
      "year": 2020,
      "size": 75,
      "price": 17.5,
@@ -3722,73 +5076,117 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 1455,
+     "sku": "LEGS21R",
+     "barcode": null,
+     "odooName": "Légendes - 2021 - Red",
      "year": 2021,
      "size": 75,
      "price": 80.2,
      "inStock": true
     },
     {
+     "id": 1343,
+     "sku": "LEGS17R",
+     "barcode": null,
+     "odooName": "Légendes - 2017 - Red",
      "year": 2017,
      "size": 75,
      "price": 80.2,
      "inStock": true
     },
     {
+     "id": 1239,
+     "sku": "LEGS16R",
+     "barcode": null,
+     "odooName": "Légendes - 2016 - Red",
      "year": 2016,
      "size": 75,
      "price": 79,
      "inStock": true
     },
     {
+     "id": 1223,
+     "sku": "LEGS15R",
+     "barcode": null,
+     "odooName": "Légendes - 2015 - Red",
      "year": 2015,
      "size": 75,
      "price": 79,
      "inStock": false
     },
     {
+     "id": 27,
+     "sku": "LEGS14R",
+     "barcode": "3590410140764",
+     "odooName": "Légendes - 2014 - Red",
      "year": 2014,
      "size": 75,
      "price": 79,
      "inStock": true
     },
     {
+     "id": 1398,
+     "sku": "LEGM20R",
+     "barcode": null,
+     "odooName": "Légendes - 2020 MAGNUM 1.50L- Red",
      "year": 2020,
      "size": 150,
      "price": 158.4,
      "inStock": true
     },
     {
+     "id": 1397,
+     "sku": "LEGM18R",
+     "barcode": null,
+     "odooName": "Légendes - 2018 MAGNUM 1.50L- Red",
      "year": 2018,
      "size": 150,
      "price": 158.4,
      "inStock": true
     },
     {
+     "id": 1396,
+     "sku": "LEGM16R",
+     "barcode": null,
+     "odooName": "Légendes - 2016 MAGNUM 1.50L- Red",
      "year": 2016,
      "size": 150,
      "price": 158.4,
      "inStock": true
     },
     {
+     "id": 1395,
+     "sku": "LEGM15R",
+     "barcode": null,
+     "odooName": "Légendes - 2015 MAGNUM 1.50L- Red",
      "year": 2015,
      "size": 150,
      "price": 158.4,
      "inStock": true
     },
     {
+     "id": 1399,
+     "sku": "LEGM14R",
+     "barcode": null,
+     "odooName": "Légendes - 2014 MAGNUM 1.50L- Red",
      "year": 2014,
      "size": 150,
      "price": 158.4,
      "inStock": true
     },
     {
+     "id": 1394,
+     "sku": "LEGM12R",
+     "barcode": null,
+     "odooName": "Légendes - 2012 MAGNUM 1.50L- Red",
      "year": 2012,
      "size": 150,
      "price": 79,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/27.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -3822,13 +5220,17 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 32,
+     "sku": "MAVCR",
+     "barcode": "8055965650113",
+     "odooName": "MAVUM - Red",
      "year": null,
      "size": 75,
      "price": 14.55,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/32.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -3863,36 +5265,60 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 1454,
+     "sku": "MURM20R",
+     "barcode": null,
+     "odooName": "Murmure - 2020 - Red",
      "year": 2020,
      "size": 75,
      "price": 80.2,
      "inStock": true
     },
     {
+     "id": 1224,
+     "sku": "MURMR",
+     "barcode": null,
+     "odooName": "Murmure - 2018 - Red",
      "year": 2018,
      "size": 75,
      "price": 80.2,
      "inStock": true
     },
     {
+     "id": 1393,
+     "sku": "MURM19R",
+     "barcode": null,
+     "odooName": "Murmure - 2019 MAGNUM 1.50L- Red",
      "year": 2019,
      "size": 150,
      "price": 158.4,
      "inStock": false
     },
     {
+     "id": 1392,
+     "sku": "MURM18R",
+     "barcode": null,
+     "odooName": "Murmure - 2018 MAGNUM 1.50L- Red",
      "year": 2018,
      "size": 150,
      "price": 158.4,
      "inStock": true
     },
     {
+     "id": 1391,
+     "sku": "MURM17R",
+     "barcode": null,
+     "odooName": "Murmure - 2017 MAGNUM 1.50L- Red",
      "year": 2017,
      "size": 150,
      "price": 185.4,
      "inStock": true
     },
     {
+     "id": 1390,
+     "sku": "MURM16R",
+     "barcode": null,
+     "odooName": "Murmure - 2016 MAGNUM 1.50L- Red",
      "year": 2016,
      "size": 150,
      "price": 185.4,
@@ -3916,7 +5342,62 @@
     "grilled",
     "charcuterie"
    ],
+   "awards": [
+    {
+     "vintage": 2012,
+     "kind": "gold",
+     "by": "Concours National des Vignerons Indépendants",
+     "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+    },
+    {
+     "year": 2018,
+     "kind": "top100",
+     "by": "Top 100 Sud de France, UK",
+     "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+    }
+   ],
    "priceFrom": 80.2,
+   "inStock": true
+  },
+  {
+   "id": "negroamaro-salento-casato-di-melzi-red",
+   "name": "Negroamaro Salento Casato Di Melzi",
+   "colour": "red",
+   "producer": "Biscardo",
+   "appellation": "IGT Salento",
+   "grapes": [
+    "Negroamaro"
+   ],
+   "sweet": null,
+   "source": "Biscardo CAV",
+   "variants": [
+    {
+     "id": 200,
+     "sku": "CASMNR",
+     "barcode": null,
+     "odooName": "Negroamaro Salento Casato Di Melzi",
+     "year": null,
+     "size": 75,
+     "price": 16.5,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "earthy"
+   ],
+   "pairings": [
+    "red-meat",
+    "pasta"
+   ],
+   "priceFrom": 16.5,
    "inStock": true
   },
   {
@@ -3933,6 +5414,10 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 1077,
+     "sku": "NEIC14R",
+     "barcode": null,
+     "odooName": "Neipperg Collection - 2014 - Red",
      "year": 2014,
      "size": 75,
      "price": 18.75,
@@ -3976,13 +5461,27 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 35,
+     "sku": "NERCR",
+     "barcode": "8055965651363",
+     "odooName": "NEROPASSO - Red",
      "year": null,
      "size": 75,
      "price": 20.6,
      "inStock": true
+    },
+    {
+     "id": 34,
+     "sku": "NERMCR",
+     "barcode": "8055965651608",
+     "odooName": "NEROPASSO (Magnum 1,5L)",
+     "year": null,
+     "size": 150,
+     "price": 43.75,
+     "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/35.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -4000,6 +5499,15 @@
     "cheese",
     "pasta",
     "grilled"
+   ],
+   "awards": [
+    {
+     "year": 2024,
+     "score": "80/100",
+     "medal": "silver",
+     "by": "USA Wine Ratings 2024",
+     "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+    }
    ],
    "priceFrom": 20.6,
    "inStock": true
@@ -4019,13 +5527,17 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 33,
+     "sku": "NERJCR",
+     "barcode": "8055965651806",
+     "odooName": "NEROPASSO - Red - Jeroboam 3L",
      "year": null,
      "size": 75,
      "price": 112.75,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/33.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -4044,6 +5556,15 @@
     "pasta",
     "grilled"
    ],
+   "awards": [
+    {
+     "year": 2024,
+     "score": "80/100",
+     "medal": "silver",
+     "by": "USA Wine Ratings 2024",
+     "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+    }
+   ],
    "priceFrom": 112.75,
    "inStock": true
   },
@@ -4061,13 +5582,17 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 43,
+     "sku": "NOTZ17W",
+     "barcode": "8053626471084",
+     "odooName": "Notturno - White",
      "year": null,
      "size": 75,
      "price": 14,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/43.png",
    "profile": {
     "body": 2,
     "tannin": 0,
@@ -4103,13 +5628,17 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 56,
+     "sku": "OROGW",
+     "barcode": "8055965651619",
+     "odooName": "OROPASSO - White",
      "year": null,
      "size": 75,
      "price": 19.35,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/56.png",
    "profile": {
     "body": 2,
     "tannin": 0,
@@ -4127,6 +5656,15 @@
     "salad",
     "aperitif",
     "fish"
+   ],
+   "awards": [
+    {
+     "year": 2024,
+     "score": "85/100",
+     "medal": "silver",
+     "by": "USA Wine Ratings 2024",
+     "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+    }
    ],
    "priceFrom": 19.35,
    "inStock": true
@@ -4147,19 +5685,27 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 1292,
+     "sku": "PARS21R",
+     "barcode": null,
+     "odooName": "Paradoxe - 2021 - Red",
      "year": 2021,
      "size": 75,
      "price": 36.25,
      "inStock": true
     },
     {
+     "id": 66,
+     "sku": "PARS17R",
+     "barcode": "3455900003052",
+     "odooName": "Paradoxe 2017 - Red",
      "year": 2017,
      "size": 75,
      "price": 36.25,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/66.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -4178,6 +5724,15 @@
     "charcuterie",
     "cheese"
    ],
+   "notes": {
+    "en": "A blend of Syrah, Merlot, Cabernet and Grenache – Mediterranean and Bordeaux grapes rarely combined – aged 12 months in new oak barrels. The producer suggests it with beef fillet, filet mignon, duck breast, or blue and aged cheeses.",
+    "fr": "Assemblage peu commun de syrah, merlot, cabernet et grenache (cépages méditerranéens et bordelais), élevé 12 mois en barriques neuves. Le producteur le suggère avec un filet de bœuf, un filet mignon, un magret de canard ou des fromages à pate persillée ou affinés.",
+    "zh": "西拉、梅洛、赤霞珠和歌海娜的混酿——地中海与波尔多品种罕见的组合——在新橡木桶中陈年12个月。酒庄建议搭配牛里脊、菲力牛排、鸭胸，以及蓝纹或熟成奶酪。"
+   },
+   "notesSource": {
+    "label": "Domaine de l’Arjolle web shop (vintage 2024 described)",
+    "url": "https://caveau.arjolle.com/paradoxe/1-paradoxe-rouge.html"
+   },
    "priceFrom": 36.25,
    "inStock": true
   },
@@ -4195,19 +5750,27 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 1293,
+     "sku": "PARV21W",
+     "barcode": null,
+     "odooName": "Paradoxe - White - 2021",
      "year": 2021,
      "size": 75,
      "price": 36.25,
      "inStock": true
     },
     {
+     "id": 67,
+     "sku": "PARV18W",
+     "barcode": "3455900001058",
+     "odooName": "Paradoxe - White - 2018",
      "year": 2018,
      "size": 75,
      "price": 36.29,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/67.png",
    "profile": {
     "body": 3,
     "tannin": 0,
@@ -4226,6 +5789,15 @@
     "seafood",
     "salad"
    ],
+   "notes": {
+    "en": "A blend of Viognier, Sauvignon Blanc and Chardonnay, fermentation starting in tank and finishing in barrel. The producer describes an intense nose of white-fleshed fruit, lily and fresh almond with a subtle woody touch, and a rich, elegant, persistent palate. Suggested with Mediterranean fish, scallops, garlic razor clams or aged cheeses.",
+    "fr": "Assemblage de viognier, sauvignon blanc et chardonnay, fermentation commencée en cuve et terminée en barriques. Selon le producteur : nez intense de fruits à chair blanche, de lys et d’amande fraîche avec une légère touche boisée ; bouche riche, élégante et persistante. À associer à des poissons méditerranéens, des noix de Saint-Jacques, des couteaux à l’ail ou des fromages affinés.",
+    "zh": "维欧尼、长相思和霞多丽的混酿，发酵在酒罐中开始、在橡木桶中完成。香气浓郁，带白肉水果、百合和新鲜杏仁，并有淡淡木质感；口感丰富优雅，余味悠长。建议搭配地中海鱼类、扇贝、蒜香竹蛏或熟成奶酪。"
+   },
+   "notesSource": {
+    "label": "Domaine de l’Arjolle web shop (vintage 2025 described)",
+    "url": "https://caveau.arjolle.com/paradoxe/21-paradoxe-blanc.html"
+   },
    "priceFrom": 36.25,
    "inStock": true
   },
@@ -4242,25 +5814,37 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 1157,
+     "sku": "PENC16R",
+     "barcode": null,
+     "odooName": "Perle Noire - Red - 2016",
      "year": 2016,
      "size": 75,
      "price": 41.4,
      "inStock": true
     },
     {
+     "id": 164,
+     "sku": "PENC15R",
+     "barcode": "3590410150749",
+     "odooName": "Perle Noire - Red - 2015",
      "year": 2015,
      "size": 75,
      "price": 40.5,
      "inStock": true
     },
     {
+     "id": 19,
+     "sku": "PENC13R",
+     "barcode": "3590410000747",
+     "odooName": "Perle Noire - Red - 2013",
      "year": 2013,
      "size": 75,
      "price": 40.5,
      "inStock": true
     }
    ],
-   "image": "images/perle-noire.png",
+   "image": "images/wines/c-perle-noire.png",
    "profile": {
     "body": 5,
     "tannin": 5,
@@ -4294,13 +5878,17 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 57,
+     "sku": "AJMR",
+     "barcode": "3700578410018",
+     "odooName": "Petit Recolte - Red",
      "year": null,
      "size": 75,
      "price": 15.2,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/57.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -4336,13 +5924,17 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 58,
+     "sku": "AJSW",
+     "barcode": "3700578410020",
+     "odooName": "Petit Recolte - White",
      "year": null,
      "size": 75,
      "price": 15.2,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/58.png",
    "profile": {
     "body": 3,
     "tannin": 0,
@@ -4377,19 +5969,27 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 25,
+     "sku": "PLEG13R",
+     "barcode": "3590410000587",
+     "odooName": "Plenitude - 2013 - Red",
      "year": 2013,
      "size": 75,
      "price": 42.5,
      "inStock": true
     },
     {
+     "id": 54,
+     "sku": "PLEG09R",
+     "barcode": "3590410000488",
+     "odooName": "Plenitude - 2009 - Red",
      "year": 2009,
      "size": 75,
      "price": 34.5,
      "inStock": false
     }
    ],
-   "image": null,
+   "image": "images/wines/25.png",
    "profile": {
     "body": 4,
     "tannin": 2,
@@ -4410,6 +6010,49 @@
    "inStock": true
   },
   {
+   "id": "primitivo-salento-casato-di-melzi-red",
+   "name": "Primitivo Salento Casato Di Melzi",
+   "colour": "red",
+   "producer": "Casato Di Melzi",
+   "appellation": "IGT Salento",
+   "grapes": [
+    "Primitivo"
+   ],
+   "sweet": null,
+   "source": "Biscardo CAV",
+   "variants": [
+    {
+     "id": 201,
+     "sku": "CASMPR",
+     "barcode": "8055965650298",
+     "odooName": "Primitivo Salento Casato Di Melzi",
+     "year": null,
+     "size": 75,
+     "price": 16.5,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "profile": {
+    "body": 5,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "plum",
+    "spice"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "pasta"
+   ],
+   "priceFrom": 16.5,
+   "inStock": true
+  },
+  {
    "id": "prosecco-biscardo-sparkling",
    "name": "Prosecco Biscardo",
    "colour": "sparkling",
@@ -4422,25 +6065,37 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 38,
+     "sku": "PRMPW",
+     "barcode": "8055965650151",
+     "odooName": "Prosecco Biscardo White",
      "year": null,
      "size": 75,
      "price": 19.35,
      "inStock": true
     },
     {
+     "id": 171,
+     "sku": "PRMRO",
+     "barcode": "8055965652926",
+     "odooName": "Prosecco Biscardo - Rose",
      "year": null,
      "size": 75,
      "price": 20.35,
      "inStock": true
     },
     {
+     "id": 37,
+     "sku": "PRMMP17W",
+     "barcode": "8055965652322",
+     "odooName": "Prosecco Biscardo White (Magnum)",
      "year": null,
      "size": 150,
      "price": 38.25,
      "inStock": true
     }
    ],
-   "image": "images/prosecco-millesimato.png",
+   "image": "images/wines/c-prosecco-millesimato.png",
    "profile": {
     "body": 1,
     "tannin": 0,
@@ -4456,6 +6111,15 @@
     "aperitif",
     "seafood",
     "salad"
+   ],
+   "awards": [
+    {
+     "year": 2024,
+     "score": "87/100",
+     "medal": "silver",
+     "by": "USA Wine Ratings 2024",
+     "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+    }
    ],
    "priceFrom": 19.35,
    "inStock": true
@@ -4473,13 +6137,17 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 167,
+     "sku": "PRBPW",
+     "barcode": "5060110822638",
+     "odooName": "Prosecco Spumante Bella Modella",
      "year": null,
      "size": 75,
      "price": 16.75,
      "inStock": true
     }
    ],
-   "image": "images/prosecco-millesimato.png",
+   "image": "images/wines/c-prosecco-millesimato.png",
    "profile": {
     "body": 1,
     "tannin": 0,
@@ -4514,6 +6182,10 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 1208,
+     "sku": "REXL18R",
+     "barcode": null,
+     "odooName": "Reserve Excelium - 2018 - Red",
      "year": 2018,
      "size": 75,
      "price": 30,
@@ -4557,13 +6229,17 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 168,
+     "sku": "RICCR",
+     "barcode": "8055965650823",
+     "odooName": "Ripasso Casato - Red",
      "year": null,
      "size": 75,
      "price": 18.75,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/168.png",
    "profile": {
     "body": 3,
     "tannin": 3,
@@ -4598,6 +6274,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1266,
+     "sku": "ROQF18R",
+     "barcode": null,
+     "odooName": "Roquefortissime - 2018 - Red",
      "year": 2018,
      "size": 75,
      "price": 27.5,
@@ -4637,19 +6317,27 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 41,
+     "sku": "ROSPRO",
+     "barcode": "8055965652179",
+     "odooName": "Rosapasso - Rose",
      "year": null,
      "size": 75,
      "price": 19.35,
      "inStock": true
     },
     {
+     "id": 40,
+     "sku": "ROSMPRO",
+     "barcode": "8055965652339",
+     "odooName": "Rosapasso - Rose - Magnum 1,5L",
      "year": null,
      "size": 150,
      "price": 33.25,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/41.png",
    "profile": {
     "body": 2,
     "tannin": 1,
@@ -4665,6 +6353,15 @@
     "poultry",
     "fish",
     "cheese"
+   ],
+   "awards": [
+    {
+     "year": 2024,
+     "score": "89/100",
+     "medal": "silver",
+     "by": "USA Wine Ratings 2024",
+     "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+    }
    ],
    "priceFrom": 19.35,
    "inStock": true
@@ -4683,6 +6380,10 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 202,
+     "sku": "CASMSR",
+     "barcode": "8055965650014",
+     "odooName": "Salice Salentino Riserva - Red",
      "year": null,
      "size": 75,
      "price": 16.5,
@@ -4721,13 +6422,17 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 4,
+     "sku": "SOLCR",
+     "barcode": "3590410000280",
+     "odooName": "Solal - Cabernet Sauvignon - Red",
      "year": null,
      "size": 75,
      "price": 14.1,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/4.png",
    "profile": {
     "body": 5,
     "tannin": 5,
@@ -4760,13 +6465,17 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 10,
+     "sku": "SOLGRO",
+     "barcode": "3590410000556",
+     "odooName": "Solal - Rose - Grenache, Cinsault",
      "year": null,
      "size": 75,
      "price": 14.1,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/10.png",
    "profile": {
     "body": 4,
     "tannin": 1,
@@ -4799,13 +6508,17 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 7,
+     "sku": "SOLMR",
+     "barcode": "3590410000105",
+     "odooName": "Solal - Merlot - Red",
      "year": null,
      "size": 75,
      "price": 14.1,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/7.png",
    "profile": {
     "body": 3,
     "tannin": 3,
@@ -4838,13 +6551,17 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 8,
+     "sku": "SOLSW",
+     "barcode": "3590410000235",
+     "odooName": "Solal - Sauvignon Blanc - White",
      "year": null,
      "size": 75,
      "price": 14.1,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/8.png",
    "profile": {
     "body": 2,
     "tannin": 0,
@@ -4877,13 +6594,17 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 9,
+     "sku": "SOLVW",
+     "barcode": "3590410000549",
+     "odooName": "Solal - Vermentino (Rolle) - White",
      "year": null,
      "size": 75,
      "price": 14.1,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/9.png",
    "profile": {
     "body": 3,
     "tannin": 0,
@@ -4916,13 +6637,17 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 11,
+     "sku": "SOLNMR",
+     "barcode": "3590410000532",
+     "odooName": "Solanum - Red",
      "year": null,
      "size": 75,
      "price": 17.42,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/11.png",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -4958,6 +6683,10 @@
    "source": "Gayrel Wine",
    "variants": [
     {
+     "id": 1138,
+     "sku": "SYMMW",
+     "barcode": null,
+     "odooName": "Symphonie - White",
      "year": null,
      "size": 75,
      "price": 12,
@@ -4987,6 +6716,41 @@
    "inStock": true
   },
   {
+   "id": "terres-rares-other",
+   "name": "Terres Rares",
+   "colour": "other",
+   "producer": null,
+   "appellation": null,
+   "grapes": [],
+   "sweet": null,
+   "source": "Gayrel Wine",
+   "variants": [
+    {
+     "id": 1302,
+     "sku": "TRRS22",
+     "barcode": null,
+     "odooName": "Terres Rares 2022",
+     "year": 2022,
+     "size": 75,
+     "price": 11,
+     "inStock": true
+    },
+    {
+     "id": 1303,
+     "sku": "TER21R",
+     "barcode": null,
+     "odooName": "Terres Rares 2021",
+     "year": 2021,
+     "size": 75,
+     "price": 11,
+     "inStock": false
+    }
+   ],
+   "image": null,
+   "priceFrom": 11,
+   "inStock": true
+  },
+  {
    "id": "uvam-white",
    "name": "Uvam",
    "colour": "white",
@@ -4999,13 +6763,17 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 42,
+     "sku": "UVAPW",
+     "barcode": "8055965651936",
+     "odooName": "Uvam - White",
      "year": null,
      "size": 75,
      "price": 14.55,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/42.png",
    "profile": {
     "body": 2,
     "tannin": 0,
@@ -5020,6 +6788,15 @@
     "seafood",
     "salad",
     "aperitif"
+   ],
+   "awards": [
+    {
+     "year": 2024,
+     "score": "81/100",
+     "medal": "silver",
+     "by": "USA Wine Ratings 2024",
+     "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+    }
    ],
    "priceFrom": 14.55,
    "inStock": true
@@ -5038,19 +6815,27 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 44,
+     "sku": "UPAN17R",
+     "barcode": "8053626470278",
+     "odooName": "U…Passimiento - 2017 - Red",
      "year": 2017,
      "size": 75,
      "price": 26,
      "inStock": true
     },
     {
+     "id": 232,
+     "sku": "UPA17RMUG",
+     "barcode": "80536264702781",
+     "odooName": "U…Passimiento - 2017 - Red - Magnum",
      "year": 2017,
      "size": 150,
      "price": 40.5,
      "inStock": false
     }
    ],
-   "image": null,
+   "image": "images/wines/44.png",
    "profile": {
     "body": 3,
     "tannin": 3,
@@ -5069,6 +6854,15 @@
     "pasta",
     "aperitif"
    ],
+   "awards": [
+    {
+     "year": 2024,
+     "score": "87/100",
+     "medal": "silver",
+     "by": "USA Wine Ratings 2024",
+     "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+    }
+   ],
    "priceFrom": 26,
    "inStock": true
   },
@@ -5085,13 +6879,17 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 45,
+     "sku": "UPZW",
+     "barcode": "8053626471060",
+     "odooName": "U…Passimiento Zibibbo - White",
      "year": null,
      "size": 75,
      "price": 26,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/45.png",
    "profile": {
     "body": 2,
     "tannin": 0,
@@ -5127,6 +6925,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1165,
+     "sku": "VGDS17R",
+     "barcode": "3397380001046",
+     "odooName": "V'Finctum in Guerceis Doliis - Red",
      "year": null,
      "size": 75,
      "price": 24.25,
@@ -5170,19 +6972,27 @@
    "source": "Biscardo CAV",
    "variants": [
     {
+     "id": 1089,
+     "sku": "RIPC18R",
+     "barcode": null,
+     "odooName": "Valpolicella Ripasso Superiore - 2018 - Red",
      "year": 2018,
      "size": 75,
      "price": 24.68,
      "inStock": false
     },
     {
+     "id": 39,
+     "sku": "RIPC15R",
+     "barcode": "8055965650090",
+     "odooName": "Valpolicella Ripasso Superiore - 2015 - Red",
      "year": 2015,
      "size": 75,
      "price": 24.68,
      "inStock": true
     }
    ],
-   "image": null,
+   "image": "images/wines/39.png",
    "profile": {
     "body": 3,
     "tannin": 3,
@@ -5201,6 +7011,24 @@
     "pasta",
     "aperitif"
    ],
+   "notes": {
+    "en": "A Valpolicella Ripasso Classico Superiore (14%) from Corvina, Corvinone and Rondinella, refermented on Amarone skins for a complex, tannin-rich structure. The producer describes an intense ruby colour tending to garnet with age, a winy bouquet of bitter almond and plum, and a signature note of slightly bitter roasted almond. Serve at 16–18 °C with red meats, game or aged cheeses.",
+    "fr": "Un Valpolicella Ripasso Classico Superiore (14 %) issu de corvina, corvinone et rondinella, refermenté sur les marcs d’amarone pour une structure complexe et riche en tanins. Selon le producteur : robe rubis intense tirant vers le grenat avec l’âge, bouquet vineux d’amande amère et de prune, avec une note caractéristique d’amande grillée légèrement amère. À servir entre 16 et 18 °C avec des viandes rouges, du gibier ou des fromages affinés.",
+    "zh": "瓦尔波利切拉 Ripasso Classico Superiore（14%），由科维纳、科维诺内和罗迪内拉酿成，在阿玛罗尼的酒皮上二次发酵，结构复杂、单宁丰富。酒色为浓郁宝石红，随陈年趋向石榴红；酒香带苦杏仁和李子，并有略带苦味的烘烤杏仁特色。建议16–18°C饮用，搭配红肉、野味或熟成奶酪。"
+   },
+   "notesSource": {
+    "label": "Biscardo Vini official wine page",
+    "url": "https://www.biscardovini.com/en/wine/biscardo/ripasso/"
+   },
+   "awards": [
+    {
+     "year": 2024,
+     "score": "84/100",
+     "medal": "silver",
+     "by": "USA Wine Ratings 2024",
+     "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+    }
+   ],
    "priceFrom": 24.68,
    "inStock": true
   },
@@ -5218,6 +7046,10 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 1141,
+     "sku": "VILDR",
+     "barcode": null,
+     "odooName": "Vigne Lourac - Duras cabernet - Red",
      "year": null,
      "size": 75,
      "price": 11,
@@ -5259,6 +7091,10 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 1142,
+     "sku": "VILMR",
+     "barcode": null,
+     "odooName": "Vigne Lourac - Merlot - Red",
      "year": null,
      "size": 75,
      "price": 11,
@@ -5286,6 +7122,49 @@
    "inStock": true
   },
   {
+   "id": "vigne-lourac-chardonnay-prestige-white",
+   "name": "Vigne Lourac Chardonnay Prestige",
+   "colour": "white",
+   "producer": null,
+   "appellation": null,
+   "grapes": [
+    "Chardonnay"
+   ],
+   "sweet": null,
+   "source": "Bordeaux Wine",
+   "variants": [
+    {
+     "id": 1143,
+     "sku": "VILBPR",
+     "barcode": null,
+     "odooName": "Vigne Lourac Chardonnay Prestige",
+     "year": null,
+     "size": 75,
+     "price": 11,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "profile": {
+    "body": 3,
+    "tannin": 0,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "citrus",
+    "stone-fruit",
+    "butter"
+   ],
+   "pairings": [
+    "fish",
+    "poultry",
+    "seafood"
+   ],
+   "priceFrom": 11,
+   "inStock": true
+  },
+  {
    "id": "vigne-lourac-terrae-veritas-red",
    "name": "Vigne Lourac Terrae Veritas",
    "colour": "red",
@@ -5301,18 +7180,30 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1376,
+     "sku": "VLTVS21R",
+     "barcode": null,
+     "odooName": "Vigne Lourac Terrae Veritas - Red 2021",
      "year": 2021,
      "size": 75,
      "price": 17.75,
      "inStock": true
     },
     {
+     "id": 1166,
+     "sku": "VLTVS17R",
+     "barcode": "3397380000315",
+     "odooName": "Vigne Lourac Terrae Veritas - Red",
      "year": null,
      "size": 75,
      "price": 18.3,
      "inStock": true
     },
     {
+     "id": 1298,
+     "sku": "VLTVS20R",
+     "barcode": null,
+     "odooName": "Vigne Lourac Terrae Veritas - Red",
      "year": null,
      "size": 75,
      "price": 17.75,
@@ -5342,6 +7233,106 @@
    "inStock": true
   },
   {
+   "id": "asahara-passionfruit-chu-101-spirit",
+   "name": "Asahara Passionfruit Chu (#101)",
+   "colour": "spirit",
+   "producer": null,
+   "appellation": null,
+   "grapes": [],
+   "sweet": null,
+   "source": "Partners Product Wine",
+   "variants": [
+    {
+     "id": 1199,
+     "sku": "ASAPC",
+     "barcode": "4995762101521",
+     "odooName": "Asahara Passionfruit Chu (#101)",
+     "year": null,
+     "size": 75,
+     "price": 28,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "priceFrom": 28,
+   "inStock": true
+  },
+  {
+   "id": "asahara-sasanami-ume-shiso-sour-104-spirit",
+   "name": "Asahara Sasanami Ume Shiso Sour (#104)",
+   "colour": "spirit",
+   "producer": null,
+   "appellation": null,
+   "grapes": [],
+   "sweet": null,
+   "source": "Partners Product Wine",
+   "variants": [
+    {
+     "id": 1200,
+     "sku": "ASASU",
+     "barcode": "4995762800387",
+     "odooName": "Asahara Sasanami Ume Shiso Sour (#104)",
+     "year": null,
+     "size": 75,
+     "price": 35,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "priceFrom": 35,
+   "inStock": true
+  },
+  {
+   "id": "asahara-suteki-budo-wine-97-spirit",
+   "name": "Asahara Suteki Budo Wine (#97)",
+   "colour": "spirit",
+   "producer": null,
+   "appellation": null,
+   "grapes": [],
+   "sweet": null,
+   "source": "Partners Product Wine",
+   "variants": [
+    {
+     "id": 1198,
+     "sku": "ASASB",
+     "barcode": "4995762800738",
+     "odooName": "Asahara Suteki Budo Wine (#97)",
+     "year": null,
+     "size": 75,
+     "price": 28,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "priceFrom": 28,
+   "inStock": true
+  },
+  {
+   "id": "asahara-suteki-momo-wine-100-spirit",
+   "name": "Asahara Suteki Momo Wine (#100)",
+   "colour": "spirit",
+   "producer": null,
+   "appellation": null,
+   "grapes": [],
+   "sweet": null,
+   "source": "Partners Product Wine",
+   "variants": [
+    {
+     "id": 1197,
+     "sku": "ASASM",
+     "barcode": "4995762800653",
+     "odooName": "Asahara Suteki Momo Wine (#100)",
+     "year": null,
+     "size": 75,
+     "price": 28,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "priceFrom": 28,
+   "inStock": true
+  },
+  {
    "id": "kujira-ryukyu-whisky-10-spirit",
    "name": "Kujira Ryukyu Whisky (#10)",
    "colour": "spirit",
@@ -5352,6 +7343,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1183,
+     "sku": "KUJRW",
+     "barcode": "4955066435074",
+     "odooName": "Kujira Ryukyu Whisky (#10)",
      "year": null,
      "size": 75,
      "price": 82,
@@ -5373,6 +7368,10 @@
    "source": "SPIRITS",
    "variants": [
     {
+     "id": 90,
+     "sku": "LAGVS",
+     "barcode": "3459280004227",
+     "odooName": "Layrat - VS",
      "year": null,
      "size": 70,
      "price": 55.5,
@@ -5394,6 +7393,10 @@
    "source": "SPIRITS",
    "variants": [
     {
+     "id": 87,
+     "sku": "LAYVSOP",
+     "barcode": "3459280005231",
+     "odooName": "LEYRAT - VSOP",
      "year": null,
      "size": 70,
      "price": 65.5,
@@ -5415,6 +7418,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1193,
+     "sku": "SHIBU",
+     "barcode": "4969265767973",
+     "odooName": "Shin Brandy Umeshu (#8)",
      "year": null,
      "size": 75,
      "price": 24,
@@ -5436,6 +7443,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1191,
+     "sku": "SHICB",
+     "barcode": "4969265766877",
+     "odooName": "Shin Classic Blended Whisky(#26)",
      "year": null,
      "size": 75,
      "price": 30,
@@ -5457,6 +7468,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1194,
+     "sku": "SHIWOA",
+     "barcode": "4969265756632",
+     "odooName": "Shin White Oak Aged Whisky Umeshu (#33)",
      "year": null,
      "size": 75,
      "price": 46,
@@ -5478,6 +7493,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1189,
+     "sku": "SHISBW",
+     "barcode": "4969265734593",
+     "odooName": "Shin Serene Blended Whisky (#28)",
      "year": null,
      "size": 75,
      "price": 38,
@@ -5499,6 +7518,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1192,
+     "sku": "SHINWU",
+     "barcode": "4969265779693",
+     "odooName": "Shin whisky Umeshu (#7)",
      "year": null,
      "size": 75,
      "price": 24,
@@ -5507,6 +7530,31 @@
    ],
    "image": null,
    "priceFrom": 24,
+   "inStock": true
+  },
+  {
+   "id": "shin-yzu-shu-34-spirit",
+   "name": "Shin Yzu Shu (#34)",
+   "colour": "spirit",
+   "producer": null,
+   "appellation": null,
+   "grapes": [],
+   "sweet": null,
+   "source": "Partners Product Wine",
+   "variants": [
+    {
+     "id": 1195,
+     "sku": "SHIYS",
+     "barcode": "4995762910413",
+     "odooName": "Shin Yzu Shu (#34)",
+     "year": null,
+     "size": 75,
+     "price": 30,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "priceFrom": 30,
    "inStock": true
   },
   {
@@ -5520,6 +7568,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1184,
+     "sku": "SHIBW",
+     "barcode": "4520971500034",
+     "odooName": "Shinobu Blendede Whisky (#14)",
      "year": null,
      "size": 75,
      "price": 40,
@@ -5541,6 +7593,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1185,
+     "sku": "SHILP",
+     "barcode": "4520971500348",
+     "odooName": "Shinobu Ligthl Peated Pure Malt Whisky(#94)",
      "year": null,
      "size": 75,
      "price": 58,
@@ -5562,6 +7618,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1186,
+     "sku": "SHIPM",
+     "barcode": "4520971500010",
+     "odooName": "Shinobu Pure Malt Whisky (#15)",
      "year": null,
      "size": 75,
      "price": 58,
@@ -5570,6 +7630,81 @@
    ],
    "image": null,
    "priceFrom": 58,
+   "inStock": true
+  },
+  {
+   "id": "sichuan-gulin-langjiu-10year-spirit",
+   "name": "Sichuan Gulin Langjiu (10Year)",
+   "colour": "spirit",
+   "producer": null,
+   "appellation": null,
+   "grapes": [],
+   "sweet": null,
+   "source": "Partners Product Wine",
+   "variants": [
+    {
+     "id": 1232,
+     "sku": "SICGL10Y",
+     "barcode": null,
+     "odooName": "Sichuan Gulin Langjiu (10Year)",
+     "year": null,
+     "size": 75,
+     "price": 95,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "priceFrom": 95,
+   "inStock": true
+  },
+  {
+   "id": "sichuan-gulin-langjiu-20year-spirit",
+   "name": "Sichuan Gulin Langjiu (20Year)",
+   "colour": "spirit",
+   "producer": null,
+   "appellation": null,
+   "grapes": [],
+   "sweet": null,
+   "source": "Partners Product Wine",
+   "variants": [
+    {
+     "id": 1233,
+     "sku": "SICGL20Y",
+     "barcode": null,
+     "odooName": "Sichuan Gulin Langjiu (20Year)",
+     "year": null,
+     "size": 75,
+     "price": 350,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "priceFrom": 350,
+   "inStock": true
+  },
+  {
+   "id": "sichuan-gulin-langjiu-30year-spirit",
+   "name": "Sichuan Gulin Langjiu (30Year)",
+   "colour": "spirit",
+   "producer": null,
+   "appellation": null,
+   "grapes": [],
+   "sweet": null,
+   "source": "Partners Product Wine",
+   "variants": [
+    {
+     "id": 1234,
+     "sku": "SICGL30Y",
+     "barcode": null,
+     "odooName": "Sichuan Gulin Langjiu (30Year)",
+     "year": null,
+     "size": 75,
+     "price": 530,
+     "inStock": true
+    }
+   ],
+   "image": null,
+   "priceFrom": 530,
    "inStock": true
   },
   {
@@ -5583,6 +7718,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1188,
+     "sku": "SHIBWM",
+     "barcode": "4520971500454",
+     "odooName": "The Shin Blended Whisky Mizunara Oak Finish (#127)",
      "year": null,
      "size": 75,
      "price": 38,
@@ -5604,6 +7743,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1187,
+     "sku": "SHIMW",
+     "barcode": "4520971500294",
+     "odooName": "The Shin Malt Whisky (#154)",
      "year": null,
      "size": 75,
      "price": 116,
@@ -5625,6 +7768,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1196,
+     "sku": "WAKYS",
+     "barcode": "4962743713172",
+     "odooName": "Wakatsuru Yuzu-no-Sake (#145)",
      "year": null,
      "size": 75,
      "price": 13.8,
@@ -5648,18 +7795,30 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 1163,
+     "sku": "ARLE21R",
+     "barcode": null,
+     "odooName": "Alegria - Rose - 2021",
      "year": 2021,
      "size": 75,
      "price": 16.25,
      "inStock": false
     },
     {
+     "id": 69,
+     "sku": "ALES19RO",
+     "barcode": "3700578410382",
+     "odooName": "Alegria - Rose - 2019",
      "year": 2019,
      "size": 75,
      "price": 16.25,
      "inStock": false
     },
     {
+     "id": 1121,
+     "sku": "ALES18RO",
+     "barcode": null,
+     "odooName": "Alegria - Rose - 2018",
      "year": 2018,
      "size": 75,
      "price": 16.25,
@@ -5699,6 +7858,10 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 1251,
+     "sku": "AMDC16R",
+     "barcode": null,
+     "odooName": "Arion by Chateau Moulin de Clotte - Red - 2016",
      "year": 2016,
      "size": 75,
      "price": 33,
@@ -5738,6 +7901,10 @@
    "source": "Arjolle CAV",
    "variants": [
     {
+     "id": 63,
+     "sku": "BBACW",
+     "barcode": "3700578410368",
+     "odooName": "Arjolle - Sparkling - White",
      "year": null,
      "size": 75,
      "price": 24.25,
@@ -5779,6 +7946,10 @@
    "source": "Blanville WT",
    "variants": [
     {
+     "id": 1222,
+     "sku": "BIBDB",
+     "barcode": null,
+     "odooName": "BIB de Blanville - Red",
      "year": null,
      "size": 75,
      "price": 35,
@@ -5820,24 +7991,40 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 1354,
+     "sku": "CLGM20R",
+     "barcode": null,
+     "odooName": "Canon La Gaffeliere - Red - 2020",
      "year": 2020,
      "size": 75,
      "price": 194.5,
      "inStock": false
     },
     {
+     "id": 1227,
+     "sku": "CLGM18R",
+     "barcode": null,
+     "odooName": "Canon La Gaffeliere - Red - 2018",
      "year": 2018,
      "size": 75,
      "price": 194.5,
      "inStock": false
     },
     {
+     "id": 247,
+     "sku": "CLGM17R",
+     "barcode": "6WC00AAAC92066",
+     "odooName": "Canon La Gaffeliere - Red - 2017",
      "year": 2017,
      "size": 75,
      "price": 187,
      "inStock": false
     },
     {
+     "id": 230,
+     "sku": "CLGM15R",
+     "barcode": null,
+     "odooName": "Canon La Gaffeliere - Red - 2015",
      "year": 2015,
      "size": 75,
      "price": 187,
@@ -5877,6 +8064,10 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 1247,
+     "sku": "CHARLR20",
+     "barcode": null,
+     "odooName": "Ch. Roquefort les Roches Blanches - 2020 - Red",
      "year": 2020,
      "size": 75,
      "price": 18,
@@ -5916,13 +8107,17 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 179,
+     "sku": "BLIC17R",
+     "barcode": "BLIC17R",
+     "odooName": "Chateau Blason d'Issan - Red - 2017",
      "year": 2017,
      "size": 75,
      "price": 63,
      "inStock": false
     }
    ],
-   "image": "images/blason-issan.png",
+   "image": "images/wines/c-blason-issan.png",
    "profile": {
     "body": 5,
     "tannin": 5,
@@ -5943,6 +8138,31 @@
    "inStock": false
   },
   {
+   "id": "chateau-clos-fourtet-other",
+   "name": "Chateau Clos Fourtet",
+   "colour": "other",
+   "producer": "Chateau Clos Fourtet",
+   "appellation": null,
+   "grapes": [],
+   "sweet": null,
+   "source": "Partners Product Wine",
+   "variants": [
+    {
+     "id": 1217,
+     "sku": "FOAR",
+     "barcode": null,
+     "odooName": "Chateau Clos Fourtet",
+     "year": null,
+     "size": 75,
+     "price": 195,
+     "inStock": false
+    }
+   ],
+   "image": null,
+   "priceFrom": 195,
+   "inStock": false
+  },
+  {
    "id": "chateau-des-charmettes-tradition-red",
    "name": "Chateau des Charmettes Tradition",
    "colour": "red",
@@ -5957,6 +8177,10 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 1211,
+     "sku": "CCT20R",
+     "barcode": null,
+     "odooName": "Chateau des Charmettes Tradition - Red",
      "year": null,
      "size": 75,
      "price": 15,
@@ -5998,6 +8222,10 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 1249,
+     "sku": "CHARLT19R",
+     "barcode": null,
+     "odooName": "Chateau les Tuileries - 2019 - Red",
      "year": 2019,
      "size": 75,
      "price": 13,
@@ -6039,12 +8267,20 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 209,
+     "sku": "MONB16R",
+     "barcode": "MONB16R",
+     "odooName": "Chateau MonBousquet - 2016 - Red",
      "year": 2016,
      "size": 75,
      "price": 97,
      "inStock": false
     },
     {
+     "id": 204,
+     "sku": "MONB14R",
+     "barcode": "MONB14R",
+     "odooName": "Chateau MonBousquet - 2014 - Red",
      "year": 2014,
      "size": 75,
      "price": 95,
@@ -6086,6 +8322,10 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 21,
+     "sku": "CDGS13R",
+     "barcode": "3590410000792",
+     "odooName": "Clos des Legendes - 2013 - Red",
      "year": 2013,
      "size": 75,
      "price": 63,
@@ -6109,6 +8349,26 @@
     "grilled",
     "charcuterie"
    ],
+   "awards": [
+    {
+     "vintage": 2012,
+     "score": "92/100",
+     "by": "Wine Spectator",
+     "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+    },
+    {
+     "vintage": 2013,
+     "score": "94/100",
+     "by": "DVE Guide / Gilbert & Gaillard",
+     "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+    },
+    {
+     "vintage": 2014,
+     "kind": "gold",
+     "by": "Vallée de l’Hérault competition",
+     "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+    }
+   ],
    "priceFrom": 63,
    "inStock": false
   },
@@ -6123,6 +8383,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1097,
+     "sku": "CLEG03",
+     "barcode": null,
+     "odooName": "Clos l'Eglise - Red - 2003",
      "year": 2003,
      "size": 75,
      "price": 130,
@@ -6147,13 +8411,17 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 78,
+     "sku": "CLMM15R",
+     "barcode": "3760188379691",
+     "odooName": "Clos Marsallette - 2015 - Red",
      "year": 2015,
      "size": 75,
      "price": 58.75,
      "inStock": false
     }
    ],
-   "image": null,
+   "image": "images/wines/78.jpg",
    "profile": {
     "body": 4,
     "tannin": 4,
@@ -6189,12 +8457,20 @@
    "source": "Gayrel Wine",
    "variants": [
     {
+     "id": 1300,
+     "sku": "TRBE21R",
+     "barcode": null,
+     "odooName": "Domaine de Trialbe - Red - 2021",
      "year": 2021,
      "size": 75,
      "price": 18,
      "inStock": false
     },
     {
+     "id": 1214,
+     "sku": "TRBE20R",
+     "barcode": null,
+     "odooName": "Domaine de Trialbe - Red - 2020",
      "year": 2020,
      "size": 75,
      "price": 18,
@@ -6224,6 +8500,49 @@
    "inStock": false
   },
   {
+   "id": "etonnant-z-red",
+   "name": "Etonnant Z",
+   "colour": "red",
+   "producer": null,
+   "appellation": "Cotes de Thongue",
+   "grapes": [
+    "Primitivo"
+   ],
+   "sweet": null,
+   "source": "Arjolle CAV",
+   "variants": [
+    {
+     "id": 64,
+     "sku": "ETZZ18R",
+     "barcode": "3455900003069",
+     "odooName": "Etonnant Z - 2018",
+     "year": 2018,
+     "size": 75,
+     "price": 23.75,
+     "inStock": false
+    }
+   ],
+   "image": null,
+   "profile": {
+    "body": 5,
+    "tannin": 4,
+    "acidity": 3,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "plum",
+    "spice"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "pasta"
+   ],
+   "priceFrom": 23.75,
+   "inStock": false
+  },
+  {
    "id": "grande-cuvee-20-ans-red",
    "name": "Grande Cuvée 20 ANS",
    "colour": "red",
@@ -6239,6 +8558,10 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 50,
+     "sku": "GRCS13R",
+     "barcode": "3590410000025",
+     "odooName": "Grande Cuvée 20 ANS - 2013 - Red",
      "year": 2013,
      "size": 75,
      "price": 36.5,
@@ -6283,6 +8606,10 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 52,
+     "sku": "GRCVS01R",
+     "barcode": "3590410000013",
+     "odooName": "Grande Cuvée Vertical - Red",
      "year": null,
      "size": 75,
      "price": 50,
@@ -6325,13 +8652,17 @@
    "source": "Blanville CAV",
    "variants": [
     {
+     "id": 28,
+     "sku": "INRS14R",
+     "barcode": "3590410000846",
+     "odooName": "L'Instant Rouge Aubrespy",
      "year": null,
      "size": 75,
      "price": 32,
      "inStock": false
     }
    ],
-   "image": null,
+   "image": "images/wines/28.jpg",
    "profile": {
     "body": 4,
     "tannin": 3,
@@ -6354,6 +8685,52 @@
    "inStock": false
   },
   {
+   "id": "penfolds-max-s-shiraz-cabernet-red",
+   "name": "Penfolds Max's Shiraz Cabernet",
+   "colour": "red",
+   "producer": null,
+   "appellation": null,
+   "grapes": [
+    "Syrah",
+    "Cabernet Sauvignon"
+   ],
+   "sweet": null,
+   "source": "Partners Product Wine",
+   "variants": [
+    {
+     "id": 1450,
+     "sku": null,
+     "barcode": null,
+     "odooName": "Penfolds Max's Shiraz Cabernet",
+     "year": null,
+     "size": 75,
+     "price": 26.67,
+     "inStock": false
+    }
+   ],
+   "image": null,
+   "profile": {
+    "body": 4,
+    "tannin": 4,
+    "acidity": 4,
+    "sweetness": 0
+   },
+   "flavours": [
+    "black-fruit",
+    "pepper",
+    "spice",
+    "cedar"
+   ],
+   "pairings": [
+    "red-meat",
+    "grilled",
+    "charcuterie",
+    "cheese"
+   ],
+   "priceFrom": 26.67,
+   "inStock": false
+  },
+  {
    "id": "symphonie-red",
    "name": "Symphonie",
    "colour": "red",
@@ -6364,6 +8741,10 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 1137,
+     "sku": "SYMBR",
+     "barcode": null,
+     "odooName": "Symphonie - RED",
      "year": null,
      "size": 75,
      "price": 12,
@@ -6372,6 +8753,31 @@
    ],
    "image": null,
    "priceFrom": 12,
+   "inStock": false
+  },
+  {
+   "id": "terres-rares-vis-other",
+   "name": "Terres Rares VIS",
+   "colour": "other",
+   "producer": null,
+   "appellation": null,
+   "grapes": [],
+   "sweet": null,
+   "source": "Gayrel Wine",
+   "variants": [
+    {
+     "id": 1301,
+     "sku": "TRV22W",
+     "barcode": null,
+     "odooName": "Terres Rares 2022 VIS",
+     "year": 2022,
+     "size": 75,
+     "price": 11,
+     "inStock": false
+    }
+   ],
+   "image": null,
+   "priceFrom": 11,
    "inStock": false
   },
   {
@@ -6387,12 +8793,20 @@
    "source": "Bordeaux Wine",
    "variants": [
     {
+     "id": 1299,
+     "sku": "VILSR21",
+     "barcode": null,
+     "odooName": "Vigne Lourac - Syrah - Rose 2021",
      "year": 2021,
      "size": 75,
      "price": 11,
      "inStock": false
     },
     {
+     "id": 1144,
+     "sku": "VILSR20",
+     "barcode": null,
+     "odooName": "Vigne Lourac - Syrah - Rose - 2020",
      "year": 2020,
      "size": 75,
      "price": 13.7,
@@ -6432,18 +8846,30 @@
    "source": "Blanville WT",
    "variants": [
     {
+     "id": 1202,
+     "sku": "VOLS19R",
+     "barcode": null,
+     "odooName": "Volcano - 2019 - Red",
      "year": 2019,
      "size": 75,
      "price": 35,
      "inStock": false
     },
     {
+     "id": 1258,
+     "sku": "VOLS19R1",
+     "barcode": null,
+     "odooName": "Volcano - 2019 - Red",
      "year": 2019,
      "size": 75,
      "price": 35,
      "inStock": false
     },
     {
+     "id": 1170,
+     "sku": "VOLS18R",
+     "barcode": null,
+     "odooName": "Volcano - Red - 2018",
      "year": 2018,
      "size": 75,
      "price": 35,
@@ -6471,6 +8897,31 @@
    "inStock": false
   },
   {
+   "id": "ysm-assemblage-other",
+   "name": "YSM Assemblage",
+   "colour": "other",
+   "producer": null,
+   "appellation": null,
+   "grapes": [],
+   "sweet": null,
+   "source": "Blanville WT",
+   "variants": [
+    {
+     "id": 1332,
+     "sku": "YSMA",
+     "barcode": null,
+     "odooName": "YSM Assemblage",
+     "year": null,
+     "size": 75,
+     "price": 3.72,
+     "inStock": false
+    }
+   ],
+   "image": null,
+   "priceFrom": 3.72,
+   "inStock": false
+  },
+  {
    "id": "abk6-cognac-special-edition-dragon-70cl-spirit",
    "name": "ABK6 Cognac Special Edition Dragon 70cl",
    "colour": "spirit",
@@ -6481,6 +8932,10 @@
    "source": "SPIRITS",
    "variants": [
     {
+     "id": 1357,
+     "sku": "ACSEDR",
+     "barcode": null,
+     "odooName": "ABK6 Cognac Special Edition Dragon 70cl",
      "year": null,
      "size": 70,
      "price": 78,
@@ -6502,6 +8957,10 @@
    "source": "SPIRITS",
    "variants": [
     {
+     "id": 1270,
+     "sku": "CAVSGC",
+     "barcode": null,
+     "odooName": "Cognac Abecassis GC - VS",
      "year": null,
      "size": 70,
      "price": 64,
@@ -6523,6 +8982,10 @@
    "source": "SPIRITS",
    "variants": [
     {
+     "id": 1271,
+     "sku": "CAVSOP",
+     "barcode": null,
+     "odooName": "Cognac Abecassis GC - VSOP",
      "year": null,
      "size": 70,
      "price": 78,
@@ -6544,6 +9007,10 @@
    "source": "SPIRITS",
    "variants": [
     {
+     "id": 1272,
+     "sku": "CAXOGC",
+     "barcode": null,
+     "odooName": "Cognac Abecassis GC - XO",
      "year": null,
      "size": 70,
      "price": 210.5,
@@ -6565,6 +9032,10 @@
    "source": "SPIRITS",
    "variants": [
     {
+     "id": 1273,
+     "sku": "CAXXOGC",
+     "barcode": null,
+     "odooName": "Cognac Abecassis GC - XXO",
      "year": null,
      "size": 70,
      "price": 425,
@@ -6586,6 +9057,10 @@
    "source": "SPIRITS",
    "variants": [
     {
+     "id": 86,
+     "sku": "LAYA",
+     "barcode": "3459280008829",
+     "odooName": "LEYRAT - ASSEMBLAGE",
      "year": null,
      "size": 70,
      "price": 48,
@@ -6607,6 +9082,10 @@
    "source": "SPIRITS",
    "variants": [
     {
+     "id": 91,
+     "sku": "LAVXOVR",
+     "barcode": "3459280006238",
+     "odooName": "LEYRAT- XO VR (Hors d'age)",
      "year": null,
      "size": 70,
      "price": 125,
@@ -6628,6 +9107,10 @@
    "source": "SPIRITS",
    "variants": [
     {
+     "id": 88,
+     "sku": "LAEXO",
+     "barcode": "3459280009048",
+     "odooName": "LEYRAT ELITE - XO",
      "year": null,
      "size": 70,
      "price": 197,
@@ -6649,14 +9132,68 @@
    "source": "SPIRITS",
    "variants": [
     {
+     "id": 89,
+     "sku": "LAGXO",
+     "barcode": "3459280008461",
+     "odooName": "LEYRAT GLORY - XO Extra",
      "year": null,
      "size": 70,
      "price": 589,
      "inStock": false
     }
    ],
-   "image": "images/glory-extra.png",
+   "image": "images/wines/c-glory-extra.png",
    "priceFrom": 589,
+   "inStock": false
+  },
+  {
+   "id": "macallan-12y-sherry-cask-79cl-spirit",
+   "name": "Macallan 12Y Sherry Cask 79cl",
+   "colour": "spirit",
+   "producer": null,
+   "appellation": null,
+   "grapes": [],
+   "sweet": null,
+   "source": "Partners Product Wine",
+   "variants": [
+    {
+     "id": 1404,
+     "sku": null,
+     "barcode": null,
+     "odooName": "Macallan 12Y Sherry Cask 79cl",
+     "year": null,
+     "size": 75,
+     "price": 92.5,
+     "inStock": false
+    }
+   ],
+   "image": null,
+   "priceFrom": 92.5,
+   "inStock": false
+  },
+  {
+   "id": "macallan-anigh-on-earth-spirit",
+   "name": "Macallan Anigh On Earth",
+   "colour": "spirit",
+   "producer": null,
+   "appellation": null,
+   "grapes": [],
+   "sweet": null,
+   "source": "Partners Product Wine",
+   "variants": [
+    {
+     "id": 1449,
+     "sku": null,
+     "barcode": null,
+     "odooName": "Macallan Anigh On Earth",
+     "year": null,
+     "size": 75,
+     "price": 180,
+     "inStock": false
+    }
+   ],
+   "image": null,
+   "priceFrom": 180,
    "inStock": false
   },
   {
@@ -6670,6 +9207,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1386,
+     "sku": null,
+     "barcode": null,
+     "odooName": "Premium Rum 55* 50cl",
      "year": null,
      "size": 75,
      "price": 54,
@@ -6691,6 +9232,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1385,
+     "sku": null,
+     "barcode": null,
+     "odooName": "White Rum 42*70cl",
      "year": null,
      "size": 75,
      "price": 35.2,
@@ -6712,6 +9257,10 @@
    "source": "Partners Product Wine",
    "variants": [
     {
+     "id": 1451,
+     "sku": null,
+     "barcode": null,
+     "odooName": "Whisky Bellevoye Green",
      "year": null,
      "size": 75,
      "price": 158,

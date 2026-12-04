@@ -11,25 +11,25 @@
   var depth = locale === "en" ? "" : "../";
 
   var T = {
-    en: { search: "Search a wine, producer or grape", all: "All", red: "Red", white: "White", rose: "Rosé", sparkling: "Sparkling", spirit: "Spirits",
+    en: { ref: "Ref.", other: "Wine", search: "Search a wine, producer or grape", all: "All", red: "Red", white: "White", rose: "Rosé", sparkling: "Sparkling", spirit: "Spirits",
           producer: "Producer", allProducers: "All producers", inStock: "In stock only", sort: "Sort", sortFeatured: "Featured", sortPriceAsc: "Price: low to high",
           sortPriceDesc: "Price: high to low", sortName: "Name A–Z", count: "{n} wines", from: "from", buy: "Buy on the shop", stock: "In stock", out: "Out of stock",
           grapes: "Grapes", appellation: "Appellation", vintages: "Vintages & sizes", size: "Bottle", noMatch: "No wine matches these filters.", reset: "Reset filters",
           close: "Close", loadError: "The catalogue could not be loaded. Please try again.", semiSweet: "Semi-sweet", nv: "Non-vintage", magnum: "Magnum 1.5L", bottle: "Bottle {n}cl", details: "Details",
           priceNote: "Prices in USD. Final price and availability are confirmed at checkout on the shop." },
-    fr: { search: "Chercher un vin, un producteur ou un cépage", all: "Tous", red: "Rouge", white: "Blanc", rose: "Rosé", sparkling: "Pétillant", spirit: "Spiritueux",
+    fr: { ref: "R\u00e9f.", other: "Vin", search: "Chercher un vin, un producteur ou un cépage", all: "Tous", red: "Rouge", white: "Blanc", rose: "Rosé", sparkling: "Pétillant", spirit: "Spiritueux",
           producer: "Producteur", allProducers: "Tous les producteurs", inStock: "En stock uniquement", sort: "Trier", sortFeatured: "Sélection", sortPriceAsc: "Prix croissant",
           sortPriceDesc: "Prix décroissant", sortName: "Nom A–Z", count: "{n} vins", from: "dès", buy: "Acheter sur la boutique", stock: "En stock", out: "Rupture de stock",
           grapes: "Cépages", appellation: "Appellation", vintages: "Millésimes et formats", size: "Format", noMatch: "Aucun vin ne correspond à ces filtres.", reset: "Réinitialiser",
           close: "Fermer", loadError: "Le catalogue n’a pas pu être chargé. Veuillez réessayer.", semiSweet: "Demi-doux", nv: "Sans millésime", magnum: "Magnum 1,5L", bottle: "Bouteille {n}cl", details: "Détails",
           priceNote: "Prix en USD. Le prix final et la disponibilité sont confirmés à la commande sur la boutique." },
-    zh: { search: "搜索葡萄酒、酿酒庄或葡萄品种", all: "全部", red: "红葡萄酒", white: "白葡萄酒", rose: "桃红酒", sparkling: "气泡酒", spirit: "烈酒",
+    zh: { ref: "编号", other: "葡萄酒", search: "搜索葡萄酒、酿酒庄或葡萄品种", all: "全部", red: "红葡萄酒", white: "白葡萄酒", rose: "桃红酒", sparkling: "气泡酒", spirit: "烈酒",
           producer: "酿酒庄", allProducers: "所有酿酒庄", inStock: "仅显示有货", sort: "排序", sortFeatured: "推荐", sortPriceAsc: "价格从低到高",
           sortPriceDesc: "价格从高到低", sortName: "名称 A–Z", count: "{n} 款酒", from: "起", buy: "前往商店购买", stock: "有货", out: "缺货",
           grapes: "葡萄品种", appellation: "产区", vintages: "年份与规格", size: "规格", noMatch: "没有符合筛选条件的葡萄酒。", reset: "重置筛选",
           close: "关闭", loadError: "无法加载酒款目录，请重试。", semiSweet: "半甜", nv: "无年份", magnum: "大瓶 1.5L",bottle: "{n}cl 整瓶", details: "详情",
           priceNote: "价格以美元计。最终价格和库存以商店结算为准。" },
-    km: { search: "ស្វែងរកឈ្មោះស្រា អ្នកផលិត ឬទំពាំងបាយជូរ", all: "ទាំងអស់", red: "ក្រហម", white: "ស", rose: "រ៉ូសេ", sparkling: "ពពុះ", spirit: "ស្រាខ្លាំង",
+    km: { ref: "លេខកូដ", other: "ស្រា", search: "ស្វែងរកឈ្មោះស្រា អ្នកផលិត ឬទំពាំងបាយជូរ", all: "ទាំងអស់", red: "ក្រហម", white: "ស", rose: "រ៉ូសេ", sparkling: "ពពុះ", spirit: "ស្រាខ្លាំង",
           producer: "អ្នកផលិត", allProducers: "អ្នកផលិតទាំងអស់", inStock: "មានក្នុងស្តុកប៉ុណ្ណោះ", sort: "តម្រៀប", sortFeatured: "គួរជាក្រុម", sortPriceAsc: "តម្លៃទាបទៅខ្ពស់",
           sortPriceDesc: "តម្លៃខ្ពស់ទៅទាប", sortName: "ឈ្មោះ A–Z", count: "{n} ឈ្មោះស្រា", from: "ចាប់ផ្តើមពី", buy: "ទិញនៅហាង", stock: "មានក្នុងស្តុក", out: "អស់ស្តុក",
           grapes: "ទំពាំងបាយជូរ", appellation: "តំបន់", vintages: "ឆ្នាំ និងទំហំ", size: "ទំហំ", noMatch: "គ្មានឈ្មោះស្រាត្រូវនឹងតម្រងទាំងនេះទេ។", reset: "ត្រឡប់ស្តារ",
@@ -102,7 +102,8 @@
   }
 
   function haystack(w) {
-    return norm([w.name, w.producer, w.appellation, (w.grapes || []).join(" ")].join(" "));
+    var codes = (w.variants || []).map(function (v) { return [v.sku, v.barcode, v.odooName].join(" "); }).join(" ");
+    return norm([w.name, w.producer, w.appellation, (w.grapes || []).join(" "), codes].join(" "));
   }
 
   function filtered() {
@@ -151,8 +152,10 @@
   function openDialog(w) {
     var dlg = $("[data-dialog]");
     var variants = w.variants.map(function (v) {
-      var term = w.name + (v.year ? " " + v.year : "");
-      return '<li class="wine-variant"><span class="wine-variant__label">' + esc(variantLabel(v)) + "</span>" +
+      // Odoo's internal reference finds exactly this product on the shop; fall back to the name.
+      var term = v.sku || v.odooName || (w.name + (v.year ? " " + v.year : ""));
+      return '<li class="wine-variant"><span class="wine-variant__label">' + esc(variantLabel(v)) +
+        (v.sku ? '<small class="wine-variant__ref" title="' + esc(v.odooName || "") + '">' + L.ref + " " + esc(v.sku) + "</small>" : "") + "</span>" +
         '<span class="wine-variant__price">' + (v.price ? money(v.price) : "") + "</span>" +
         '<span class="wine-variant__stock ' + (v.inStock ? "ok" : "out") + '">' + (v.inStock ? L.stock : L.out) + "</span>" +
         '<a class="btn btn-primary btn-sm" href="' + esc(shopLink(term)) + '" target="_blank" rel="noopener"' + (v.inStock ? "" : ' aria-disabled="true"') + ">" + L.buy + "</a></li>";
@@ -174,11 +177,25 @@
         (w.pairings && w.pairings.length ? '<p class="wine-tags"><strong>' + L.pairsWith + ":</strong> " + tags(w.pairings, TERMS.pairings) + "</p>" : "") +
         '<p class="wine-detail__note">' + L.styleNote + "</p>";
     }
+    var about = "";
+    if (w.notes) {
+      var txt = w.notes[locale] || w.notes.en;
+      var src = w.notesSource ? ' <a href="' + esc(w.notesSource.url) + '" target="_blank" rel="noopener">' + L.source + ": " + esc(w.notesSource.label) + "</a>" : "";
+      about = "<h3>" + L.aboutTitle + '</h3><p class="wine-notes">' + esc(txt) + '</p><p class="wine-detail__note">' + src + "</p>";
+    }
+    var awards = "";
+    if (w.awards && w.awards.length) {
+      awards = "<h3>" + L.awardsTitle + '</h3><ul class="wine-awards">' + w.awards.map(function (a) {
+        var what = a.score ? a.score + (a.medal ? " \u00b7 " + (L[a.medal] || a.medal) : a.extra ? " \u00b7 " + a.extra : "") : a.kind === "gold" ? L.gold : a.kind === "top100" ? L.top100 : (a.label || "");
+        var when = a.vintage ? L.vintageWord + " " + a.vintage : a.year && String(a.by).indexOf(a.year) < 0 ? a.year : "";
+        return "<li><strong>" + esc(what) + "</strong> <span>" + esc(a.by) + (when ? " \u00b7 " + esc(when) : "") + '</span> <a href="' + esc(a.url) + '" target="_blank" rel="noopener" aria-label="' + L.source + '">\u2197</a></li>';
+      }).join("") + '</ul><p class="wine-detail__note">' + L.awardsNote + "</p>";
+    }
     var matchLine = w._m != null ? '<p class="wine-detail__match">' + fmt(L.matchFor, w._m) + "</p>" : "";
     $("[data-dialog-body]").innerHTML =
       '<div class="wine-detail__art">' + (w.image ? '<img src="' + depth + esc(w.image) + '" alt="' + esc(w.name) + '">' : '<div class="wine-card__ph wine-card__ph--' + esc(w.colour) + '"></div>') + "</div>" +
       '<div class="wine-detail__info"><span class="wine-card__colour wine-card__colour--' + esc(w.colour) + '">' + esc(L[w.colour] || w.colour) + (w.sweet ? " · " + L.semiSweet : "") + "</span>" +
-      "<h2>" + esc(w.name) + "</h2>" + matchLine + "<dl class=\"wine-facts\">" + facts.join("") + "</dl>" + prof +
+      "<h2>" + esc(w.name) + "</h2>" + matchLine + "<dl class=\"wine-facts\">" + facts.join("") + "</dl>" + about + awards + prof +
       "<h3>" + L.vintages + '</h3><ul class="wine-variants">' + variants + "</ul>" +
       '<p class="wine-detail__note">' + L.priceNote + "</p></div>";
     if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");

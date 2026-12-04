@@ -1,0 +1,468 @@
+{
+ "_readme": "Researched, sourced wine information merged into wines.json by scripts/build-wines.py. Keyed by wine id. Notes are written in our own words from the cited source (never copied); every award keeps its vintage (when known), critic/competition and source URL. A shop or producer page describes its CURRENT vintage, which can differ from the vintage in stock. Scores belong to the vintage stated.",
+ "1955-red": {
+  "notes": {
+   "en": "A single-parcel Syrah from clay-limestone soils at about 150 m, aged in new oak. The producer describes aromas of black cherry, thyme, rosemary and toasted oak spice, and a dense, deep palate with silky tannins, stewed black fruit, liquorice, vanilla and candied prune. Built to age for ten years or more; suggested with prime rib of beef or spiced couscous.",
+   "fr": "Syrah de parcelle unique sur sols argilo-calcaires, à environ 150 m d’altitude, élevé en fûts de chêne neufs. Selon le producteur : arômes de cerise noire, de thym, de romarin et d’épices boisées ; bouche dense et profonde aux tanins soyeux, avec des fruits noirs cuits, de la réglisse, de la vanille et de la prune confite. Il peut se garder dix ans et plus ; à associer à une côte de bœuf ou à un couscous épicé.",
+   "zh": "来自单一地块的西拉，土壤为黏土石灰质，海拔约150米，在新橡木桶中陈年。据酒庄介绍，香气有黑樱桃、百里香、迷迭香和橡木香料，口感浓郁深邃，单宁丝滑，带有炖煮黑色水果、甘草、香草和蜜饾李子的风味。可陈年十年以上；建议搭配带骨牛肋排或香料北非小米饭。"
+  },
+  "notesSource": {
+   "label": "Producer technical sheet, vintage 2019",
+   "url": "https://www.blanville.com/wp-content/uploads/2024/04/1955-19-fr.pdf"
+  },
+  "awards": [
+   {
+    "vintage": 2012,
+    "score": "91/100",
+    "by": "Wine Spectator",
+    "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+   },
+   {
+    "vintage": 2013,
+    "score": "96/100",
+    "by": "DVE Guide / Gilbert & Gaillard",
+    "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+   },
+   {
+    "vintage": 2013,
+    "kind": "gold",
+    "by": "Concours National des Vignerons Indépendants",
+    "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+   }
+  ]
+ },
+ "clos-des-legendes-red": {
+  "awards": [
+   {
+    "vintage": 2012,
+    "score": "92/100",
+    "by": "Wine Spectator",
+    "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+   },
+   {
+    "vintage": 2013,
+    "score": "94/100",
+    "by": "DVE Guide / Gilbert & Gaillard",
+    "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+   },
+   {
+    "vintage": 2014,
+    "kind": "gold",
+    "by": "Vallée de l’Hérault competition",
+    "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+   }
+  ]
+ },
+ "murmure-red": {
+  "awards": [
+   {
+    "vintage": 2012,
+    "kind": "gold",
+    "by": "Concours National des Vignerons Indépendants",
+    "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+   },
+   {
+    "year": 2018,
+    "kind": "top100",
+    "by": "Top 100 Sud de France, UK",
+    "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+   }
+  ]
+ },
+ "jardin-d-albisson-white": {
+  "awards": [
+   {
+    "year": 2018,
+    "kind": "top100",
+    "by": "Top 100 Sud de France, UK",
+    "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+   }
+  ]
+ },
+ "grande-reserve-chardonney-roussanne-white": {
+  "awards": [
+   {
+    "vintage": 2016,
+    "score": "89/100",
+    "extra": "Best Buy",
+    "by": "Wine Enthusiast",
+    "url": "https://www.blanville.com/en/magazine/blanville-our-awards-in-2018/"
+   }
+  ]
+ },
+ "equinox-cabernet-syrah-red": {
+  "notes": {
+   "en": "A blend of about 70% Cabernet and 30% Syrah (IGP Côtes de Thongue), aged two-thirds in oak barrels and one-third in tank. The producer describes a deep dark-cherry colour, a dense nose of ripe black fruit and spice, and a clean, fine attack leading to a harmonious finish. Suggested with côte de bœuf, guinea fowl, beef bourguignon or sheep’s-milk cheese.",
+   "fr": "Assemblage d’environ 70 % de cabernet et 30 % de syrah (IGP Côtes de Thongue), élevé pour deux tiers en fûts de chêne et un tiers en cuve. Selon le producteur : robe cerise noire soutenue, nez dense de fruits noirs mûrs et d’épices, attaque franche et fine, finale harmonieuse. À associer à une côte de bœuf, une pintade, un bœuf bourguignon ou un fromage de brebis.",
+   "zh": "约70%赤霞珠与30%西拉的混酿（IGP Côtes de Thongue），三分之二在橡木桶中陈年，三分之一在酒罐中。酒庄描述其呈深樱桃色，香气浓郁，带成熟黑色水果与香料，入口干净细腻，余味和谐。建议搭配带骨肋眼牛排、珍珠鸡、红酒炖牛肉或羊奶奶酪。"
+  },
+  "notesSource": {
+   "label": "Domaine de l’Arjolle web shop (vintage 2024 described)",
+   "url": "https://caveau.arjolle.com/equinoxe/9-equinoxe-cabernet-syrah-rouge.html"
+  }
+ },
+ "equinox-merlot-red": {
+  "notes": {
+   "en": "A 100% Merlot, aged two-thirds in oak barrels and one-third in tank. The producer describes a bright ruby colour and a complex nose of jammy red fruit, with a generous attack and a finish of fine, mature tannins. Suggested with filet mignon, leg of lamb with figs and honey, or pélardon goat cheese.",
+   "fr": "100 % merlot, élevé pour deux tiers en fûts de chêne et un tiers en cuve. Selon le producteur : robe rubis brillante, nez complexe de fruits rouges confits, attaque généreuse et finale aux tanins fins et mûrs. À associer à un filet mignon, un gigot d’agneau aux figues et au miel ou un pélardon.",
+   "zh": "100%梅洛，三分之二在橡木桶中陈年，三分之一在酒罐中。酒色为明亮宝石红，香气复杂，带有果酱般的红色水果；入口饱满，收尾单宁细腻而成熟。建议搭配菲力牛排、无花果蜜糖烤羊腿或 Pélardon 山羊奶酪。"
+  },
+  "notesSource": {
+   "label": "Domaine de l’Arjolle web shop (vintage 2023 described)",
+   "url": "https://caveau.arjolle.com/equinoxe/26-equinoxe-merlot.html"
+  },
+  "awards": [
+   {
+    "kind": "gold",
+    "by": "Mondial du Merlot",
+    "url": "https://caveau.arjolle.com/equinoxe/26-equinoxe-merlot.html"
+   },
+   {
+    "label": "2 stars",
+    "year": 2015,
+    "by": "Guide Hachette des Vins",
+    "url": "https://caveau.arjolle.com/equinoxe/26-equinoxe-merlot.html"
+   }
+  ]
+ },
+ "equinox-chardonnay-white": {
+  "notes": {
+   "en": "A 100% Chardonnay: two-thirds aged in barrel on the lees for ten months (with lees-stirring for two months), one-third in tank. The producer describes a bright golden colour and a fresh, inviting nose, then a supple, round palate of very ripe white fruit and toasted bread, finishing smooth with brioche and light smoky notes. Suggested with scallops, turbot fillet, risotto or white meats.",
+   "fr": "100 % chardonnay : deux tiers élevés en barriques sur lies pendant dix mois (avec bâtonnage pendant deux mois), un tiers en cuve. Selon le producteur : robe or intense et brillante, nez fin et frais ; bouche souple et ronde de fruits blancs très mûrs et de pain grillé, finale onctueuse sur la brioche et de légères notes fumées. À associer à des noix de Saint-Jacques, un filet de turbot, un risotto ou des viandes blanches.",
+   "zh": "100%霞多丽：三分之二在橡木桶中带酒泥陈年10个月（其中两个月搅拌酒泥），三分之一在酒罐中。酒色金黄明亮，香气清新诱人；口感柔顺圆润，带有非常成熟的白色水果和烤面包风味，余味柔滑，有布里欧修和淡淡烟熏感。建议搭配扇贝、多宝鱼排、意式烩饭或白肉。"
+  },
+  "notesSource": {
+   "label": "Domaine de l’Arjolle web shop (vintage 2025 described)",
+   "url": "https://caveau.arjolle.com/equinoxe/58-equinoxe-chardonnay.html"
+  }
+ },
+ "paradoxe-red": {
+  "notes": {
+   "en": "A blend of Syrah, Merlot, Cabernet and Grenache – Mediterranean and Bordeaux grapes rarely combined – aged 12 months in new oak barrels. The producer suggests it with beef fillet, filet mignon, duck breast, or blue and aged cheeses.",
+   "fr": "Assemblage peu commun de syrah, merlot, cabernet et grenache (cépages méditerranéens et bordelais), élevé 12 mois en barriques neuves. Le producteur le suggère avec un filet de bœuf, un filet mignon, un magret de canard ou des fromages à pate persillée ou affinés.",
+   "zh": "西拉、梅洛、赤霞珠和歌海娜的混酿——地中海与波尔多品种罕见的组合——在新橡木桶中陈年12个月。酒庄建议搭配牛里脊、菲力牛排、鸭胸，以及蓝纹或熟成奶酪。"
+  },
+  "notesSource": {
+   "label": "Domaine de l’Arjolle web shop (vintage 2024 described)",
+   "url": "https://caveau.arjolle.com/paradoxe/1-paradoxe-rouge.html"
+  }
+ },
+ "paradoxe-white": {
+  "notes": {
+   "en": "A blend of Viognier, Sauvignon Blanc and Chardonnay, fermentation starting in tank and finishing in barrel. The producer describes an intense nose of white-fleshed fruit, lily and fresh almond with a subtle woody touch, and a rich, elegant, persistent palate. Suggested with Mediterranean fish, scallops, garlic razor clams or aged cheeses.",
+   "fr": "Assemblage de viognier, sauvignon blanc et chardonnay, fermentation commencée en cuve et terminée en barriques. Selon le producteur : nez intense de fruits à chair blanche, de lys et d’amande fraîche avec une légère touche boisée ; bouche riche, élégante et persistante. À associer à des poissons méditerranéens, des noix de Saint-Jacques, des couteaux à l’ail ou des fromages affinés.",
+   "zh": "维欧尼、长相思和霞多丽的混酿，发酵在酒罐中开始、在橡木桶中完成。香气浓郁，带白肉水果、百合和新鲜杏仁，并有淡淡木质感；口感丰富优雅，余味悠长。建议搭配地中海鱼类、扇贝、蒜香竹蛏或熟成奶酪。"
+  },
+  "notesSource": {
+   "label": "Domaine de l’Arjolle web shop (vintage 2025 described)",
+   "url": "https://caveau.arjolle.com/paradoxe/21-paradoxe-blanc.html"
+  }
+ },
+ "arlequin-red": {
+  "notes": {
+   "en": "Syrah and Cabernet Sauvignon with a few Grenache grapes, made only in outstanding vintages and aged 12–14 months in “Haute Futaie” barrels. The producer stresses depth, finesse, density and elegance from the very first nose and sip. Suggested with duck fillet, beef teppanyaki, truffled brie or dark chocolate (70% or more).",
+   "fr": "Syrah et cabernet sauvignon avec quelques grappes de grenache, produit seulement dans les grands millésimes et élevé 12 à 14 mois en barriques « Haute Futaie ». Le producteur insiste sur la profondeur, la finesse, la densité et l’élégance dès le premier nez et la première gorgée. À associer à un filet de canard, un teppanyaki de bœuf, un brie à la truffe ou du chocolat noir (70 % minimum).",
+   "zh": "以西拉和赤霞珠为主，加入少量歌海娜，仅在出色年份酿造，在“Haute Futaie”橡木桶中陈年12至14个月。酒庄强调其深度、细腻、浓度与优雅从第一口就显现。建议搭配鸭胸、铁板牛肉、松露布里奶酪或 70% 以上黑巧克力。"
+  },
+  "notesSource": {
+   "label": "Domaine de l’Arjolle web shop (vintage 2022 described)",
+   "url": "https://caveau.arjolle.com/arlequin/5-arlequin-rouge.html"
+  }
+ },
+ "equilibre-syrah-red": {
+  "notes": {
+   "en": "A 100% Syrah (IGP Côtes de Thongue). The producer describes a deep colour and an intense nose of ripe blackcurrant and blackberry, then a round, silky “fruit coulis” palate. Suggested with appetiser charcuterie, Mediterranean cooking, rosemary chicken, grilled lamb or flavourful cheeses.",
+   "fr": "100 % syrah (IGP Côtes de Thongue). Selon le producteur : robe profonde, nez intense de cassis et de mûre bien mûrs, bouche ronde et soyeuse, comme un coulis de fruits. À associer à une charcuterie apéritive, une cuisine méditerranéenne, un poulet au romarin, un agneau grillé ou des fromages goûteux.",
+   "zh": "100%西拉（IGP Côtes de Thongue）。酒色深郁，香气浓郁，带成熟黑加仑和黑莓；口感圆润，如丝滑的果酱般柔顺。建议搭配开胃冷切肉、地中海菜肴、迷迭香烤鸡、烤羊肉或风味浓郁的奶酪。"
+  },
+  "notesSource": {
+   "label": "Domaine de l’Arjolle web shop (vintage 2025 described)",
+   "url": "https://caveau.arjolle.com/equilibre/44-equilibre-syrah.html"
+  }
+ },
+ "equilibre-merlot-cabernet-sauvignon-red": {
+  "notes": {
+   "en": "An easy-drinking “pleasure” wine from 50% Merlot and 50% Cabernet Sauvignon, aged 12 months in tank. The producer suggests grilled beef with vegetables, stuffed tomatoes, hachis parmentier or hard cheese aged six months.",
+   "fr": "Vin plaisir composé de 50 % de merlot et 50 % de cabernet-sauvignon, élevé 12 mois en cuve. Le producteur le suggère avec du bœuf grillé et des légumes, des tomates farcies, un hachis parmentier ou un fromage à pâte dure affiné six mois.",
+   "zh": "50%梅洛与50%赤霞珠酿成的轻松易饮款，在酒罐中陈年12个月。酒庄建议搭配烤牛肉配蔬菜、醇番茄、法式土豆肉派或熟成六个月的硬质奶酪。"
+  },
+  "notesSource": {
+   "label": "Domaine de l’Arjolle web shop (vintage 2023 described)",
+   "url": "https://caveau.arjolle.com/equilibre/10-cuvee-cabernet-merlot-.html"
+  }
+ },
+ "equilibre-chardonnay-white": {
+  "notes": {
+   "en": "A fresh, easy-drinking 100% Chardonnay aged three months on the lees in tank. The producer describes a nose of white-fleshed fruit and a supple, round, fresh and elegant palate. Suggested with aperitif, a seafood platter, veal blanquette, roast chicken or fresh goat cheese.",
+   "fr": "100 % chardonnay tout en fraîcheur, élevé trois mois sur lies en cuve. Selon le producteur : nez de fruits à chair blanche, bouche souple, ronde, fraîche et élégante. À associer à l’apéritif, un plateau de fruits de mer, une blanquette de veau, un poulet rôti ou un chèvre frais.",
+   "zh": "100%霞多丽，清新易饮，在酒罐中带酒泥陈年3个月。香气带白肉水果；口感柔顺、圆润、清新而优雅。建议搭配开胃小食、海鲜拼盘、白酱炖小牛肉、烤鸡或新鲜山羊奶酪。"
+  },
+  "notesSource": {
+   "label": "Domaine de l’Arjolle web shop (vintage 2025 described)",
+   "url": "https://caveau.arjolle.com/equilibre/11-chardonnay-.html"
+  }
+ },
+ "fume-white": {
+  "notes": {
+   "en": "A 100% Sauvignon Blanc aged three months on fine lees, in stainless steel only. The producer describes a white-gold colour, an intense nose of white flowers and minerals, and a fresh yet surprisingly round palate. Suggested with aperitif, a seafood platter, grilled or sauced fish, or an Asian wok.",
+   "fr": "100 % sauvignon blanc élevé trois mois sur lies fines, exclusivement en cuve inox. Selon le producteur : robe or blanc, nez intense de fleurs blanches et de minéralité, bouche fraîche et étonnamment ronde. À associer à l’apéritif, un plateau de fruits de mer, un poisson grillé ou en sauce, ou un wok asiatique.",
+   "zh": "100%长相思，在不锈钢罐中带细酒泥陈年三个月。酒色为白金色，香气浓郁，带白花和矿物感；口感清新而出人意料地圆润。建议搭配开胃小食、海鲜拼盘、烤鱼或酱汁鱼、亚洲炒菜。"
+  },
+  "notesSource": {
+   "label": "Domaine de l’Arjolle web shop (vintage 2025 described)",
+   "url": "https://caveau.arjolle.com/les-f/23-fume-blanc.html"
+  }
+ },
+ "amarone-red": {
+  "notes": {
+   "en": "A strong-charactered Amarone from Corvina, Corvinone and Rondinella, at 15.5% alcohol and served at 16–18 °C. The producer describes a deep garnet colour, a vinous, persistent bouquet of cherry and plum, and a velvety palate of cherry, bitter almond, black pepper, liquorice and raisin. Suggested with red meats and mature cheeses, or as a contemplative “meditation” wine.",
+   "fr": "Un amarone de caractère issu de corvina, corvinone et rondinella, à 15,5 % d’alcool, à servir entre 16 et 18 °C. Selon le producteur : robe grenat profond, bouquet vineux et persistant de cerise et de prune, bouche veloutée de cerise, amande amère, poivre noir, réglisse et raisin sec. À associer à des viandes rouges et des fromages affinés, ou à déguster seul comme un vin de méditation.",
+   "zh": "性格强劲的阿玛罗尼，由科维纳、科维诺内和罗迪内拉酿成，酒精度15.5%，建议16–18°C饮用。酒庄描述其呈深石榴红色，酒香浓郁持久，带樱桃和李子；口感如丝绒般柔滑，带有樱桃、苦杏仁、黑胡椒、甘草和葡萄干风味。建议搭配红肉和熟成奶酪，或作为“沉思之酒”单独品味。"
+  },
+  "notesSource": {
+   "label": "Biscardo Vini official wine page",
+   "url": "https://www.biscardovini.com/en/wine/biscardo/amarone/"
+  },
+  "awards": [
+   {
+    "year": 2024,
+    "score": "87/100",
+    "medal": "silver",
+    "by": "USA Wine Ratings 2024",
+    "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+   }
+  ]
+ },
+ "valpolicella-ripasso-superiore-red": {
+  "notes": {
+   "en": "A Valpolicella Ripasso Classico Superiore (14%) from Corvina, Corvinone and Rondinella, refermented on Amarone skins for a complex, tannin-rich structure. The producer describes an intense ruby colour tending to garnet with age, a winy bouquet of bitter almond and plum, and a signature note of slightly bitter roasted almond. Serve at 16–18 °C with red meats, game or aged cheeses.",
+   "fr": "Un Valpolicella Ripasso Classico Superiore (14 %) issu de corvina, corvinone et rondinella, refermenté sur les marcs d’amarone pour une structure complexe et riche en tanins. Selon le producteur : robe rubis intense tirant vers le grenat avec l’âge, bouquet vineux d’amande amère et de prune, avec une note caractéristique d’amande grillée légèrement amère. À servir entre 16 et 18 °C avec des viandes rouges, du gibier ou des fromages affinés.",
+   "zh": "瓦尔波利切拉 Ripasso Classico Superiore（14%），由科维纳、科维诺内和罗迪内拉酿成，在阿玛罗尼的酒皮上二次发酵，结构复杂、单宁丰富。酒色为浓郁宝石红，随陈年趋向石榴红；酒香带苦杏仁和李子，并有略带苦味的烘烤杏仁特色。建议16–18°C饮用，搭配红肉、野味或熟成奶酪。"
+  },
+  "notesSource": {
+   "label": "Biscardo Vini official wine page",
+   "url": "https://www.biscardovini.com/en/wine/biscardo/ripasso/"
+  },
+  "awards": [
+   {
+    "year": 2024,
+    "score": "84/100",
+    "medal": "silver",
+    "by": "USA Wine Ratings 2024",
+    "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+   }
+  ]
+ },
+ "enigma-red": {
+  "awards": [
+   {
+    "year": 2024,
+    "score": "87/100",
+    "medal": "silver",
+    "by": "USA Wine Ratings 2024",
+    "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+   }
+  ]
+ },
+ "rosapasso-rose": {
+  "awards": [
+   {
+    "year": 2024,
+    "score": "89/100",
+    "medal": "silver",
+    "by": "USA Wine Ratings 2024",
+    "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+   }
+  ]
+ },
+ "prosecco-biscardo-sparkling": {
+  "awards": [
+   {
+    "year": 2024,
+    "score": "87/100",
+    "medal": "silver",
+    "by": "USA Wine Ratings 2024",
+    "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+   }
+  ]
+ },
+ "u-passimiento-red": {
+  "awards": [
+   {
+    "year": 2024,
+    "score": "87/100",
+    "medal": "silver",
+    "by": "USA Wine Ratings 2024",
+    "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+   }
+  ]
+ },
+ "oropasso-white": {
+  "awards": [
+   {
+    "year": 2024,
+    "score": "85/100",
+    "medal": "silver",
+    "by": "USA Wine Ratings 2024",
+    "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+   }
+  ]
+ },
+ "uvam-white": {
+  "awards": [
+   {
+    "year": 2024,
+    "score": "81/100",
+    "medal": "silver",
+    "by": "USA Wine Ratings 2024",
+    "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+   }
+  ]
+ },
+ "neropasso-red": {
+  "awards": [
+   {
+    "year": 2024,
+    "score": "80/100",
+    "medal": "silver",
+    "by": "USA Wine Ratings 2024",
+    "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+   }
+  ]
+ },
+ "neropasso-jeroboam-3l-red": {
+  "awards": [
+   {
+    "year": 2024,
+    "score": "80/100",
+    "medal": "silver",
+    "by": "USA Wine Ratings 2024",
+    "url": "https://usawineratings.com/en/winner-brands/wines/2024/biscardo-vini-2913/biscardo-amarone-della-valpolicella-docg-classico--6142.htm"
+   }
+  ]
+ },
+ "chateau-d-issan-red": {
+  "notes": {
+   "en": "A Margaux built on Cabernet Sauvignon (65%) with Merlot (35%). The 2017 shows blackcurrant and plum with delicate dried-flower notes; the palate is fresh and crunchy with silky, enveloping tannins and a long, mineral finish. The estate sits beside the Gironde estuary behind a 17th-century stone wall, which sheltered it from the April 2017 frost. Best with a few more years of cellaring.",
+   "fr": "Un margaux construit sur le cabernet sauvignon (65 %) et le merlot (35 %). Le 2017 offre cassis et prune, avec de délicates notes de fleurs séchées ; la bouche est fraîche et croquante, aux tanins soyeux et enveloppants, sur une longue finale minérale. Le domaine borde l’estuaire de la Gironde derrière un mur de pierre du XVIIe siècle, qui l’a protégé du gel d’avril 2017. À garder encore quelques années.",
+   "zh": "玛歌产区的佳酿，以赤霞珠（65%）为主，辅以梅洛（35%）。2017年份带有黑加仑和李子香气，并有细腻的干花气息；入口清新爽脆，单宁丝滑包裹，余味悠长并带矿物感。酒庄毗邻吉伦特河口，由17世纪石墙环绕，躲过了2017年4月的霜冻。再陈放数年会更出色。"
+  },
+  "notesSource": {
+   "label": "Millesima — description of the 2017 vintage",
+   "url": "https://www.millesima-usa.com/chateau-d-issan-2017.html"
+  },
+  "awards": [
+   {
+    "vintage": 2017,
+    "score": "94/100",
+    "by": "James Suckling",
+    "url": "https://www.millesima-usa.com/chateau-d-issan-2017.html"
+   },
+   {
+    "vintage": 2017,
+    "score": "93/100",
+    "by": "Decanter",
+    "url": "https://www.millesima-usa.com/chateau-d-issan-2017.html"
+   },
+   {
+    "vintage": 2017,
+    "score": "93/100",
+    "by": "Vinous (Antonio Galloni)",
+    "url": "https://www.millesima-usa.com/chateau-d-issan-2017.html"
+   }
+  ]
+ },
+ "chateau-pedesclaux-red": {
+  "notes": {
+   "en": "A Fifth Growth Pauillac. The 2017 blends Cabernet Sauvignon (65%), Merlot (25%), Cabernet Franc (7%) and Petit Verdot (3%). Expect blackcurrant and small black fruits with cinnamon, aniseed and pepper; the palate is structured, with fine-grained tannins and a mineral finish. The 2016 has far more Merlot (45%) and is described with blackberry, violet and roasted notes. Both are built to age.",
+   "fr": "Un pauillac cinquième cru classé. Le 2017 assemble cabernet sauvignon (65 %), merlot (25 %), cabernet franc (7 %) et petit verdot (3 %). On y trouve cassis et petits fruits noirs, cannelle, anis et poivre ; la bouche est structurée, aux tanins finement grainés, avec une finale minérale. Le 2016 fait une bien plus grande place au merlot (45 %), avec mûre, violette et notes torréfiées. Deux vins faits pour vieillir.",
+   "zh": "波亚克列级酒庄（五级庄）。2017年份由赤霞珠（65%）、梅洛（25%）、品丽珠（7%）和小维多（3%）调配。带有黑加仑和黑色小浆果香气，伴有肉桂、茴香和胡椒；口感结构扎实，单宁细腻，余味带矿物感。2016年份梅洛比例高得多（45%），带黑莓、紫罗兰和烘烤气息。两个年份都适合陈年。"
+  },
+  "notesSource": {
+   "label": "Millesima — description of the 2017 vintage (2016 blend from its 2016 page)",
+   "url": "https://www.millesima-usa.com/chateau-pedesclaux-2017.html"
+  },
+  "awards": [
+   {
+    "vintage": 2017,
+    "score": "94/100",
+    "by": "James Suckling",
+    "url": "https://www.millesima-usa.com/chateau-pedesclaux-2017.html"
+   },
+   {
+    "vintage": 2017,
+    "score": "92/100",
+    "by": "Wine Spectator",
+    "url": "https://www.millesima-usa.com/chateau-pedesclaux-2017.html"
+   },
+   {
+    "vintage": 2017,
+    "score": "92/100",
+    "by": "Decanter",
+    "url": "https://www.millesima-usa.com/chateau-pedesclaux-2017.html"
+   },
+   {
+    "vintage": 2016,
+    "score": "93/100",
+    "by": "Decanter",
+    "url": "https://www.millesima-usa.com/chateau-pedesclaux-2016.html"
+   }
+  ]
+ },
+ "chateau-faugeres-red": {
+  "notes": {
+   "en": "A Saint-Émilion Grand Cru Classé from the cooler eastern edge of the appellation, mostly Merlot with Cabernet Franc and a little Cabernet Sauvignon. The 2018 is described as dense, silky and intense, with ripe dark fruit and a sunny, generous character; the estate compares it with 2009 and 2005. Aged about 15 months in oak. The note describes 2018 and the producer’s blend may differ slightly from other vintages.",
+   "fr": "Un saint-émilion grand cru classé de la partie est de l’appellation, plus fraîche, surtout merlot avec du cabernet franc et un peu de cabernet sauvignon. Le 2018 est décrit comme dense, soyeux et intense, aux fruits noirs mûrs et au caractère solaire et généreux ; le domaine le rapproche de 2009 et 2005. Environ 15 mois d’élevage en fût. Cette note décrit le 2018 ; l’assemblage peut varier selon les millésimes.",
+   "zh": "圣埃美隆特级一级庄，位于产区较凉爽的东部，以梅洛为主，辅以品丽珠和少量赤霞珠。2018年份被描述为浓郁、丝滑、强劲，带成熟黑色水果香，风格阳光而慷慨；酒庄将其与2009和2005年相提并论。橡木桶陈酿约15个月。本说明针对2018年份，其他年份的调配比例可能略有不同。"
+  },
+  "notesSource": {
+   "label": "Millesima — description of the 2018 vintage",
+   "url": "https://www.millesima-usa.com/chateau-faugeres-2018.html"
+  },
+  "awards": [
+   {
+    "vintage": 2018,
+    "score": "97/100",
+    "by": "James Suckling",
+    "url": "https://www.millesima-usa.com/chateau-faugeres-2018.html"
+   },
+   {
+    "vintage": 2018,
+    "score": "96/100",
+    "by": "Vinous (Antonio Galloni)",
+    "url": "https://www.millesima-usa.com/chateau-faugeres-2018.html"
+   },
+   {
+    "vintage": 2018,
+    "score": "92/100",
+    "by": "Wine Spectator",
+    "url": "https://www.millesima-usa.com/chateau-faugeres-2018.html"
+   },
+   {
+    "vintage": 2018,
+    "score": "92/100",
+    "by": "Decanter",
+    "url": "https://www.millesima-usa.com/chateau-faugeres-2018.html"
+   }
+  ]
+ },
+ "chateau-roquefort-red": {
+  "notes": {
+   "en": "The estate’s classic Entre-Deux-Mers red. The producer describes a bright ruby colour, red-currant and black-cherry aromas, a frank attack of morello cherry and vanilla, and soft, present tannins ending on liquorice. Serve at 16–18 °C; it keeps 5–7 years. Suggested with duck confit, or roasted figs with honey and burrata. The producer’s current vintage is Merlot-led (85% Merlot, 15% Cabernet Sauvignon), so the blend in the older vintages in stock may differ.",
+   "fr": "Le rouge classique du domaine, en Entre-Deux-Mers. Selon le producteur : robe rubis brillante, arômes de groseille et de cerise noire, attaque franche de griotte et de vanille, tanins souples mais présents, finale sur la réglisse. À servir entre 16 et 18 °C ; se garde 5 à 7 ans. À marier avec un parmentier de canard confit ou des figues rôties au miel et burrata. Le millésime actuel du producteur est dominé par le merlot (85 % merlot, 15 % cabernet sauvignon) ; l’assemblage des millésimes plus anciens en stock peut différer.",
+   "zh": "酒庄经典的双海之间（Entre-Deux-Mers）红葡萄酒。酒庄描述其呈明亮宝石红色，带红醋栗和黑樱桃香气，入口直接，有酸樱桃和香草风味，单宁柔和而明显，余味带甘草。建议16–18°C饮用，可陈放5–7年。可搭配油封鸭或蜂蜜烤无花果配布拉塔奶酪。酒庄当前年份以梅洛为主（85%梅洛、15%赤霞珠），库存的较早年份调配比例可能不同。"
+  },
+  "notesSource": {
+   "label": "Château Roquefort — current vintage (2024) wine page",
+   "url": "https://www.chateau-roquefort.com/en/les-vins/chateau-roquefort-rouge-2/"
+  },
+  "awards": [
+   {
+    "vintage": 2019,
+    "by": "Mondial des Féminalise 2023",
+    "url": "https://www.chateau-roquefort.com/en/les-vins/chateau-roquefort-rouge-2/",
+    "kind": "gold"
+   }
+  ]
+ }
+}

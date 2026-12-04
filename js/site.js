@@ -180,10 +180,10 @@
       { key: "home", label: t("navHome"), href: "index.html" },
       { key: "wines", label: t("navWines"), href: "wines.html" },
       { key: "shop", label: t("navShop"), href: SHOP_URL, external: true, shop: true, ariaSuffix: t("shopAria") },
-      { key: "event", label: t("navEvent"), href: "event-wedding.html" },
-      { key: "bar", label: t("navBar"), href: "bar-a-vin.html" },
+      { key: "event", label: t("navEvent"), href: "event-wedding.html", more: true },
+      { key: "bar", label: t("navBar"), href: "bar-a-vin.html", more: true },
       { key: "about", label: t("navAbout"), href: "about.html" },
-      { key: "communities", label: t("navCommunities"), children: [
+      { key: "communities", label: t("navCommunities"), more: true, children: [
         { key: "blog", label: t("navBlog"), href: "blog.html" },
         { key: "forum", label: t("navForum"), href: "forum.html" }
       ] },
@@ -192,7 +192,7 @@
   }
 
   function renderDesktopNav(current, nav) {
-    return nav.map(function (item) {
+    return nav.filter(function (item) { return !item.more; }).map(function (item) {
       if (item.children) {
         var open = item.children.some(function (c) { return c.key === current; });
         return (
@@ -219,6 +219,26 @@
         ">" + item.label + icon + "</a></li>"
       );
     }).join("");
+  }
+
+  /* Desktop "three lines" menu: the items flagged `more` in getNav(). */
+  function renderMoreMenu(current, nav) {
+    var more = nav.filter(function (item) { return item.more; });
+    var items = more.map(function (item) {
+      if (item.children) {
+        return '<li class="more-group"><span class="more-group__label">' + item.label + "</span><ul>" +
+          item.children.map(function (c) {
+            return '<li><a href="' + c.href + '"' + (c.key === current ? ' aria-current="page"' : "") + ">" + c.label + "</a></li>";
+          }).join("") + "</ul></li>";
+      }
+      return '<li><a href="' + item.href + '"' + (item.key === current ? ' aria-current="page"' : "") + ">" + item.label + "</a></li>";
+    }).join("");
+    var active = more.some(function (item) {
+      return item.key === current || (item.children && item.children.some(function (c) { return c.key === current; }));
+    });
+    return '<div class="more-menu">' +
+      '<button type="button" class="icon-btn more-btn' + (active ? " active" : "") + '" id="more-open" aria-label="' + t("openMenuAria") + '" aria-expanded="false" aria-controls="more-panel" aria-haspopup="true">' + ICON.menu + "</button>" +
+      '<ul class="more-panel" id="more-panel">' + items + "</ul></div>";
   }
 
   function renderMobileNav(current, nav) {
@@ -273,7 +293,7 @@
           '<a class="brand" href="index.html" aria-label="Winetime Asia — Home">' +
             '<img class="brand-logo" src="' + depth + 'icons/logo-horizontal.png" alt="Winetime Asia" width="900" height="356">' +
           "</a>" +
-          '<ul class="nav-links">' + renderDesktopNav(current, nav) + "</ul>" +
+          '<ul class="nav-links">' + renderDesktopNav(current, nav) + '<li class="more-li">' + renderMoreMenu(current, nav) + "</li></ul>" +
           '<div class="nav-actions">' +
             '<div class="dropdown lang-dropdown">' +
               '<button type="button" class="nav-link" aria-haspopup="true" aria-label="' + t("langLabel") + '">' + ICON.globe + LOCALE_SHORT[locale] + "</button>" +
@@ -374,6 +394,19 @@
   /* ------------------------------------------------------------------ */
   /* Mobile drawer                                                       */
   /* ------------------------------------------------------------------ */
+  function initMoreMenu() {
+    var btn = document.getElementById("more-open");
+    var panel = document.getElementById("more-panel");
+    if (!btn || !panel) return;
+    function setOpen(on) {
+      panel.classList.toggle("open", on);
+      btn.setAttribute("aria-expanded", String(on));
+    }
+    btn.addEventListener("click", function (e) { e.stopPropagation(); setOpen(!panel.classList.contains("open")); });
+    document.addEventListener("click", function (e) { if (!panel.contains(e.target)) setOpen(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") { setOpen(false); } });
+  }
+
   function initDrawer() {
     var drawer = document.getElementById("mobile-drawer");
     var openBtn = document.getElementById("menu-open");
@@ -784,6 +817,7 @@
   document.addEventListener("DOMContentLoaded", function () {
     mountChrome();
     initDrawer();
+    initMoreMenu();
     var setHeroBg = initHeroBackgrounds();
     initSlider(".hero", ".hero-slide", ".hero-dots", 6000, function (i, slideEl) {
       if (!setHeroBg) return;
