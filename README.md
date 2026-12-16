@@ -85,3 +85,12 @@ Before going live, update:
 - Khmer translation (the original site also supported it, alongside English and French — now covered here, plus Simplified Chinese).
 - A real form backend for contact/newsletter/event submissions.
 - Swap the placeholder team initials in `about.html`, and the stock hero photos, for real photos once available.
+
+## Wine list database (Supabase)
+
+The wine pages read the list from Supabase (`catalogue()` function, public read-only); `data/wines.json` is the offline fallback.
+Every night at 02:00 (Phnom Penh) pg_cron calls the `sync-odoo` Edge Function (`supabase/functions/sync-odoo`), which reads products
+from Odoo (never cost prices), rebuilds the wines with the same rules as `scripts/build-wines.py` and stores them.
+Rules: Odoo owns price/stock/names; structured wine fields refresh only while a wine is `reviewed=false`; notes, awards and hand-set photos are never overwritten; a partial/empty Odoo answer is refused.
+Function secrets (set by the owner in the Supabase dashboard, never in git): `ODOO_URL`, `ODOO_API_KEY`, optional `ODOO_DB`.
+Seed data for notes/awards/photos: `supabase/seed/`.

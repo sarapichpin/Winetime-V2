@@ -6,7 +6,7 @@
 (function () {
   "use strict";
 
-  var SHOP_URL = "https://winetime-asia.odoo.com/shop";
+  var SHOP_URL = "wines.html"; // the wine list is the shop front
   var INTRANET_URL = "https://winetime-asia.odoo.com/odoo";
   var PHONE = "+855 85 31 32 03";
   var PHONE_HREF = "tel:+855853132 03".replace(/\s/g, "");
@@ -179,7 +179,6 @@
     return [
       { key: "home", label: t("navHome"), href: "index.html" },
       { key: "wines", label: t("navWines"), href: "wines.html" },
-      { key: "shop", label: t("navShop"), href: SHOP_URL, external: true, shop: true, ariaSuffix: t("shopAria") },
       { key: "event", label: t("navEvent"), href: "event-wedding.html", more: true },
       { key: "bar", label: t("navBar"), href: "bar-a-vin.html", more: true },
       { key: "about", label: t("navAbout"), href: "about.html" },
@@ -300,7 +299,7 @@
               '<div class="dropdown-menu lang-menu">' + renderLangSwitcher(locale, filename, "full") + "</div>" +
             "</div>" +
             '<a class="icon-btn desktop-only" href="' + PHONE_HREF + '" aria-label="' + t("callAria") + '">' + ICON.phone + "</a>" +
-            '<a class="icon-btn" href="' + SHOP_URL + '"' + extAttrs() + ' aria-label="' + t("shopIconAria") + '">' + ICON.cart + "</a>" +
+            '<a class="icon-btn" href="' + SHOP_URL + '" aria-label="' + t("shopIconAria") + '">' + ICON.cart + "</a>" +
             '<a class="icon-btn desktop-only" href="' + INTRANET_URL + '"' + extAttrs() + ' aria-label="' + t("navIntranet") + " (" + t("intranetAria") + ')">' + ICON.intranet + "</a>" +
             '<button type="button" class="icon-btn hamburger" id="menu-open" aria-label="' + t("openMenuAria") + '" aria-expanded="false" aria-controls="mobile-drawer">' + ICON.menu + "</button>" +
           "</div>" +
@@ -315,7 +314,7 @@
           "</div>" +
           '<nav><ul>' + renderMobileNav(current, nav) + "</ul></nav>" +
           '<div class="mobile-lang-switcher">' + renderLangSwitcher(locale, filename, "short") + "</div>" +
-          '<a class="btn btn-primary" href="' + SHOP_URL + '"' + extAttrs() + ">" + t("shopCollectionCta") + " " + ICON.external + "</a>" +
+          '<a class="btn btn-primary" href="' + SHOP_URL + '">' + t("shopCollectionCta") + "</a>" +
           '<a class="btn btn-outline" href="' + PHONE_HREF + '">' + ICON.phone + " " + PHONE + "</a>" +
           '<a class="btn btn-outline" href="' + INTRANET_URL + '"' + extAttrs() + ">" + ICON.intranet + " " + t("navIntranet") + "</a>" +
         "</div>" +
@@ -354,7 +353,7 @@
             "<ul>" +
               '<li><a href="blog.html">' + t("footerBlog") + "</a></li>" +
               '<li><a href="forum.html">' + t("footerForum") + "</a></li>" +
-              '<li><a href="' + SHOP_URL + '"' + extAttrs() + ">" + t("footerShopCollection") + " " + ICON.external + "</a></li>" +
+              '<li><a href="' + SHOP_URL + '">' + t("footerShopCollection") + "</a></li>" +
               '<li><a href="contact.html">' + t("footerContact") + "</a></li>" +
             "</ul>" +
           "</div>" +
@@ -614,8 +613,7 @@
     if (goBtn) {
       goBtn.addEventListener("click", function () {
         var terms = Object.keys(selections).map(function (k) { return selections[k]; });
-        var url = SHOP_URL + (terms.length ? "?search=" + encodeURIComponent(terms.join(" ")) : "");
-        window.open(url, "_blank", "noopener");
+        location.href = SHOP_URL + (terms.length ? "?q=" + encodeURIComponent(terms.join(" ")) : "");
       });
     }
     refresh();

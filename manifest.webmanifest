@@ -17,7 +17,7 @@
     { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    { "name": "Shop the collection", "url": "https://winetime-asia.odoo.com/shop" },
+    { "name": "Shop the collection", "url": "wines.html" },
     { "name": "Event & Wedding", "url": "./event-wedding.html" },
     { "name": "Contact us", "url": "./contact.html" }
   ]

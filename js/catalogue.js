@@ -6,7 +6,9 @@
 (function () {
   "use strict";
 
-  var SHOP_URL = "https://winetime-asia.odoo.com/shop";
+  // Public, read-only: the publishable key can only call catalogue() (see supabase/migrations).
+  var API = "https://atbinkebaciujizluuqj.supabase.co/rest/v1/rpc/catalogue";
+  var API_KEY = "sb_publishable_ea-OMgiq0HJUccrlz4YliQ_qzcmkBJg";
   var locale = document.body.getAttribute("data-locale") || "en";
   var depth = locale === "en" ? "" : "../";
 
@@ -94,7 +96,6 @@
   function norm(s) { return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
   function money(n) { return "$" + (Math.round(n * 100) % 100 === 0 ? Math.round(n) : n.toFixed(2)); }
   function fmt(tpl, n) { return tpl.replace("{n}", n); }
-  function shopLink(term) { return SHOP_URL + "?search=" + encodeURIComponent(term); }
 
   function variantLabel(v) {
     var size = v.size === 150 ? L.magnum : fmt(L.bottle, v.size);
@@ -152,16 +153,14 @@
   function openDialog(w) {
     var dlg = $("[data-dialog]");
     var variants = w.variants.map(function (v) {
-      // Odoo's internal reference finds exactly this product on the shop; fall back to the name.
-      var term = v.sku || v.odooName || (w.name + (v.year ? " " + v.year : ""));
       return '<li class="wine-variant"><span class="wine-variant__label">' + esc(variantLabel(v)) +
         (v.sku ? '<small class="wine-variant__ref" title="' + esc(v.odooName || "") + '">' + L.ref + " " + esc(v.sku) + "</small>" : "") + "</span>" +
         '<span class="wine-variant__price">' + (v.price ? money(v.price) : "") + "</span>" +
         '<span class="wine-variant__stock ' + (v.inStock ? "ok" : "out") + '">' + (v.inStock ? L.stock : L.out) + "</span>" +
         (window.WTCart && v.inStock
-          ? '<span class="wine-variant__buy"><button type="button" class="btn btn-primary btn-sm" data-add="' + v.id + '">' + window.WTCart.label + "</button>" +
-            '<a class="wine-variant__shop" href="' + esc(shopLink(term)) + '" target="_blank" rel="noopener">' + L.orShop + "</a></span>"
-          : '<a class="btn btn-primary btn-sm" href="' + esc(shopLink(term)) + '" target="_blank" rel="noopener"' + (v.inStock ? "" : ' aria-disabled="true"') + ">" + L.buy + "</a>") + "</li>";
+          ? '<span class="wine-variant__buy"><button type="button" class="btn btn-primary btn-sm" data-add="' + v.id + '">' + window.WTCart.label + "</button></span>"
+          : "")
+        + "</li>";
     }).join("");
     var facts = [];
     if (w.producer) facts.push("<dt>" + L.producer + "</dt><dd>" + esc(w.producer) + "</dd>");
@@ -302,8 +301,13 @@
 
   function init() {
     if (!root) return;
-    fetch(depth + "data/wines.json", { cache: "no-cache" })
+    // Live list from the database (refreshed from Odoo every night); the bundled snapshot is the offline fallback.
+    fetch(API, { method: "POST", headers: { apikey: API_KEY, "Content-Type": "application/json" }, body: "{}" })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) { if (!d || !d.wines || !d.wines.length) throw new Error("empty"); return d; })
+      .catch(function () {
+        return fetch(depth + "data/wines.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+      })
       .then(function (d) {
         state.wines = d.wines.map(function (w) { w._h = haystack(w); w._m = score(w, state.taste); return w; });
         if (state.taste) state.sort = "match";
