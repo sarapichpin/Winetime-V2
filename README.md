@@ -94,3 +94,10 @@ from Odoo (never cost prices), rebuilds the wines with the same rules as `script
 Rules: Odoo owns price/stock/names; structured wine fields refresh only while a wine is `reviewed=false`; notes, awards and hand-set photos are never overwritten; a partial/empty Odoo answer is refused.
 Function secrets (set by the owner in the Supabase dashboard, never in git): `ODOO_URL`, `ODOO_API_KEY`, optional `ODOO_DB`.
 Seed data for notes/awards/photos: `supabase/seed/`.
+
+## Order requests
+
+"Send my order request" posts to the `submit-order` Edge Function: it saves the request in the private `orders` table (prices taken from the database),
+posts it to the Telegram sales group and e-mails sale@winetime.asia through Odoo. Nothing is charged.
+Secrets: `TELEGRAM_BOT_TOKEN`, optional `TELEGRAM_CHAT_ID` (else `app_settings.telegram_chat_id`), and the `ODOO_*` secrets (the key's user must be allowed to send mail).
+Failures are recorded in `orders.delivery_error`. Limits: 5 requests per visitor per 10 minutes, 40 per hour overall.

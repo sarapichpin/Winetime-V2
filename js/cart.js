@@ -1,9 +1,8 @@
 /*!
  * Winetime Asia — cart and order request
- * The cart lives in this browser only (localStorage "wt-cart"). Sending it builds a
- * pre-filled email to the sales team; it is an order REQUEST, not a checkout.
- * Odoo stays the system of record: staff confirm price and stock, then create the
- * sale order. When a backend with Odoo write access exists, replace sendOrder().
+ * The cart lives in this browser only (localStorage "wt-cart"). "Send my order request" posts it
+ * to the submit-order function, which alerts the sales team (Telegram + e-mail). It is an order
+ * REQUEST, not a checkout: nothing is charged and staff confirm price, stock and delivery.
  */
 (function () {
   "use strict";
@@ -11,6 +10,7 @@
   if (!C) return;
   var EMAIL = "sale@winetime.asia";
   var KEY = "wt-cart";
+  var API = "https://atbinkebaciujizluuqj.supabase.co/functions/v1/submit-order";
   var MAX_QTY = 120;
   var esc = C.esc, fmt = C.fmt, locale = C.locale;
 
@@ -20,21 +20,27 @@
           name: "Your name", phone: "Phone or WhatsApp", note: "Delivery address or note (optional)", send: "Send my order request",
           copy: "Copy order", copied: "Order copied", clear: "Empty cart", close: "Close",
           how: "We confirm price, stock and delivery with you by phone or email before anything is charged. Prices in USD.",
-          sent: "Your email app is opening with the order. If nothing opens, use “Copy order” and send it to {email}.",
+          sending: "Sending your request…", sent: "Thank you. Your request no. {ref} has been sent. We will contact you to confirm it.",
+          fail: "We could not send your request. Please try again, or use “Copy order” and send it to {email}.",
+          gone: "A wine in your cart is no longer available. Please reload the page and check your cart.",
           need: "Please add your name and a phone number.", subject: "Order request", ref: "Ref.", unit: "each", line: "line" },
     fr: { add: "Ajouter au panier", added: "Ajouté", cart: "Votre panier", open: "Panier, {n} bouteilles", empty: "Votre panier est vide. Ouvrez un vin et ajoutez un millésime.",
           qty: "Quantité", less: "Une de moins", more: "Une de plus", remove: "Retirer", total: "Total estimé", bottles: "{n} bouteilles",
           name: "Votre nom", phone: "Téléphone ou WhatsApp", note: "Adresse de livraison ou remarque (facultatif)", send: "Envoyer ma demande de commande",
           copy: "Copier la commande", copied: "Commande copiée", clear: "Vider le panier", close: "Fermer",
           how: "Nous confirmons avec vous le prix, le stock et la livraison par téléphone ou e-mail avant tout paiement. Prix en USD.",
-          sent: "Votre application e-mail s’ouvre avec la commande. Si rien ne s’ouvre, utilisez « Copier la commande » et envoyez-la à {email}.",
+          sending: "Envoi de votre demande…", sent: "Merci. Votre demande n° {ref} a bien été envoyée. Nous vous contacterons pour la confirmer.",
+          fail: "Votre demande n’a pas pu être envoyée. Réessayez, ou utilisez « Copier la commande » et envoyez-la à {email}.",
+          gone: "Un vin de votre panier n’est plus disponible. Rechargez la page et vérifiez votre panier.",
           need: "Merci d’indiquer votre nom et un numéro de téléphone.", subject: "Demande de commande", ref: "Réf.", unit: "l’unité", line: "ligne" },
     zh: { add: "加入购物车", added: "已加入", cart: "购物车", open: "购物车，{n} 瓶", empty: "购物车是空的。打开一款酒并选择年份加入。",
           qty: "数量", less: "减少一瓶", more: "增加一瓶", remove: "移除", total: "预估总价", bottles: "{n} 瓶",
           name: "您的姓名", phone: "电话或 WhatsApp", note: "送货地址或备注（选填）", send: "发送订购请求",
           copy: "复制订单", copied: "订单已复制", clear: "清空购物车", close: "关闭",
           how: "在付款前，我们会通过电话或邮件与您确认价格、库存和配送。价格以美元计。",
-          sent: "您的邮件应用正在打开并已填好订单。如未打开，请点击“复制订单”并发送至 {email}。",
+          sending: "正在发送…", sent: "感谢您。您的订购请求（编号 {ref}）已发送，我们会与您联系确认。",
+          fail: "请求发送失败。请重试，或点击“复制订单”并发送至 {email}。",
+          gone: "购物车中有酒款已无法供应。请刷新页面并检查购物车。",
           need: "请填写您的姓名和电话号码。", subject: "订购请求", ref: "编号", unit: "每瓶", line: "行" },
     // Khmer strings: machine-quality, to be reviewed by a native speaker.
     km: { add: "បញ្ចូលក្នុងកន្ត្រក", added: "បានបញ្ចូល", cart: "កន្ត្រករបស់អ្នក", open: "កន្ត្រក {n} ដប", empty: "កន្ត្រករបស់អ្នកទទេ។ បើកស្រាមួយ ហើយបញ្ចូលឆ្នាំផលិត។",
@@ -42,7 +48,9 @@
           name: "ឈ្មោះរបស់អ្នក", phone: "ទូរស័ព្ទ ឬ WhatsApp", note: "អាសយដ្ឋានដឹកជញ្ជូន ឬកំណត់ចំណាំ (ស្រេចចិត្ត)", send: "ផ្ញើសំណើបញ្ជាទិញ",
           copy: "ចម្លងការបញ្ជាទិញ", copied: "បានចម្លង", clear: "សម្អាតកន្ត្រក", close: "បិទ",
           how: "យើងនឹងបញ្ជាក់តម្លៃ ស្តុក និងការដឹកជញ្ជូនជាមួយអ្នក តាមទូរស័ព្ទ ឬអ៊ីមែល មុនការបង់ប្រាក់។ តម្លៃជាដុល្លារអាមេរិក។",
-          sent: "កម្មវិធីអ៊ីមែលកំពុងបើកជាមួយការបញ្ជាទិញ។ បើមិនបើកទេ សូមចុច «ចម្លងការបញ្ជាទិញ» ហើយផ្ញើទៅ {email}។",
+          sending: "កំពុងផ្ញើ…", sent: "សូមអរគុណ។ សំណើលេខ {ref} របស់អ្នកត្រូវបានផ្ញើហើយ។ យើងនឹងទាក់ទងអ្នកដើម្បីបញ្ជាក់។",
+          fail: "មិនអាចផ្ញើសំណើបានទេ។ សូមព្យាយាមម្ដងទៀត ឬចុច «ចម្លងការបញ្ជាទិញ» ហើយផ្ញើទៅ {email}។",
+          gone: "ស្រាមួយក្នុងកន្ត្រករបស់អ្នកអស់ហើយ។ សូមផ្ទុកទំព័រឡើងវិញ ហើយពិនិត្យកន្ត្រក។",
           need: "សូមបញ្ចូលឈ្មោះ និងលេខទូរស័ព្ទ។", subject: "សំណើបញ្ជាទិញ", ref: "លេខកូដ", unit: "ក្នុងមួយដប", line: "ជួរ" }
   };
   var L = T[locale] || T.en;
@@ -101,13 +109,21 @@
       '<button type="button" class="cart-line__x" data-cart-rm="' + l.v + '" aria-label="' + L.remove + '">×</button></li>';
   }
 
+  var sentRef = null; // set after a successful request, until the dialog is closed
+  var requestId = null, requestKey = ""; // same id when retrying the same order, so it is never sent twice
+  function uuid() {
+    if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
+    return "xxxxxxxx-xxxx-4xxx-8xxx-xxxxxxxxxxxx".replace(/x/g, function () { return ((Math.random() * 16) | 0).toString(16); });
+  }
+
   function renderDialog() {
-    var body = !lines.length ? '<p class="cart-empty">' + L.empty + "</p>" :
+    var body = sentRef !== null ? '<p class="cart-form__msg is-ok" role="status">' + esc(L.sent.replace("{ref}", sentRef)) + "</p>" : !lines.length ? '<p class="cart-empty">' + L.empty + "</p>" :
       '<ul class="cart-lines">' + lines.map(lineHTML).join("") + "</ul>" +
       '<p class="cart-total"><span>' + L.total + " · " + fmt(L.bottles, count()) + "</span><strong>" + money(total()) + "</strong></p>" +
       '<form class="cart-form" data-cart-form novalidate>' +
         '<label>' + L.name + '<input name="name" autocomplete="name" required></label>' +
         '<label>' + L.phone + '<input name="phone" type="tel" autocomplete="tel" required></label>' +
+        '<input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px">' +
         '<label class="cart-form__wide">' + L.note + '<textarea name="note" rows="2"></textarea></label>' +
         '<p class="cart-form__msg cart-form__wide" data-cart-msg aria-live="polite"></p>' +
         '<div class="cart-form__actions cart-form__wide"><button type="submit" class="btn btn-primary">' + L.send + "</button>" +
@@ -147,19 +163,35 @@
   }
 
   function sendOrder(form) {
-    var msg = dlg.querySelector("[data-cart-msg]");
+    var msg = dlg.querySelector("[data-cart-msg]"), btn = form.querySelector('[type="submit"]');
     var f = new FormData(form);
-    if (!String(f.get("name") || "").trim() || !String(f.get("phone") || "").trim()) {
-      msg.textContent = L.need; msg.className = "cart-form__msg cart-form__wide is-err";
-      (String(f.get("name") || "").trim() ? form.phone : form.name).focus();
+    var name = String(f.get("name") || "").trim(), phone = String(f.get("phone") || "").trim();
+    function say(text, kind) { msg.textContent = text; msg.className = "cart-form__msg cart-form__wide" + (kind ? " " + kind : ""); }
+    if (!name || (phone.match(/\d/g) || []).length < 6) {
+      say(L.need, "is-err"); (name ? form.querySelector('[name="phone"]') : form.querySelector('[name="name"]')).focus();
       return;
     }
-    if (window.gtag) window.gtag("event", "generate_lead", { currency: "USD", value: total() });
-    msg.textContent = fmt(L.sent, EMAIL); msg.className = "cart-form__msg cart-form__wide is-ok";
-    window.location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(L.subject + " — " + f.get("name")) + "&body=" + encodeURIComponent(orderText(form));
+    var order = { name: name, phone: phone, note: String(f.get("note") || ""), website: String(f.get("website") || ""), locale: locale,
+      items: lines.map(function (l) { return { id: l.v, qty: l.q }; }) };
+    var key = JSON.stringify(order);
+    if (key !== requestKey) { requestKey = key; requestId = uuid(); }
+    order.request_id = requestId;
+    var value = total();
+    btn.disabled = true; say(L.sending);
+    fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(order) })
+      .then(function (r) { return r.json().then(function (d) { if (!r.ok || !d.ok) throw new Error(d.error || r.status); return d; }); })
+      .then(function (d) {
+        if (window.gtag) window.gtag("event", "generate_lead", { currency: "USD", value: value });
+        sentRef = d.ref || ""; lines = []; requestKey = ""; save(); refresh();
+        if (dlg.open) renderDialog();
+      })
+      .catch(function (err) {
+        btn.disabled = false;
+        say(err.message === "unavailable" ? L.gone : L.fail.replace("{email}", EMAIL), "is-err");
+      });
   }
 
-  function openCart() { renderDialog(); if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", ""); }
+  function openCart() { sentRef = null; renderDialog(); if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", ""); }
   fab.addEventListener("click", openCart);
 
   dlg.addEventListener("click", function (e) {
