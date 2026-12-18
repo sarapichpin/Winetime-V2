@@ -1,7 +1,7 @@
 insert into public.wines (id,name,colour,image) values
 ('3-ori-red','3 ORI','red','images/wines/169.png'),
 ('amarone-riserva-red','AMARONE RISERVA','red','images/wines/c-amarone-riserva.png'),
-('amarone-casato-mastino-red','Amarone, Casato Mastino','red','images/wines/c-amarone-2015.png'),
+('amarone-casato-mastino-red','Amarone, Casato Mastino','red','images/wines/c-amarone-mastino.png'),
 ('baronie-coraldo-grillo-white','Baronie Coraldo - Grillo','white','images/wines/46.png'),
 ('baronie-coraldo-merlot-red','Baronie Coraldo - Merlot','red','images/wines/172.png'),
 ('baronie-coraldo-nero-davola-red','Baronie Coraldo - Nero d’Avola','red','images/wines/47.png'),
@@ -56,3 +56,5 @@ update public.wines set image = v.image from (values
 ('arion-by-moulin-de-clotte-red','images/wines/c-arion.jpg'),
 ('albert-bichot-les-vaillons-chablis-white','images/wines/c-chablis-bichot.jpg')
 ) as v(id,image) where public.wines.id = v.id and public.wines.image is null;
+
+update public.wines set image = 'images/wines/c-blanville-cabernet.png' where id = 'b-blanville-cabernet-sauvignon-red' and image is null;
