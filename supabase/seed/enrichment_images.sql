@@ -47,3 +47,12 @@ insert into public.wines (id,name,colour,image) values
 ('l-instant-aubrespy-red','L''Instant Aubrespy','red','images/wines/28.jpg'),
 ('leyrat-glory-xo-extra-spirit','LEYRAT GLORY - XO Extra','spirit','images/wines/c-glory-extra.png')
 on conflict (id) do update set image = coalesce(public.wines.image, excluded.image);
+
+-- Added 2026-12-18: photos supplied by the owner.
+update public.wines set image = v.image from (values
+('alegria-white','images/wines/c-alegria-white.jpg'),
+('alegria-rose','images/wines/c-alegria-rose.jpg'),
+('arion-by-chateau-moulin-de-clotte-red','images/wines/c-arion.jpg'),
+('arion-by-moulin-de-clotte-red','images/wines/c-arion.jpg'),
+('albert-bichot-les-vaillons-chablis-white','images/wines/c-chablis-bichot.jpg')
+) as v(id,image) where public.wines.id = v.id and public.wines.image is null;
