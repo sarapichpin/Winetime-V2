@@ -275,11 +275,12 @@ def main(src):
             skipped += 1
             left_out.append(o)
             continue
-        key = (slug(p["base"]), p["colour"], p["sweet"])
+        key = (slug(p["base"]), p["colour"])
         g = groups.setdefault(key, dict(
-            id=slug(p["base"]) + "-" + p["colour"] + ("-" + p["sweet"] if p["sweet"] else ""),
+            id=slug(p["base"]) + "-" + p["colour"],
             name=p["base"], colour=p["colour"], producer=p["producer"], appellation=p["appellation"],
             grapes=p["grapes"], sweet=p["sweet"], source=p["category"].split(" / ")[0], variants=[], _names=[]))
+        g["sweet"] = g["sweet"] or p["sweet"]
         g["producer"] = g["producer"] or p["producer"]
         g["appellation"] = g["appellation"] or p["appellation"]
         g["grapes"] = g["grapes"] or p["grapes"]

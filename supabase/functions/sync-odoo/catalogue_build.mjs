@@ -277,14 +277,15 @@ export function buildCatalogue(items) {
   for (const o of items) {
     const p = parse(o);
     if (!p) { skipped.push(o); continue; }
-    const key = [slug(p.base), p.colour, p.sweet].join("|");
+    const key = [slug(p.base), p.colour].join("|"); // vintages labelled semi-sweet stay with the same wine
     let g = groups.get(key);
     if (!g) {
-      g = { id: slug(p.base) + "-" + p.colour + (p.sweet ? "-" + p.sweet : ""), name: p.base, colour: p.colour,
+      g = { id: slug(p.base) + "-" + p.colour, name: p.base, colour: p.colour,
         producer: p.producer, appellation: p.appellation, grapes: p.grapes, sweet: p.sweet,
         source: p.category.split(" / ")[0], variants: [], _names: [] };
       groups.set(key, g);
     }
+    g.sweet = g.sweet || p.sweet;
     g.producer = g.producer || p.producer;
     g.appellation = g.appellation || p.appellation;
     g.grapes = g.grapes.length ? g.grapes : p.grapes;
